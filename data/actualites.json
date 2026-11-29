@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-29T14:31:37.946Z",
+  "maj": "2026-11-29T16:24:17.387Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNV181Q0lRZHFJRkNZUkMxN2YtYjN1aFRrQzVxNVJPbHF0OGZMYTliR2Z2ZFF5RXlQYVB5Z0NaYk0zcDljX1JyU0w4b2NnenVwSzJuRDhsZXlsZkdjTWtHdFlzWXlfTkE5bktlQURmV0hZRkFmRlVmVzhlUzdidElPbkhqb1RoMDg4UlNubWM3c2RYNXJWeFFtV1FjRE5qYlc4R296ZnEtcjBhclZkMk1sb1FheTVRTl9EaUNIb3J5TjZVTklyYTAtNVcxbmRONy02UUVBSkFBdUdmb0daSF9JRm15SnNtckVLWTRza3lCOS1icDFKdHJoZlhIUVNuWlB6RG5sWXhnczNod05Na0JmU1VwNlZLR0tKMHp1aGdB?oc=5",
@@ -156,10 +156,10 @@
       "publie": "2026-11-28"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdEJoNGdXZkxPb18xejJtUmlqaTBjbDRoci14dkx4UVF0LWt3QXdUd3RCRDRDRkU5LTVhQndCWHdDdlQtNHlrQjFlRnROV3IwNFhhYnlYQndrWDBoZVJOLXBpNUZPSHQzc2F6elVpclV4dnZ6bkZyaTc0dTJTNlI4SkpzUDVTVjc5RHpOZVpsYTI2WW12SWFRQ1JrTGx2TUFUQjA4SkpPS3hxSVgzWkdOY0ZUNGJfZnpqU0ZsMDJjZ0tjUzFlUi1ZUW5pQXg0eTBrUEk5Qy02anNpSHpGd3kzYTJsQUlKMi1TWG5Wa3IzOGhZWHhVYUIzcG5MTmdvQWNG?oc=5",
-      "titre": "Cyberattaques et fuites de données contre la \"souveraineté de la France\": le Sénat lance une commission d'enquête",
+      "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNb2djelNEVVI4eEoydDlDVTRVTDZSRGpaM2NRYThvT3U1RDhlRHJMRTQ0ZHd0R25DWl95Y180Y2Z6ZjNpd3hvaG5tMHhHNGZvREN4QVRETTVYb0RjQ3VLV1hQbGpRSlZlM0YyWXBJVGJqbHJuNlpCcHA3ZlpMVElWU3pmeDQ5M1dNMjV6NWpXLVdYZnJjQlNyS2hjeU9mQkMyOUZrRmpJUDVja3lZTm00MTFtRDZ1NVVnNllOeXZVcmswbjNnMVN0TEcwVE4wa1d6TWNmWVd1WVg5Zkk0QjF2ZUdiMUhDVElDWDRGUzJXc1dONTRjSFlzZ0dsUVVSbklZd3BUbFhTUHNFQWstU09iYW0waW4yNkRCSVlIQ1NaYUlVbkdx?oc=5",
+      "titre": "1Password victime d'une fuite de données: ce que l'on sait de la cyberattaque qui a compromis la sécurité du gestionnaire de mots de passe",
       "source": "BFMTV",
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "guide": "cybersecurite",
       "page": "avance.html",
       "ancre": "fuites-de-donnees",
@@ -167,7 +167,7 @@
       "sujet": "🔒 Cybersécurité — Avancé",
       "langue": "fr",
       "site": "bfmtv.com",
-      "publie": "2026-11-25"
+      "publie": "2026-11-29"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMFZzMGw5Z2JRTXgzcE81blhwX25zcmhibHZlbWwtVU01MVBPMXNFQ2JPNEFXdzc5aGxNVlJyWXhMSThaVk9oZko2akVvYzduUTZEdHQ3aHBLa29tZlRlN1hxelFESWhUdmZwMi1jZXpSUHpVWXJaY3MwUUZNN05kdUZMQ0dWM1NkcGtZMFJjbE9PT1FrYXV3OE5Eck9XQS1ldnNwT1YwR2pFV245NzY0SWwzc1Q2VkhEdGdZRC0wVlBUb04zY1FnWTlmTUNHcW9iZEEzSWw0cVlQQzdLd2gzSGo2b3Vvdk1CeUJaY0Zwa2Z1am84eXAtS09jaVEyV2tyTXpfaW1qakd2bzEzeXgyUVFn?oc=5",
@@ -254,6 +254,20 @@
       "publie": "2026-11-28"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1BZY1RxeHRjS3V6LUZlQ3N5R3d3YUdNTGtXR2EwREVkQUdFaVl4S0h6bFpmcDdfY01jNzRtazVXQ1ZEanNMdzhvbHV0cldiaE9EcUgxRGFhRVRsMUdlOGJBQVhuam00bGNBMXRiVTBENF93Si1zbjR1TlByVzZoZ1NvQ1c4UXZmOHZjZzBiWXlONHN5ZF9QdlBXUEs3SENGbnlxakFZb3hjbHJucjFQV0hnU0hSSnJMaWJ0NWlWZlZ3SHQ0?oc=5",
+      "titre": "A Perla Rara : le soin personnalisé comme modèle économique",
+      "source": "Radio France",
+      "date": "2026-11-25",
+      "guide": "entrepreneuriat",
+      "page": "intermediaire.html",
+      "ancre": "modele-economique",
+      "section": "💰 Le modèle économique",
+      "sujet": "🚀 Entrepreneuriat — Intermédiaire",
+      "langue": "fr",
+      "site": "radiofrance.fr",
+      "publie": "2026-11-29"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYl9wTm1qTnNDN3daZGJrOExBelRRZWhoT3hDWDhZQ28yNGpkSUdsbFdEZlZnNm5PSkF2Yk8ySjBfUm5oYkhjdzhHLTE2TVVCdV9yWklOR1IweXYxeEhlUXRoSERBOWJGeHVtWUFTdjZBM2hNT3NSRHpJX2ZxZGp3dWFHX3NDZVU5bl9GeE43NnNHVGNrNEphWDZiTWliQ0hJWjZ1ZmpsRVJESDBpRkZGTjVMaWs5QndEZlVfWWRUblRqdzh3aXk1Q2Z6UXlmcEoxeVdxOFl0WlhQOWM2TFE?oc=5",
       "titre": "Architecture, objets, tapisseries : notre sélection de livres pour découvrir les signatures du design",
       "source": "Le Figaro",
@@ -321,20 +335,6 @@
       "sujet": "⚖️ Droit & démarches — Débutant",
       "langue": "fr",
       "site": "village-justice.com",
-      "publie": "2026-11-24"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdXctTnlEenhjNUlZRnFyWEQ4SjRlV3V4NWpKaVQ5b2w2Y1lrX0hTUEF2aWVSUUFzZUZ2S3g5cEQwdWVWQVFSVGdlajl6ekgwRkx4WUFCUW9DSFV2dHB4MDJLdDNFMC1oaXFoLXJ0cjFRYk5oMlBoR2FnVkoxNl9wTE1ScVlrc2thbkxuZU0xa3FrbEZ3aEgxZHJIMzgtT1M4MDRsUVhDajMwUm9Yb2phMExxc2dBMmhJTFU1NTJ5SlRMTUQ0VS1rdVR4UXJCNTNoVXc?oc=5",
-      "titre": "1 participant sur 4 est un investisseur : Slush, l’eldorado européen des startups pour lever des fonds",
-      "source": "Maddyness",
-      "date": "2026-11-23",
-      "guide": "entrepreneuriat",
-      "page": "avance.html",
-      "ancre": "lever-des-fonds",
-      "section": "🤝 Lever des fonds, ou non",
-      "sujet": "🚀 Entrepreneuriat — Avancé",
-      "langue": "fr",
-      "site": "maddyness.com",
       "publie": "2026-11-24"
     },
     {
