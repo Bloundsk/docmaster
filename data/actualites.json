@@ -1,6 +1,20 @@
 {
-  "maj": "2026-11-30T20:33:22.906Z",
+  "maj": "2026-12-01T07:49:34.639Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaWJwZTctZ0M5b1FxbjFHd0RpVGE4akg3NU02UUk5ZE5iVnMwUXhCbkVVYTgxbTFxbEpLVVFFelBGdVRpNWhEQ1lSZWpfV2dOTkNWYXF0Y3pSME5oeG5vOGN1cmVJY2x5SmxoQzVYNjgtdkFRd1ZhNjJKbXRDMU42dXZWb1Bxc0xWVlB3Yk01dFhqMGhfd0NjX2gtbV91eHFXWDFOaW1rdjZpU3BtMVZNUi1DS2lxVDV2ZTBIa3BNNkpsaU14d3p3Qk43S1BIQXZicVVGRVV6NVBVdndmVW1hNGxIN2lDNm5Rc083UXYzV2xjWEItUlo4bl9aRU93bmwxd3hVd3FKeVRxWUE4TERicGNnR0RNYmFvMi1YN3FjRzNDUQ?oc=5",
+      "titre": "Anthropic a ralenti le rythme de développement de son nouveau modèle d’intelligence artificielle",
+      "source": "Ouest-France",
+      "date": "2026-11-30",
+      "guide": "ia",
+      "page": "intermediaire.html",
+      "ancre": "choisir-un-modele",
+      "section": "⚖️ Choisir un modèle",
+      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
+      "langue": "fr",
+      "site": "ouest-france.fr",
+      "publie": "2026-12-01"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNV181Q0lRZHFJRkNZUkMxN2YtYjN1aFRrQzVxNVJPbHF0OGZMYTliR2Z2ZFF5RXlQYVB5Z0NaYk0zcDljX1JyU0w4b2NnenVwSzJuRDhsZXlsZkdjTWtHdFlzWXlfTkE5bktlQURmV0hZRkFmRlVmVzhlUzdidElPbkhqb1RoMDg4UlNubWM3c2RYNXJWeFFtV1FjRE5qYlc4R296ZnEtcjBhclZkMk1sb1FheTVRTl9EaUNIb3J5TjZVTklyYTAtNVcxbmRONy02UUVBSkFBdUdmb0daSF9JRm15SnNtckVLWTRza3lCOS1icDFKdHJoZlhIUVNuWlB6RG5sWXhnczNod05Na0JmU1VwNlZLR0tKMHp1aGdB?oc=5",
       "titre": "Cyberattaque au MEETT : un individu malveillant a piraté les données des clients du Parc des expos de Toulouse et dérobé des mots de passe, une plainte déposée",
@@ -56,6 +70,34 @@
       "langue": "fr",
       "site": "ledauphine.com",
       "publie": "2026-11-28"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPblRLTVVjckdldjJscWhrQjFjaXNjX1Qya0pvMmlYcGpRRXhRSFFfdVQ5RzVyd2oxMTNjaGRvX0pvWTBMOFpqZ2tmYnFEdXRaZE9ZcFpkbll2bDNzakh2SnlOdUpUOTc5RGNzaTdDM3U3alMyOWVKYlBRNlpPTWlRV2NiUHZFTWxNSzR2Z0NDVnZhempQdGV1eWs3Q21IU3E3TTNRSXp2Z0twOExTVi05TXMtanpjZ1p5eVJhTmpxcXIwcFFZTkhXOGNzOVpRZmNtUDhuX1l0RzA4Ujg?oc=5",
+      "titre": "Au lycée Jean-Vigo de Millau, le cinéma pour apprendre à lire le monde et construire son avenir",
+      "source": "Midi Libre",
+      "date": "2026-11-27",
+      "guide": "apprendre",
+      "page": "avance.html",
+      "ancre": "construire-son-systeme",
+      "section": "📐 Construire son système",
+      "sujet": "🎓 Apprendre à apprendre — Avancé",
+      "langue": "fr",
+      "site": "midilibre.fr",
+      "publie": "2026-12-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUXpBcDFwc0JXb01LMU9tSV9xT1VhRi1HZjlvRmJocDVIbzQxUFlnejNQdnRmOF84ZmVLaGtOTll6WlFsWUNyZHExWTdFbEx3ZVhBRy1LeG9WcFQzbnhvOGluZUhjSm9WTkxSV3VmMjEtWXVRaGl4emxVaC05TTdVbXgydGlQTXZKZTJyZFNlSUJpdGl2WEFya3BfaG1EOVc5UVNSZDFvRU9JTFB4cVVkZUhpdGdiYkltMFNFSE14ZE02Nm9kY2tsZ0RJbm5ETHVVemQtTTVxcV9wUFk?oc=5",
+      "titre": "Ce que révèlent (et ne révèlent pas) les enquêtes sur les taux d’intérêt",
+      "source": "Banque de France",
+      "date": "2026-11-27",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "obligations-et-taux",
+      "section": "📉 Obligations et taux d'intérêt",
+      "sujet": "💰 Finance — Avancé",
+      "langue": "fr",
+      "site": "banque-france.fr",
+      "publie": "2026-12-01"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1pGc2pZdzMxTmNyQ3o4NVIxZlpwb0lQSGhEdEhveUlhQzRCQ1ZVbnVmZjNvZG52bnBRa085NWp2TG9XRzlQbHlYWE1VYk1kVkpQdkpmUU1rNXV2ZXQ4ODdFM1RPVlVqaVJjWjQ1MmlZbWMxOFgxTldvckFZUnh5enNtX2RQelhJajd1RkVyVDhYcTJVSEViMlRZdDQtZE9TS1A3Z2ltdklQZFZ3d1FmRFJ1UG9SMV9QYWRPNA?oc=5",
@@ -170,6 +212,20 @@
       "publie": "2026-11-29"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HR2FJWTVEbWFhaFRvTUx0MEhRRXpQWVZtSkZFTE5aeFBDZF9qQ05WcDZRanpPNWRYVkFSQzlOR1ZObWl6ZWFzTjhvbUFNWFFZSXc?oc=5",
+      "titre": "Social : l'actualité des réseaux sociaux, Facebook, Instagram, LinkedIn, Snapchat...",
+      "source": "Blog du Modérateur",
+      "date": "2026-11-26",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "blogdumoderateur.com",
+      "publie": "2026-12-01"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMFZzMGw5Z2JRTXgzcE81blhwX25zcmhibHZlbWwtVU01MVBPMXNFQ2JPNEFXdzc5aGxNVlJyWXhMSThaVk9oZko2akVvYzduUTZEdHQ3aHBLa29tZlRlN1hxelFESWhUdmZwMi1jZXpSUHpVWXJaY3MwUUZNN05kdUZMQ0dWM1NkcGtZMFJjbE9PT1FrYXV3OE5Eck9XQS1ldnNwT1YwR2pFV245NzY0SWwzc1Q2VkhEdGdZRC0wVlBUb04zY1FnWTlmTUNHcW9iZEEzSWw0cVlQQzdLd2gzSGo2b3Vvdk1CeUJaY0Zwa2Z1am84eXAtS09jaVEyV2tyTXpfaW1qakd2bzEzeXgyUVFn?oc=5",
       "titre": "« 123456 », « Admin », « password » : pourquoi nos mots de passe nous rendent souvent ultra-vulnérables",
       "source": "Le Parisien",
@@ -195,20 +251,6 @@
       "sujet": "💻 Développement Web — Intermédiaire",
       "langue": "fr",
       "site": "lefigaro.fr",
-      "publie": "2026-11-26"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2tFQUdjTEUtTEp4VDIxbmh1WXh0a0IwNER0RTJUaEtndENfTWZBT1NVN2NTcW9Na2VuQk93dEZENUJXZ0FZYUZ3QURaOG1KVHJDMGxfWjZXQ2tKano3d3czdDJZblN1X2FVdWo4czhXMmRqUnpRUkpfN1JEbWNhVHpkWQ?oc=5",
-      "titre": "Apprentissage des langues : ce que les réseaux sociaux changent pour la Gen Z",
-      "source": "Blog du Modérateur",
-      "date": "2026-11-25",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "blogdumoderateur.com",
       "publie": "2026-11-26"
     },
     {
@@ -294,48 +336,6 @@
       "langue": "fr",
       "site": "journaldunet.com",
       "publie": "2026-11-25"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZndUdnJJekhSTVpqRTlYN2JxbjZtM0RfWEhXRXRvQktEYl9kLTBnQlA2YXhSTEJ4RWZ6ek5QSFBvNERtRXVzdkw1T0dYd2tqeEhzWEYwaGFibGZ0aG5DU2s4SE82SzlTczhwU043YzIzV2VNb0NpYlUteEV2aFRDc0NUXzJSNVF2VHB4UXRYOERKYXVYREcxNUNSQ2xaNG83WkdSN1FkRkxpc3V3RDFJLWpHOTFEWDRk?oc=5",
-      "titre": "Stage en droit de la famille, droit pénal, droit du travail à Paris",
-      "source": "Village de la Justice",
-      "date": "2026-11-23",
-      "guide": "droit",
-      "page": "intermediaire.html",
-      "ancre": "le-contrat-de-travail",
-      "section": "💼 Le contrat de travail",
-      "sujet": "⚖️ Droit & démarches — Intermédiaire",
-      "langue": "fr",
-      "site": "village-justice.com",
-      "publie": "2026-11-23"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRXFBaEdXREpxY0pzZkctOU8wakRxQmUzcDA2VC05UFVVNkR5LThEbHd5QzViUkt4RDJkZXpvTG82bDRzYTQ0LVMya2tPNVJMNk9aRzE3QllPT3BSbHpiX0oyVDBISG0wRm1iOUZQZW0wR0hpTXRReEVjMUtEVXAtNkY2eURhWEstOUZsQVlOOWdqOWx2MDUxVk8yX1dBMVBTS3JKZXdqWURZNUdESnZLSkRPVGdGckR4U1M0ekxuS04tN2lxVnU0MHFvRDluNmdINE55TmphcW13YXpiNVFV?oc=5",
-      "titre": "Automatiser ses relances clients : comment faire avec un agent IA ?",
-      "source": "Ouest-France",
-      "date": "2026-11-23",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "outils-et-fonctions",
-      "section": "🔧 Les outils, ou comment un agent agit",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "ouest-france.fr",
-      "publie": "2026-11-23"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX09XS3ZodVdrN1NXUHdmc3pOVjhOZTJkWDJ2dE1GSVQ1ZFlEZk5qdEJ6QnlhN1RXUUlfUDlHWVk2Z0I2cDJPQXlSR3JNNDEteW9UeUpMLUpRNHZ2OUV4MlJxUWI2WDVtel9GZzNXakVHbUhEb3lKUThrVTNnNS1vRFU4OE83VmliZVZzR1QzQnBMRWtMNkdlcmVnYzR6aGt6RHp3cmdVdkFmVXlJdFpYaHNLamNhaWw4S2x0c2FRaVdPZ0U?oc=5",
-      "titre": "Cinq rendez-vous du Carrefour du Droit pour sécuriser les dossiers qui comptent.",
-      "source": "Village de la Justice",
-      "date": "2026-11-23",
-      "guide": "droit",
-      "page": "debutant.html",
-      "ancre": "les-delais-qui-comptent",
-      "section": "⏳ Les délais qui comptent",
-      "sujet": "⚖️ Droit & démarches — Débutant",
-      "langue": "fr",
-      "site": "village-justice.com",
-      "publie": "2026-11-24"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekhoUU5udTZwQkViR3NXTVhwTk0xVlYtVjFxUUhrd2dHWDVXaENESjBFTUZPS3JsbXI1Sl9PLXZfa3NQOWxncFZmZk1TS0JENDZhVUpFOXVKZ3ZVUHBqUHdfeDZMaHpFS3lyU0Ywdi1TNE1hRlJ6VFFlWU1BNEk1cGtWUG5lY0JzLVBOcnJxeDNJbXE0bVZnWEFKNGdhekE?oc=5",
