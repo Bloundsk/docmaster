@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-01T07:49:34.639Z",
+  "maj": "2026-12-01T07:57:28.474Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaWJwZTctZ0M5b1FxbjFHd0RpVGE4akg3NU02UUk5ZE5iVnMwUXhCbkVVYTgxbTFxbEpLVVFFelBGdVRpNWhEQ1lSZWpfV2dOTkNWYXF0Y3pSME5oeG5vOGN1cmVJY2x5SmxoQzVYNjgtdkFRd1ZhNjJKbXRDMU42dXZWb1Bxc0xWVlB3Yk01dFhqMGhfd0NjX2gtbV91eHFXWDFOaW1rdjZpU3BtMVZNUi1DS2lxVDV2ZTBIa3BNNkpsaU14d3p3Qk43S1BIQXZicVVGRVV6NVBVdndmVW1hNGxIN2lDNm5Rc083UXYzV2xjWEItUlo4bl9aRU93bmwxd3hVd3FKeVRxWUE4TERicGNnR0RNYmFvMi1YN3FjRzNDUQ?oc=5",
@@ -380,6 +380,34 @@
       "publie": "2026-11-30"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpb0FWNkRKYktUY24wbS1kMUpxUWVKUkxRMGdYMWc0VWNZY3h0Z19aQlZsNDBDdTJKbktabkdyb0pfTExfRFRkTGtTT1F6NVNxODFGbnd0VklqSXhlOXJNckxnZlpJV01VUFh2b3JuNTJtQ2NUcm1wSjM1OA?oc=5",
+      "titre": "Boston Scientific Notifies Customers About Personal Data Breach",
+      "source": "Infosecurity Magazine",
+      "date": "2026-11-30",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "data-breaches",
+      "section": "🧬 Data breaches",
+      "sujet": "🔒 Cybersecurity — Advanced",
+      "langue": "en",
+      "site": "infosecurity-magazine.com",
+      "publie": "2026-12-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHRMeGRhWGM1UjNmQjRsTWQ4NlFqMHRkLXAydG1lQzdoVXBlRENCcFdZalNFdWVhN2d6STNWY1pUN3JZcGxjUFJUTXY1MlEzMm9KdkR0RUFfU1l4UUs0ek1IM01YYVhWaloyblVLNjNYVVdHT1FIOURESU9YaDZsMDhxTmJaS2hnY0g5Q3JHbVBLdllCa0pOU1pMLTg?oc=5",
+      "titre": "Employers can better support women’s health at work",
+      "source": "HR Magazine",
+      "date": "2026-11-30",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "employer-duties",
+      "section": "🛡️ The employer's duties",
+      "sujet": "🩺 Health at Work — Advanced",
+      "langue": "en",
+      "site": "hrmagazine.co.uk",
+      "publie": "2026-12-01"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEswWk9wQ1VRQ0xHcGhucHpVZnBvUksxVndqa1RxdEpJODVtOU5TY01td0lScy1icjhvR2R2NFBnRllGanhoXzE0RHZMUERjMDNvNDVLdW5LMHJrYlg5dDZoT1BRZF9yczhzVlB2VHNIdHFmU2ZUdWt3b3RuNTlVZGZvbkZIYVdVbk85bzN5MHJXWGdyZHQ1MWRZUkVFX1R6S2VtOUpHSThLbTVGUERudU1FZGpfTmdHdlE3Zi1UNzlDY1oyM3ZEVnphTVdTSUZ4YVZELVljUXJBaTc1OVBSZDhLV2VDUW56SkE?oc=5",
       "titre": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
       "source": "The Guardian",
@@ -392,6 +420,20 @@
       "langue": "en",
       "site": "theguardian.com",
       "publie": "2026-11-29"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUJwaXYydy0tX3FQV2lVbmJsbkstdlJEeGkxQW8zZWZiVVdONXoyTTJkclJ5b3piQmhuMDYzdEdSc0JxdUFZTzVVWHRTSTUtSk1WM0l1U05QdVY2VmlUYjV3UTlNZVgzSGpZZzh6Zk9lVGR4X2JhenkzMWJ5eWVnaU1LQmJrMlRTMndmVDhReFZSRnM3YUJZTjdyb293SDV6dFU4QmxzZXEwdWEzV2NPSjBnWTk?oc=5",
+      "titre": "Kevin Eyres and the social network for grown-ups",
+      "source": "Campaign",
+      "date": "2026-11-29",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "social-networks",
+      "section": "📱 Social networks",
+      "sujet": "📢 Digital Marketing — Beginner",
+      "langue": "en",
+      "site": "campaignlive.co.uk",
+      "publie": "2026-12-01"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnAxTmY4TUdQTUR0a0F0c3BKZ0oxRVdKdXBfV3dLa2d0VDg4ZGZuaXZsU3lOZjhQdkJwZlZqZ2VhdXZBbnFrWGdhTmp3ajl3WGRNcFBTMUtocnFhWkxlSUtlMnk2b0VlXzFtR2hyUkN1d0FaaGdlWXZBc052TEh4UUk4T2JWbGpvR293aTI3M01lQUpoZ1V2QjNTZjVyTlFQTTdJaDBQMmpDX2p5MUs0UE53?oc=5",
@@ -590,20 +632,6 @@
       "publie": "2026-11-24"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWJadmJYNENESS1scFByMjcyVGRpcllIVjdzeEZsNVR2QmZ3T2xwN1RzMG9nczdweTJtaFhkdjZQRHYtaW9qclFMUWI1aXluQnJyR1RacTFNUmFOeklnRFgxUHRlRzZPLWN5alhTUFZwc210azR3Z0xVWklCd0NnVVcybmk1djJ6NnF4d2JjWmJPTWlVdHJGWUV6T1JiZHk1NTBpYTNuQ0FTeHprTnBDVXhGQ2E0QTNxdTFN?oc=5",
-      "titre": "British retailer Next downplays data breach at tech supplier",
-      "source": "The Register",
-      "date": "2026-11-23",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "data-breaches",
-      "section": "🧬 Data breaches",
-      "sujet": "🔒 Cybersecurity — Advanced",
-      "langue": "en",
-      "site": "theregister.com",
-      "publie": "2026-11-25"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aU1ozcmVsVUx1VlhYVUZ6dG5UYVNBVmlrMDFzX1owMnRFQnBBVTJURW5FVEFFbWt3bUlPMXk3V21zb3VCb1hPcGl1WTRDZXRHOUYtenZmMzBPMGZMTUE?oc=5",
       "titre": "Californian Call of Duty cake call that started new line of work",
       "source": "BBC",
@@ -644,34 +672,6 @@
       "langue": "en",
       "site": "inews.co.uk",
       "publie": "2026-11-24"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWdmMnlPbkZsM2REb0M5dlV2b25fajhsc2JhYm50UW1xbng2cExONnNpdnlnWFZmMFZGTTlqcDI4U255SDlpRE50elhOYVBqU1JxQWs5NkR5aTdZd1Z3WFdHR2NnN0ctWk9WaFNOZE5xSFBvR21wVDRuTE1pcmNrSHhsLVdCVjRqamNfUFlaeGJQYTRkczVvdy1JRUlMQjE2NkdZYnpINWltQQ?oc=5",
-      "titre": "Perez Hilton reaches recovery milestone after mental health crisis",
-      "source": "The Independent",
-      "date": "2026-11-19",
-      "guide": "sante",
-      "page": "intermediaire.html",
-      "ancre": "recovery",
-      "section": "🔋 Recovery",
-      "sujet": "🩺 Health at Work — Intermediate",
-      "langue": "en",
-      "site": "independent.co.uk",
-      "publie": "2026-11-25"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUURFd19qZHo1U21VckYyaG1zbGh4RF8ta2ZsVENtRy1ZeWhIb0pFMlF1V2hteEhHT0VQYmRmNF8wN3gwbzF6dGFPanNVR080dnktcEQ3Y2VOcVBYcnFWM0IyckpDaTJueWFyTUl1QzJ4LTlKU1lZVVFKSUVCcGY0TXF0VHo1dHJCMF82WExsWGlTUHdNZ3lwOW9XRlhZQzlqZk9EMDluTGRER0xYM2R1YmNzcXhrdXRLbF9ZRXBGeG1uRDZWcFlZTVZGWWZTTjRCZmZBeW05QQ?oc=5",
-      "titre": "An Australian business summit on productivity? It’s about time. Here are three fantasy agenda items",
-      "source": "The Guardian",
-      "date": "2026-11-18",
-      "guide": "productivite",
-      "page": "intermediaire.html",
-      "ancre": "time-blocking",
-      "section": "📅 Time blocking",
-      "sujet": "⏱️ Productivity — Intermediate",
-      "langue": "en",
-      "site": "theguardian.com",
-      "publie": "2026-11-18"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXNIZ2EyWUpZYUJZc0ptNnNKVzlXY3EwekFfLTlVb3haZmJkalRIUXlyMDhpTW1ENW5uMmdNeUVsWWF3OTNmX3hiRzVUUWVXOHVTcHBEVUxjbHplQTZSRm9RekQ2dF9uWkVlVTdBWVAwbHdsZXZGQXFheThSb0sydnZqeWREcW9iMkQ3Mk9kXzE2UmtoTi1ieHlyN0gyMjlMZEpiNU1ScHNEeVFrdXBocDl6aEpEUQ?oc=5",
