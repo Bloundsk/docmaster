@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-02T14:32:45.027Z",
+  "maj": "2026-12-02T14:40:33.694Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
@@ -352,6 +352,20 @@
       "publie": "2026-12-02"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVhUN0FiYzctVGY1LUFDbHNld3lFa2h2ZGVONG5EZ1FoZXBWYkxQRzNwaGt0aFo5MUZHcGdXU1AzUmZQMHo4V0VvQ3hnaUphNVhVTWhzTE9tZnFhZHNTLXlXeFVUMzdCOHVjVk02WHZObmZxZW45bkF0M0pab0lMSWFieHVkeGxKcU9SS0JRMlQ1Q2ZUdGNEYm5wc1l1VUxOYmpLMXdPSlktaGRL?oc=5",
+      "titre": "Five steps anyone with savings MUST take to protect against Labour's tax raid: JEFF PRESTRIDGE",
+      "source": "This is Money",
+      "date": "2026-12-01",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "tax-on-savings",
+      "section": "🧾 Tax on savings",
+      "sujet": "💰 Finance — Beginner",
+      "langue": "en",
+      "site": "thisismoney.co.uk",
+      "publie": "2026-12-02"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekhoUU5udTZwQkViR3NXTVhwTk0xVlYtVjFxUUhrd2dHWDVXaENESjBFTUZPS3JsbXI1Sl9PLXZfa3NQOWxncFZmZk1TS0JENDZhVUpFOXVKZ3ZVUHBqUHdfeDZMaHpFS3lyU0Ywdi1TNE1hRlJ6VFFlWU1BNEk1cGtWUG5lY0JzLVBOcnJxeDNJbXE0bVZnWEFKNGdhekE?oc=5",
       "titre": "Law firm was vehicle for major fraud, judge finds",
       "source": "Law Society Gazette",
@@ -422,6 +436,34 @@
       "publie": "2026-12-01"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVp0VHc0RUkyLTE2RG92ajdrMGd5UXdva3JrcVRaQ21GWVNXQ0hKdHlKUmpMS3VzQkpqMXhkTTFmRTRHOGRDSDRtWUFJVWxsZzNMbVUtVm82ZDFMRVRuNUlkOXMxNGFkVXdwZy15Y1VmeWNDZ3hxb2VJdldUZ3NGNlFHS09SaG9uSnU0eC1GamdxcnFHc0JTazg4c0g1SFpISmZZ?oc=5",
+      "titre": "Law firm was vehicle for major PI fraud, judge finds",
+      "source": "Law Society Gazette",
+      "date": "2026-11-30",
+      "guide": "droit",
+      "page": "debutant.html",
+      "ancre": "where-to-find-the-law",
+      "section": "📚 Where to find the law that applies",
+      "sujet": "⚖️ Law & Procedures — Beginner",
+      "langue": "en",
+      "site": "lawgazette.co.uk",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zRk5zRWRzVmNmTlNwT3dhS29VVmw3N3lHUW1xWE9PYXFaYjJnYTNUYXkwTi1xZUtqbGxMbDVwc2dWVXlsYnM1V0g3QmhiSkdZTjYtcTVrTU5wMDZQYkE?oc=5",
+      "titre": "Some surgeons involved in avoidable deaths still working in NHS Grampian",
+      "source": "BBC",
+      "date": "2026-11-30",
+      "guide": "sante",
+      "page": "debutant.html",
+      "ancre": "sitting-still",
+      "section": "🚶 Sitting still",
+      "sujet": "🩺 Health at Work — Beginner",
+      "langue": "en",
+      "site": "bbc.co.uk",
+      "publie": "2026-12-02"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEswWk9wQ1VRQ0xHcGhucHpVZnBvUksxVndqa1RxdEpJODVtOU5TY01td0lScy1icjhvR2R2NFBnRllGanhoXzE0RHZMUERjMDNvNDVLdW5LMHJrYlg5dDZoT1BRZF9yczhzVlB2VHNIdHFmU2ZUdWt3b3RuNTlVZGZvbkZIYVdVbk85bzN5MHJXWGdyZHQ1MWRZUkVFX1R6S2VtOUpHSThLbTVGUERudU1FZGpfTmdHdlE3Zi1UNzlDY1oyM3ZEVnphTVdTSUZ4YVZELVljUXJBaTc1OVBSZDhLV2VDUW56SkE?oc=5",
       "titre": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
       "source": "The Guardian",
@@ -461,6 +503,20 @@
       "sujet": "💰 Finance — Advanced",
       "langue": "en",
       "site": "ft.com",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVZVZUIxNU04SEwyV0V5aFF5TVRvbERBeG1tc2pNSVRRa1EzNkVjaEtGZmY0Tm9tS2FDSmtSblNyQXg5UjhkNm1idkl1WUJLTXdZN05kZGlsYUU1Y09EamhmN2VUUHlsMEdvN25NZlpkYmhCYzZ5SGYwNjFianVXVkcwMXVjSmdOdE9Ma2hqZ25UMU90WndrYzAxNHZyZjR1OHBHbUNMSEU?oc=5",
+      "titre": "Tech firms risk prosecution if unregulated AI agents give finance advice",
+      "source": "The Times",
+      "date": "2026-11-29",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "risk-management",
+      "section": "⚖️ Managing risk",
+      "sujet": "💰 Finance — Beginner",
+      "langue": "en",
+      "site": "thetimes.com",
       "publie": "2026-12-02"
     },
     {
@@ -616,62 +672,6 @@
       "langue": "en",
       "site": "theguardian.com",
       "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS295RVF5V0RCcVdqOWlkMkpyejQwTXI2anRlY2VoNWVsTTNtaHFnS1AtVnhtSjQ2RXRUUnNsMDhESXE0Y3NJa2dnaVQ1WGJtdFp2MEw4VDdLNWFLLVdfdV9raEQ4azY2M0dNYzR3bzczeTNTQm1Xdk1YUmtBQ3NoNWpLV3lGLWZUOHNfeWhib29vWUdrcUN3SmhXSEs3Z1k?oc=5",
-      "titre": "Civil procedure: Telling the judge about a Part 36 offer",
-      "source": "Law Society Gazette",
-      "date": "2026-11-25",
-      "guide": "droit",
-      "page": "avance.html",
-      "ancre": "settling-without-a-judge",
-      "section": "🤝 Settling without a judge",
-      "sujet": "⚖️ Law & Procedures — Advanced",
-      "langue": "en",
-      "site": "lawgazette.co.uk",
-      "publie": "2026-11-25"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVU04NDJjRDJUSWdmOURBNlFKdktBV09kUHdxQ2VmUEFwZ0FKTnE0SFRpWWtBcmRJUFBscVdmYmFZVXVKWTFtdGVHeGpWaFgwUWwtT2F6Mk1JTEZ4azN6RmsyWi0zeUxQTjE2Z2lwTk1Mbkd0eTRoUG1EZ0ZWYVNaNTVxNHhhV2xzYjdEdzRKNW5NUGoxYzhmOGtn?oc=5",
-      "titre": "Hillsborough law ‘could leave families without vital legal funding after a death’",
-      "source": "The Guardian",
-      "date": "2026-11-25",
-      "guide": "droit",
-      "page": "avance.html",
-      "ancre": "settling-without-a-judge",
-      "section": "🤝 Settling without a judge",
-      "sujet": "⚖️ Law & Procedures — Advanced",
-      "langue": "en",
-      "site": "theguardian.com",
-      "publie": "2026-11-26"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcmk2OWVJM1g0TkJUOVZ4N2h3eW9FV3ZNRWlqMHFrS3F6Xzc3WU51QzVuQU5uSTlLUk9haDJhRV9WajY5blB4WGVuUXdGZU5oSWh5NWt2cFVYc1hMSFBiQkVuM2Yxc2swVWNWRGlCbGFoMFdLTkJzbmZFWklIdUFRYjhNUFp0YlYtNGNmQnNDd1Yxb2tMdGppclQtOVFGdDdDeFVNYjRva2pEaFRYNHVZMC14SXF0UmJUc3BzVQ?oc=5",
-      "titre": "Google is ‘poisoning’ search results. Can marketers still trust their ranking data?",
-      "source": "The Drum",
-      "date": "2026-11-24",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "seo",
-      "section": "🔍 SEO (search ranking)",
-      "sujet": "📢 Digital Marketing — Beginner",
-      "langue": "en",
-      "site": "thedrum.com",
-      "publie": "2026-11-25"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTNOZlBYdjBWNXBTRTdJc1FiSndtSktSZ2s4Zk5Wb2ZIazctY2lZQTV5QTc2U2ttdHQ5ejZMcDdIR1M1MWhZUW0tcWtYaV9Qd0ZDMmZxOHJJMjJsUXE2SU5iWUNtenlYLWJaTmtpNDljY2lhSjhkTFFyNWNndHdnYzliSE53WE9DanV0OVNqVXJqNE5Mb2NDLWt4c0Z0elZVTVE?oc=5",
-      "titre": "Vibe-coded software has caused a technical debt explosion",
-      "source": "IT Pro",
-      "date": "2026-11-23",
-      "guide": "dev-web",
-      "page": "avance.html",
-      "ancre": "technical-debt",
-      "section": "🏗️ Technical debt",
-      "sujet": "💻 Web Development — Advanced",
-      "langue": "en",
-      "site": "itpro.com",
-      "publie": "2026-11-24"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXNIZ2EyWUpZYUJZc0ptNnNKVzlXY3EwekFfLTlVb3haZmJkalRIUXlyMDhpTW1ENW5uMmdNeUVsWWF3OTNmX3hiRzVUUWVXOHVTcHBEVUxjbHplQTZSRm9RekQ2dF9uWkVlVTdBWVAwbHdsZXZGQXFheThSb0sydnZqeWREcW9iMkQ3Mk9kXzE2UmtoTi1ieHlyN0gyMjlMZEpiNU1ScHNEeVFrdXBocDl6aEpEUQ?oc=5",
