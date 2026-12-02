@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-02T04:43:33.826Z",
+  "maj": "2026-12-02T05:01:14.434Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaWJwZTctZ0M5b1FxbjFHd0RpVGE4akg3NU02UUk5ZE5iVnMwUXhCbkVVYTgxbTFxbEpLVVFFelBGdVRpNWhEQ1lSZWpfV2dOTkNWYXF0Y3pSME5oeG5vOGN1cmVJY2x5SmxoQzVYNjgtdkFRd1ZhNjJKbXRDMU42dXZWb1Bxc0xWVlB3Yk01dFhqMGhfd0NjX2gtbV91eHFXWDFOaW1rdjZpU3BtMVZNUi1DS2lxVDV2ZTBIa3BNNkpsaU14d3p3Qk43S1BIQXZicVVGRVV6NVBVdndmVW1hNGxIN2lDNm5Rc083UXYzV2xjWEItUlo4bl9aRU93bmwxd3hVd3FKeVRxWUE4TERicGNnR0RNYmFvMi1YN3FjRzNDUQ?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-11-27"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkdpV0U3d1NiM1JpSk5oLWJLM1RjdFVDRktCTXY2cFhGYlY4Zld6SXd4clpncGhQdUNjQmticmtEaHN1UnFPWkN1Y3pJRzI2cko4WnMtRWtIRDlfN3R4QnpaRnloVkFGQUg3a3I1LUNoQXAyS0dpTW0tS3ZSdEw0eVJWNjJkQ3dSQlk5S2VNalVJVThDbXNiSlhMUkVVX2c2RFVUMHkxV1Ruc200Zk1qd2s0TVlpWjA?oc=5",
+      "titre": "Christmas party season has arrived. Here’s how to protect your health and avoid burnout",
+      "source": "The Independent",
+      "date": "2026-12-01",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "burnout",
+      "section": "🔥 Burnout",
+      "sujet": "🩺 Health at Work — Advanced",
+      "langue": "en",
+      "site": "independent.co.uk",
+      "publie": "2026-12-02"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekhoUU5udTZwQkViR3NXTVhwTk0xVlYtVjFxUUhrd2dHWDVXaENESjBFTUZPS3JsbXI1Sl9PLXZfa3NQOWxncFZmZk1TS0JENDZhVUpFOXVKZ3ZVUHBqUHdfeDZMaHpFS3lyU0Ywdi1TNE1hRlJ6VFFlWU1BNEk1cGtWUG5lY0JzLVBOcnJxeDNJbXE0bVZnWEFKNGdhekE?oc=5",
       "titre": "Law firm was vehicle for major fraud, judge finds",
       "source": "Law Society Gazette",
@@ -434,6 +448,20 @@
       "langue": "en",
       "site": "campaignlive.co.uk",
       "publie": "2026-12-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJDelhtNmJhQ3pINC1xVUs0bENpenRIQ1E3X0pwZFB2bGN6eHZOWU9nRVNQZmZYQTdaTlM0WERXYlNtZzR3WkJQSGpWNFZFN2MxeTJNNWZwZl85Z2FjRGc2ZDRiYW85NkhVMDdqR3hkY2hfQ01kT21aTXREU0hlVXlSYXM?oc=5",
+      "titre": "Will US jobs data ease calls for higher interest rates?",
+      "source": "Financial Times",
+      "date": "2026-11-29",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "bonds-and-rates",
+      "section": "📉 Bonds and interest rates",
+      "sujet": "💰 Finance — Advanced",
+      "langue": "en",
+      "site": "ft.com",
+      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnAxTmY4TUdQTUR0a0F0c3BKZ0oxRVdKdXBfV3dLa2d0VDg4ZGZuaXZsU3lOZjhQdkJwZlZqZ2VhdXZBbnFrWGdhTmp3ajl3WGRNcFBTMUtocnFhWkxlSUtlMnk2b0VlXzFtR2hyUkN1d0FaaGdlWXZBc052TEh4UUk4T2JWbGpvR293aTI3M01lQUpoZ1V2QjNTZjVyTlFQTTdJaDBQMmpDX2p5MUs0UE53?oc=5",
@@ -562,18 +590,32 @@
       "publie": "2026-11-28"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbFpzQTdGRzVob1ZUQkhJdlY0UU9JaUpuaGo0MWl5MllsZW0xX1oyWDhReEtTZ2p1bW5RanRhQWRfbld4QmRxOGZrM2t6MlN3YW5XM0doTmxrUW9ZOWZscEh3TlhscGZRQk1aR0ROSFZBR015QUFUZ3pBSmg5eDlXM2hrbzU0T19EbzVnV0I0WXhuVVRMY19FYk1Ea0FJV3Zp?oc=5",
-      "titre": "NS&I boosts British Savings Bond rates amid competition to attract savers",
-      "source": "Evening Standard",
+      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPblBUS2ItVkN2bVhNTGlDWkROek96cGtQVjBLdGpUVXo4eE41UWRCZVpuNlRIUlUwdEVaRlo3eHRROEdoMVR6Smg5aXNMcS1zcHB4ZEwzM3AzeEl1Z3M2U2xfWDBZSlI2V1RkZEFZb0VnTFYyOWlXRmxua2N0TFVWaldpOUNCcko3RWNaSkQ5MTRQRlIxdUpsQmJVcG92cE9RZnpMazl4WjhCS0NxRE5YUlV6NWRFSHJp?oc=5",
+      "titre": "Times letters: Decline in productivity of NHS hospitals",
+      "source": "The Times",
       "date": "2026-11-26",
-      "guide": "finance",
+      "guide": "productivite",
       "page": "avance.html",
-      "ancre": "bonds-and-rates",
-      "section": "📉 Bonds and interest rates",
-      "sujet": "💰 Finance — Advanced",
+      "ancre": "energy-not-time",
+      "section": "⚡ Energy rather than time",
+      "sujet": "⏱️ Productivity — Advanced",
       "langue": "en",
-      "site": "standard.co.uk",
-      "publie": "2026-11-30"
+      "site": "thetimes.com",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNjFnQlF1czRDTHdVdU9MZzFLV3d2dkN3czh1NGlkdGkydkhab2txamZQTDN2MlFQaVNvSmxmejVNc1JGX1JPN0RXanFENXlEZG9DaHloMTBpM0MxNFFOaXJPX1NpbXdQeXFseFViOGoxY0tmcm9DbjdYQnZlbkJpVWtKNVpBZWU0cTZKbVNvVjQ2R2NBUDI0RmtZSy1LRTA5cVFncjdqUVYwb3MzcTItTTVVV2F0NnB5cjFWYzZ3?oc=5",
+      "titre": "Thursday news quiz: Plagiarism claims, eye-strain games and a stranded little bear",
+      "source": "The Guardian",
+      "date": "2026-11-26",
+      "guide": "sante",
+      "page": "debutant.html",
+      "ancre": "eye-strain",
+      "section": "👀 Eye strain",
+      "sujet": "🩺 Health at Work — Beginner",
+      "langue": "en",
+      "site": "theguardian.com",
+      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS295RVF5V0RCcVdqOWlkMkpyejQwTXI2anRlY2VoNWVsTTNtaHFnS1AtVnhtSjQ2RXRUUnNsMDhESXE0Y3NJa2dnaVQ1WGJtdFp2MEw4VDdLNWFLLVdfdV9raEQ4azY2M0dNYzR3bzczeTNTQm1Xdk1YUmtBQ3NoNWpLV3lGLWZUOHNfeWhib29vWUdrcUN3SmhXSEs3Z1k?oc=5",
@@ -629,48 +671,6 @@
       "sujet": "💻 Web Development — Advanced",
       "langue": "en",
       "site": "itpro.com",
-      "publie": "2026-11-24"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aU1ozcmVsVUx1VlhYVUZ6dG5UYVNBVmlrMDFzX1owMnRFQnBBVTJURW5FVEFFbWt3bUlPMXk3V21zb3VCb1hPcGl1WTRDZXRHOUYtenZmMzBPMGZMTUE?oc=5",
-      "titre": "Californian Call of Duty cake call that started new line of work",
-      "source": "BBC",
-      "date": "2026-11-22",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "employer-duties",
-      "section": "🛡️ The employer's duties",
-      "sujet": "🩺 Health at Work — Advanced",
-      "langue": "en",
-      "site": "bbc.co.uk",
-      "publie": "2026-11-22"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMW9Cb0tQbkUtYUR4ckpuTXZuZHV5bWZjUEpib2lDb1ZSQXZGZXlsMGNkSHFnOUV6XzNEOEJSdjJycFNqY1lvOHEwR2FyUzFNVjRVOFl6dDV2Qkdxd1hzT3p4VEt6d25XU2pwRUZpVUprY091UXBLRVMwcF85bWhKMTROYXV2a3NxeXN2TDJGRWNQdXFyTzRFTGJiWW1lSy1MVDZUeThOS3hsRU02TE9PRkphTG0yRG5YWGxrRGtSNlJTckc4cGEw0gHMAUFVX3lxTE05V0l1QV9fY3lUNXJFQjVPbVBveFhtdjBZekMzVHlRNTE1Y1ppZk9MTjBIQ0drVV92cUxOWjB6SzYybHg0UmxvWTZkTXYtVURSRGRZVTlSRHdibERvbjNvSXhSc19kTDZOMnc1by1vbGxhMG5PNllKcm9SbEVldUE4aE1pczVidzYtTEdDVmFWZFRXM1RCNXRKYlYyUy1acTVGWnJKaU4wbnoxUzd5dGgtOC1pVWoxc19hTnkyekhicEZST3BuQi02Wjlfeg?oc=5",
-      "titre": "Can gilts help me limit how much I pay in savings tax when it's hiked from April 2027?",
-      "source": "This is Money",
-      "date": "2026-11-20",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "tax-on-savings",
-      "section": "🧾 Tax on savings",
-      "sujet": "💰 Finance — Beginner",
-      "langue": "en",
-      "site": "thisismoney.co.uk",
-      "publie": "2026-11-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN1phd21KU1ZPMnhwUEUxeDFwMEdINUZ6SURTNWVRdWVWQ2RhcExMMHpoMEZHVk9Od0d6bWZyRTVCZll6MU9LbjFZR2dLRk1rRVpaaUo4ZkVwZXQ3NlRBd2RIdEtFM2NyUnpMOTFZM2l2UEFub0hUSE1CdUxtN0JtOXRQdml4cTVEX1FpaUY4NGV5RWtoQzZnZ3RRYnpFUHNkSlducWdYVVlxeHhXZkVUTA?oc=5",
-      "titre": "I get interest from my savings and rental home – can I make it more tax efficient?",
-      "source": "The i Paper",
-      "date": "2026-11-20",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "tax-on-savings",
-      "section": "🧾 Tax on savings",
-      "sujet": "💰 Finance — Beginner",
-      "langue": "en",
-      "site": "inews.co.uk",
       "publie": "2026-11-24"
     },
     {
