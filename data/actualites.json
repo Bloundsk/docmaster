@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-02T00:19:30.165Z",
+  "maj": "2026-12-02T04:43:33.826Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaWJwZTctZ0M5b1FxbjFHd0RpVGE4akg3NU02UUk5ZE5iVnMwUXhCbkVVYTgxbTFxbEpLVVFFelBGdVRpNWhEQ1lSZWpfV2dOTkNWYXF0Y3pSME5oeG5vOGN1cmVJY2x5SmxoQzVYNjgtdkFRd1ZhNjJKbXRDMU42dXZWb1Bxc0xWVlB3Yk01dFhqMGhfd0NjX2gtbV91eHFXWDFOaW1rdjZpU3BtMVZNUi1DS2lxVDV2ZTBIa3BNNkpsaU14d3p3Qk43S1BIQXZicVVGRVV6NVBVdndmVW1hNGxIN2lDNm5Rc083UXYzV2xjWEItUlo4bl9aRU93bmwxd3hVd3FKeVRxWUE4TERicGNnR0RNYmFvMi1YN3FjRzNDUQ?oc=5",
@@ -14,6 +14,48 @@
       "langue": "fr",
       "site": "ouest-france.fr",
       "publie": "2026-12-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzdzUFh3Nng4c2JvNnlWMERVNVZjOVFFZVFneWt4ak4wQkp3TVlFb1BHUUh5X21WQWM5c2d4czQ2MUtNOS1WNzlDcHVyWDdoWmdhVlBxei16VG1TSzh1Y3JCZGFXdnNhdURFX1hBVk1WSmVkeVdadkNhb0FyMS1WcTJB?oc=5",
+      "titre": "Fuites de données : au tour du CHU de Bordeaux",
+      "source": "Next",
+      "date": "2026-11-30",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "next.ink",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JFa1l3WlpFSzZ4M0Q1eVpuYmVKeWJyMkVZdDBscEdoZDBZZ09oTTJkUDcwMEhIcTFBSEhKYUtCUVIzNktXaTdSMTdRRXRRY1E3RFN4cnNYNzBVay1sTDVJT3FQajMzVExJTEo3LXV3bnlEcmZHMXVhR0U3aVRqSVVYT1kySTNfLTJvcTJqc3hvNGo0QjZqSGhPeUNMWUk?oc=5",
+      "titre": "Finance : l’épargne durable fait campagne",
+      "source": "Le Nouvel Obs",
+      "date": "2026-11-30",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "lépargne",
+      "section": "📊 L'épargne",
+      "sujet": "💰 Finance — Débutant",
+      "langue": "fr",
+      "site": "nouvelobs.com",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWszVVJ1aXh1c2tSRWxVWEpIVTFwZnByck0yclFva0RSY205TkYwa0dKVS0xbnBSNlAyaUh6dFBWZlNiUEJSZ0drLWd2QTladkZ0YmthM1ZYSmlGVmswVG0yTS02ejNGb3o0aC1iWl9fSGtYaG9lR3RXcGRDUVFCUUs0eVAyS09QSE16aXQ2blMwejdVWlUzTzJyOGFBQ0ktbkhyNA?oc=5",
+      "titre": "De faux plugins pour Claude Code volent des mots de passe",
+      "source": "Clubic",
+      "date": "2026-11-29",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNV181Q0lRZHFJRkNZUkMxN2YtYjN1aFRrQzVxNVJPbHF0OGZMYTliR2Z2ZFF5RXlQYVB5Z0NaYk0zcDljX1JyU0w4b2NnenVwSzJuRDhsZXlsZkdjTWtHdFlzWXlfTkE5bktlQURmV0hZRkFmRlVmVzhlUzdidElPbkhqb1RoMDg4UlNubWM3c2RYNXJWeFFtV1FjRE5qYlc4R296ZnEtcjBhclZkMk1sb1FheTVRTl9EaUNIb3J5TjZVTklyYTAtNVcxbmRONy02UUVBSkFBdUdmb0daSF9JRm15SnNtckVLWTRza3lCOS1icDFKdHJoZlhIUVNuWlB6RG5sWXhnczNod05Na0JmU1VwNlZLR0tKMHp1aGdB?oc=5",
@@ -42,6 +84,20 @@
       "langue": "fr",
       "site": "lemonde.fr",
       "publie": "2026-11-28"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcUppYjdOSDhBRFZQcVJ6dnpic1pYLUh3eWxZMnFZNkFUZDA0UjdmdDhISEctZFhGQ3ZtR0dhSXozaTh4UE5qOU1VX0pRXzk3d244eVFzU0hkNUYzWWtRajh3Qnk0LWtyMk4xVktNNWFCZVUtbDc5dUh2NTBaZEdFVW11NDlfZ1lqb0s4amk3U1ZTSURQclZDOTRiU0xjQXR4VWRZSW4wTzNMaHl0eWZkV0JlR2FETjlZcFRvRDQtWjRnM3lualJabTIwZ1h3TjVPekRzdVdxWEtsa0R6bGNmbTAyaVdDUWltRlA4WEEtOG11ajgyc3phMkg0eDZNZ0JrRkdwSk9hcDViUQ?oc=5",
+      "titre": "Présidentielle 2027 : les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse des candidats",
+      "source": "Sud Ouest",
+      "date": "2026-11-28",
+      "guide": "ia",
+      "page": "intermediaire.html",
+      "ancre": "choisir-un-modele",
+      "section": "⚖️ Choisir un modèle",
+      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
+      "langue": "fr",
+      "site": "sudouest.fr",
+      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNmlvcUVteXctUE4yQ3JMX2VLU0RnOFpFQlUwTE1wejJMMF9jX1V3NEFjT243RjctUDM2RUl4d3IteVI4Yk5kbjFxUDhmQTcyeVplR21QWGExZ3V2aFlMS1NnTFBZYlFuRU9QUGoydnFfWGg2eHpaQjdCYUZDMnpXRHJ4NXdMN1JYM2dCeVdWTlRsdEl4RVd3YzlaQWNlSVFDR201M3U0eTdJeTNrRjRPTnJXbURiZFU2QWNUZHRTTndUdnJhNF9BUlFROXBLbU5FMy16ak5UUUZQSGxiZjRjRE1xdWVWZkVEbVk4?oc=5",
@@ -98,6 +154,20 @@
       "langue": "fr",
       "site": "banque-france.fr",
       "publie": "2026-12-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbms5T3dCdkFjRC1EWF90dGx3aFhGdHVjSmxIdENBOHdZaHFidVNwWjl6M05GM3NwNU5kMXFLRTVKVWdKNThCSTZueFoxTHB3T3hJa0k4VkJ4VzMtc3g1eUt1TmI0N1FkRUh0MTVpQTlSZk9Kd25NYTVKVHZTOWNPNXotaFlNb0x5WVZnTUJnNUhXbHZ4bC1CamI5STFkVVVRVXBBSWNnSUdLS2J3VEZwaWpaRUFFLUJjTFNRdngyRnlwdmNkS21RR2d2d3Z3SXZNTlMweTJvWU5zcXlsbGRlNnk0dms?oc=5",
+      "titre": "pCloud Pass a bien été victime d'une cyberattaque, l'éditeur assure que vos mots de passe sont en sécurité",
+      "source": "Clubic",
+      "date": "2026-11-27",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1pGc2pZdzMxTmNyQ3o4NVIxZlpwb0lQSGhEdEhveUlhQzRCQ1ZVbnVmZjNvZG52bnBRa085NWp2TG9XRzlQbHlYWE1VYk1kVkpQdkpmUU1rNXV2ZXQ4ODdFM1RPVlVqaVJjWjQ1MmlZbWMxOFgxTldvckFZUnh5enNtX2RQelhJajd1RkVyVDhYcTJVSEViMlRZdDQtZE9TS1A3Z2ltdklQZFZ3d1FmRFJ1UG9SMV9QYWRPNA?oc=5",
@@ -198,20 +268,6 @@
       "publie": "2026-11-28"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNb2djelNEVVI4eEoydDlDVTRVTDZSRGpaM2NRYThvT3U1RDhlRHJMRTQ0ZHd0R25DWl95Y180Y2Z6ZjNpd3hvaG5tMHhHNGZvREN4QVRETTVYb0RjQ3VLV1hQbGpRSlZlM0YyWXBJVGJqbHJuNlpCcHA3ZlpMVElWU3pmeDQ5M1dNMjV6NWpXLVdYZnJjQlNyS2hjeU9mQkMyOUZrRmpJUDVja3lZTm00MTFtRDZ1NVVnNllOeXZVcmswbjNnMVN0TEcwVE4wa1d6TWNmWVd1WVg5Zkk0QjF2ZUdiMUhDVElDWDRGUzJXc1dONTRjSFlzZ0dsUVVSbklZd3BUbFhTUHNFQWstU09iYW0waW4yNkRCSVlIQ1NaYUlVbkdx?oc=5",
-      "titre": "1Password victime d'une fuite de données: ce que l'on sait de la cyberattaque qui a compromis la sécurité du gestionnaire de mots de passe",
-      "source": "BFMTV",
-      "date": "2026-11-26",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "bfmtv.com",
-      "publie": "2026-11-29"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HR2FJWTVEbWFhaFRvTUx0MEhRRXpQWVZtSkZFTE5aeFBDZF9qQ05WcDZRanpPNWRYVkFSQzlOR1ZObWl6ZWFzTjhvbUFNWFFZSXc?oc=5",
       "titre": "Social : l'actualité des réseaux sociaux, Facebook, Instagram, LinkedIn, Snapchat...",
       "source": "Blog du Modérateur",
@@ -280,62 +336,6 @@
       "langue": "fr",
       "site": "ladepeche.fr",
       "publie": "2026-11-27"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYjdDZTIxRkYxWGl5WFBESTFDcTBPY2V5aFQzMU00T0RCWmQtem9WaXFjb0V0d3V3cllKSTkwYVROcEwzWWZqR2x6eGxZQXBJbEFwSURjMlBTMzVyUnJVY1JfS2RPMjZsVXlROWllS3NQYUFoam01clRhQTdVM1hXdVpNN0RwNlJlR2tfWkdYcHBZVlRISWViY09SMlJsM1R5QXpqelhJeURtQUZpYWpmWnhxSS1NREUwc21wLXdJN1pWaV82MlRHYVA1bkJpdTY2SzRiMXByeldhZw?oc=5",
-      "titre": "Budget de l’UE : Emmanuel Macron menace de mettre fin aux négociations faute d’accord en décembre",
-      "source": "Le Figaro",
-      "date": "2026-11-25",
-      "guide": "negociation",
-      "page": "intermediaire.html",
-      "ancre": "la-zone-daccord",
-      "section": "📏 La zone d'accord",
-      "sujet": "🤝 Négociation & communication — Intermédiaire",
-      "langue": "fr",
-      "site": "lefigaro.fr",
-      "publie": "2026-11-28"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1BZY1RxeHRjS3V6LUZlQ3N5R3d3YUdNTGtXR2EwREVkQUdFaVl4S0h6bFpmcDdfY01jNzRtazVXQ1ZEanNMdzhvbHV0cldiaE9EcUgxRGFhRVRsMUdlOGJBQVhuam00bGNBMXRiVTBENF93Si1zbjR1TlByVzZoZ1NvQ1c4UXZmOHZjZzBiWXlONHN5ZF9QdlBXUEs3SENGbnlxakFZb3hjbHJucjFQV0hnU0hSSnJMaWJ0NWlWZlZ3SHQ0?oc=5",
-      "titre": "A Perla Rara : le soin personnalisé comme modèle économique",
-      "source": "Radio France",
-      "date": "2026-11-25",
-      "guide": "entrepreneuriat",
-      "page": "intermediaire.html",
-      "ancre": "modele-economique",
-      "section": "💰 Le modèle économique",
-      "sujet": "🚀 Entrepreneuriat — Intermédiaire",
-      "langue": "fr",
-      "site": "radiofrance.fr",
-      "publie": "2026-11-29"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYl9wTm1qTnNDN3daZGJrOExBelRRZWhoT3hDWDhZQ28yNGpkSUdsbFdEZlZnNm5PSkF2Yk8ySjBfUm5oYkhjdzhHLTE2TVVCdV9yWklOR1IweXYxeEhlUXRoSERBOWJGeHVtWUFTdjZBM2hNT3NSRHpJX2ZxZGp3dWFHX3NDZVU5bl9GeE43NnNHVGNrNEphWDZiTWliQ0hJWjZ1ZmpsRVJESDBpRkZGTjVMaWs5QndEZlVfWWRUblRqdzh3aXk1Q2Z6UXlmcEoxeVdxOFl0WlhQOWM2TFE?oc=5",
-      "titre": "Architecture, objets, tapisseries : notre sélection de livres pour découvrir les signatures du design",
-      "source": "Le Figaro",
-      "date": "2026-11-24",
-      "guide": "design",
-      "page": "intermediaire.html",
-      "ancre": "architecture-information",
-      "section": "🧭 L'architecture de l'information",
-      "sujet": "🎨 Design UX/UI — Intermédiaire",
-      "langue": "fr",
-      "site": "lefigaro.fr",
-      "publie": "2026-11-24"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYm5ScVAtcXVSWlZXVDVhRzNZcUJHWEpwQUh4UHJZSFp3T215UVZnR05TMUZVTG55a05vSVFWT2E5QUJQbDdjckFnaUlMY3dmX2ctWVljRklKbnhnVC1CQktqUjNZRnRHc2NtejNQLUhBVXJhdDJHaFNNalVUQkJVdWVLWkQ2NHZGNUxqM0EydWpYZG1LOXNacUEzdjhlUjZRdUNMT2E4NHZyOGFD?oc=5",
-      "titre": "Data Brokers : le commerce des données personnelles.",
-      "source": "Journal du Net",
-      "date": "2026-11-24",
-      "guide": "data",
-      "page": "debutant.html",
-      "ancre": "la-collecte-de-données",
-      "section": "🗂️ La collecte de données",
-      "sujet": "📊 Data & Analytics — Débutant",
-      "langue": "fr",
-      "site": "journaldunet.com",
-      "publie": "2026-11-25"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekhoUU5udTZwQkViR3NXTVhwTk0xVlYtVjFxUUhrd2dHWDVXaENESjBFTUZPS3JsbXI1Sl9PLXZfa3NQOWxncFZmZk1TS0JENDZhVUpFOXVKZ3ZVUHBqUHdfeDZMaHpFS3lyU0Ywdi1TNE1hRlJ6VFFlWU1BNEk1cGtWUG5lY0JzLVBOcnJxeDNJbXE0bVZnWEFKNGdhekE?oc=5",
