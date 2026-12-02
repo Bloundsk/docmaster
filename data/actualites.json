@@ -1,6 +1,34 @@
 {
-  "maj": "2026-12-02T05:37:16.082Z",
+  "maj": "2026-12-02T14:32:45.027Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
+      "titre": "Intelligence artificielle : Google transformera son moteur de recherche en agent (très) personnel dès 2027",
+      "source": "Sud Ouest",
+      "date": "2026-12-02",
+      "guide": "ia",
+      "page": "intermediaire.html",
+      "ancre": "outils-et-fonctions",
+      "section": "🔧 Les outils, ou comment un agent agit",
+      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
+      "langue": "fr",
+      "site": "sudouest.fr",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcGt5X1JIVTB3ZVBSYk1Zakwzbkl4SzRBSEtsM3ZvVFVtVHdCaFVIVWZoNWRkZjV2YV9HSWRtV1BwSEdTbVcxdXhFa2RQLTRQNlZxMzJBTno4SWF0OXBDdU5ZcV9kMS0yaV83dm0tNFowNnVJVE9raWRFR3RKSFd3WVZteGYzazhySDdsQ1dGQkExWUFJb3hpdWVlaDdYTFNPeTRPVGFlbEFwVldUMGtPNGRiNllOcVlFTE5kZFlacER1VTRNRlpEWllsa3d4RHo4U2g2b2RObExwVlMyelNvV3V0QVNhdXU4Z3ZCaWJhTzRlRF9zc2hnczk2SnpSbzVTb3pDVGc2RUhVeFdHYzdyQXlFZjRqaHhLNnc?oc=5",
+      "titre": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
+      "source": "Sud Ouest",
+      "date": "2026-12-02",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "sudouest.fr",
+      "publie": "2026-12-02"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaWJwZTctZ0M5b1FxbjFHd0RpVGE4akg3NU02UUk5ZE5iVnMwUXhCbkVVYTgxbTFxbEpLVVFFelBGdVRpNWhEQ1lSZWpfV2dOTkNWYXF0Y3pSME5oeG5vOGN1cmVJY2x5SmxoQzVYNjgtdkFRd1ZhNjJKbXRDMU42dXZWb1Bxc0xWVlB3Yk01dFhqMGhfd0NjX2gtbV91eHFXWDFOaW1rdjZpU3BtMVZNUi1DS2lxVDV2ZTBIa3BNNkpsaU14d3p3Qk43S1BIQXZicVVGRVV6NVBVdndmVW1hNGxIN2lDNm5Rc083UXYzV2xjWEItUlo4bl9aRU93bmwxd3hVd3FKeVRxWUE4TERicGNnR0RNYmFvMi1YN3FjRzNDUQ?oc=5",
       "titre": "Anthropic a ralenti le rythme de développement de son nouveau modèle d’intelligence artificielle",
@@ -55,6 +83,20 @@
       "sujet": "🔒 Cybersécurité — Intermédiaire",
       "langue": "fr",
       "site": "clubic.com",
+      "publie": "2026-12-02"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXRLTEJYSFl4V0E3dVdQYXowZ1RpbWt5dVJ4TVQ1N19VWFRMaU5LVFVfaGZtZTZHWDJ0RTc1cm1FZTZSTXZPaVpraHRuS2FMcHh4aU1hYXI5Y1VVTGxxRWdrSkJWNEdTRHBaalExSkhFYWFya050VnBjaWsyZ0luODhOTjFaZTZEeHFBWDIyOGdWT1NjYUs2ZzhGN1N5QTNMUzI5ZDQ5Y2tweTM0VHZmLXFJS1ZJYURvOHZYc05qOENoSi0wbmZzLVhRZmFuNmdERjNjSjVreXJ4dTI5QVk2aUNaTWpDUUJCbkZNQUVDVWI1QjF1Ymc?oc=5",
+      "titre": "RSA et prime d’activité : les bons réflexes pour déclarer vos revenus à la CAF",
+      "source": "Radio France",
+      "date": "2026-11-29",
+      "guide": "droit",
+      "page": "intermediaire.html",
+      "ancre": "declarer-une-activite",
+      "section": "🧾 Déclarer une activité",
+      "sujet": "⚖️ Droit & démarches — Intermédiaire",
+      "langue": "fr",
+      "site": "radiofrance.fr",
       "publie": "2026-12-02"
     },
     {
@@ -268,20 +310,6 @@
       "publie": "2026-11-28"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HR2FJWTVEbWFhaFRvTUx0MEhRRXpQWVZtSkZFTE5aeFBDZF9qQ05WcDZRanpPNWRYVkFSQzlOR1ZObWl6ZWFzTjhvbUFNWFFZSXc?oc=5",
-      "titre": "Social : l'actualité des réseaux sociaux, Facebook, Instagram, LinkedIn, Snapchat...",
-      "source": "Blog du Modérateur",
-      "date": "2026-11-26",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "blogdumoderateur.com",
-      "publie": "2026-12-01"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMFZzMGw5Z2JRTXgzcE81blhwX25zcmhibHZlbWwtVU01MVBPMXNFQ2JPNEFXdzc5aGxNVlJyWXhMSThaVk9oZko2akVvYzduUTZEdHQ3aHBLa29tZlRlN1hxelFESWhUdmZwMi1jZXpSUHpVWXJaY3MwUUZNN05kdUZMQ0dWM1NkcGtZMFJjbE9PT1FrYXV3OE5Eck9XQS1ldnNwT1YwR2pFV245NzY0SWwzc1Q2VkhEdGdZRC0wVlBUb04zY1FnWTlmTUNHcW9iZEEzSWw0cVlQQzdLd2gzSGo2b3Vvdk1CeUJaY0Zwa2Z1am84eXAtS09jaVEyV2tyTXpfaW1qakd2bzEzeXgyUVFn?oc=5",
       "titre": "« 123456 », « Admin », « password » : pourquoi nos mots de passe nous rendent souvent ultra-vulnérables",
       "source": "Le Parisien",
@@ -308,34 +336,6 @@
       "langue": "fr",
       "site": "lefigaro.fr",
       "publie": "2026-11-26"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWHFXVFhVZ1FZeldGX005aEpoTU94ZWxINGZUZU03bmpFSk5rempjTzBFTVlRMXA2ZXhfemhqMHRhX0R1cHVqc2N1aWllRUpGeG15OWFmTHV6WEJNSHI3WmU5c0d3Vml6R1BTbFNNaERGVFJESjZzOVk4UmJOdllCaVhvUk4tUDNLYnJsNENGcmh2Y3NWMEhtTFJxd003N1NhcmZuSzVidV9sUFl6NDNMelN2TWh3Z3RCWkFteFBsQlZTWTd2dkZtMlJTV0JRc2JBNXNPbkpSTkVvX3c3bmszcTdnVmlCdG9LbUp0ckZUckFITXBOUDRGaXhPaURoVENyUUtmQUc3MXFxWERKN0J0TGNzYWdxdUFkaEE?oc=5",
-      "titre": "Intelligence artificielle : LLM, modèle, token… Nos articles pour comprendre le lexique de l’IA",
-      "source": "Ouest-France",
-      "date": "2026-11-25",
-      "guide": "ia",
-      "page": "debutant.html",
-      "ancre": "quest-ce-quun-llm",
-      "section": "🧠 Qu'est-ce qu'un LLM ?",
-      "sujet": "🤖 Intelligence Artificielle — Débutant",
-      "langue": "fr",
-      "site": "ouest-france.fr",
-      "publie": "2026-11-26"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdFl0by1teFhtOHFoVWI3cHBXRlVRVzgxd0tMY0cxMnV0M09TaFdQdmJOYWNaenUydWpvcmFpc1NoRmJ4NEdzTHV6OHpmX1M1MkRJRTdWUm80SjYtTXRmTVNqSGRVUUNmTV84S1BwWTkzSFBmWFBtQ05QWmFmaHB6MTdCZVV6Y0lfbVp0VVItYTJuMW9yLXNVTjhSSU9DZ29YSi1oaElsUENNUzRHU0lDSkhZUlc3U2xmVl9rQ2M4WmVCSlVuWE1tUHA1NWdaOHU4QS1jTnU0LURvNVZ3U002eE9iSmRDaEZ4UGJBV3luZ09jS2tGdnhxZFJZNlpiUVVPSF9SWHUwRjhYT3RFQUZUbUkyV0RkNV83V0tvMFl6bGI1aEhlZ3c?oc=5",
-      "titre": "DÉCRYPTAGE. Maisons fissurées : \"Des situations graves qui passent à travers les mailles du filet...\" Dans le Gers, près de 9 communes sur 10 sont reconnues en état de catastrophe naturelle pour sécheresse",
-      "source": "La Dépêche",
-      "date": "2026-11-25",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "les-situations-graves",
-      "section": "🚨 Les situations graves",
-      "sujet": "🩺 Santé au travail — Avancé",
-      "langue": "fr",
-      "site": "ladepeche.fr",
-      "publie": "2026-11-27"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkdpV0U3d1NiM1JpSk5oLWJLM1RjdFVDRktCTXY2cFhGYlY4Zld6SXd4clpncGhQdUNjQmticmtEaHN1UnFPWkN1Y3pJRzI2cko4WnMtRWtIRDlfN3R4QnpaRnloVkFGQUg3a3I1LUNoQXAyS0dpTW0tS3ZSdEw0eVJWNjJkQ3dSQlk5S2VNalVJVThDbXNiSlhMUkVVX2c2RFVUMHkxV1Ruc200Zk1qd2s0TVlpWjA?oc=5",
