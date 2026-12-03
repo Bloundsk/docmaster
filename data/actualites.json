@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-02T14:49:38.534Z",
+  "maj": "2026-12-03T05:33:47.935Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
@@ -910,48 +910,6 @@
       "langue": "hu",
       "site": "hrportal.hu",
       "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSkV3R2Z4M01xaW5waVdGMHVleTJqd1ZtM1AxSzdYT2owTUMtc055MF8xeS0xdjVFdTBIMzZKUEViMERDcjI4RGhFTm9rbVN5M1NtbC1SNG5rQnJRcl9LakRMWC1LdjFRanBCLXE5cFU3eTNxaHQ5S19HTEpxSG8tNzQyRUM1TEhrX2NndXRYTFdGSkt1enNtcWNfVzcwUG45RkgxSDNCVjBTQzlYcURkUjlnb1JXUERyNzB1VnBEZjFPM3U4c2x3VmJ3d1NGdF9UWnpuN24tQjllWVFwZ2c?oc=5",
-      "titre": "Dől a pénz a magyar ingatlanokba: lassacskán átléphetik majd az egymilliárd eurót a befektetések",
-      "source": "Portfolio",
-      "date": "2026-11-03",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "linvestissement",
-      "section": "📈 A befektetés",
-      "sujet": "💰 Pénzügyek — Kezdő",
-      "langue": "hu",
-      "site": "portfolio.hu",
-      "publie": "2026-11-10"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV2k2dE5UdldkeGZUZm9hS1gzRHRCMTFxRHpEY3VmQXA0TUdxX0hycTdEUFZEeEVYSHZRdXRTeUVPM2c5bzBnTFZpNVh2bUxMN1JlS0lJdEs3VkRtYlNpZFRqT2tLdW94WnVKZ1Myd3kyMmM2R2hBWGZ5U1JSV2F3ZURaY2s5WjVIdm5fUEcteVRlakdVbEk2dzBZanNSYk53MDVQbXRiY1UydTc4blhMel9oZ3hsc2JweWVEandFY29sZnI3dGhpaDlEMjE?oc=5",
-      "titre": "Egy évtizede éles a bolygómentő mesterterv, de mire mentünk vele?",
-      "source": "Telex",
-      "date": "2026-11-03",
-      "guide": "ia",
-      "page": "avance.html",
-      "ancre": "temperature-et-hasard",
-      "section": "🎲 A hőmérséklet és a véletlen",
-      "sujet": "🤖 Mesterséges intelligencia — Haladó",
-      "langue": "hu",
-      "site": "telex.hu",
-      "publie": "2026-11-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXFlUkFsMWdwcXg1bU8xR1NzSkc5N3pWeTFkMzZiNGt6RHJjMnFfdE9BMnlQZW92RmUwZFFjRFRsQ3pteW4wOHdYVXNENzYxTnZkTERBUWw5N3lsSVJJQ2UzM1lDZElhazF2SUhTVVNaZmtjQ3k5R2lUbzdVSzRFSXdCMGJiV3dBZ2IyNHc5bE1EZFFCVV96QTBubUJMaFE?oc=5",
-      "titre": "Változtattak az étrend-kiegészítők ellenőrzésén, az eddigi szabályok veszélybe sodorták a fogyasztók egészségét",
-      "source": "Index",
-      "date": "2026-11-03",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "lepuisement-professionnel",
-      "section": "🔥 A kiégés",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "index.hu",
-      "publie": "2026-11-28"
     }
   ]
 }
