@@ -1,6 +1,34 @@
 {
-  "maj": "2026-12-03T10:04:03.018Z",
+  "maj": "2026-12-03T18:57:12.487Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOGVfazdRLWFOUktTU3FQeDFFUVBUeUdKSnZPRkYxU1FUc3NKOVhDSmxaaGN2T3Foc21lTDYtODExbXB2SDVmRUlrS19oeXRMRThaR01Bd2o3clV6M3Zldm5VUWlvYzZkY2FDNFRieDhzTGEtSjdTOW9aVlFjbUt1UzV2dHpTMF9XVjREM1pQUjFIbk9MNXRKdFhiX21Pek9QU2c4cWdhZ0lrWjlQQnhET1FZTUFsWnlpaWlN?oc=5",
+      "titre": "Cybersécurité : face aux attaques dopées à l’IA, AWS veut automatiser la riposte",
+      "source": "ZDNET",
+      "date": "2026-12-03",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "surface-attaque",
+      "section": "🗺️ Ta surface d'attaque",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "zdnet.fr",
+      "publie": "2026-12-03"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLV9DaGY1SGpVb1JkZDg3ajdncjluTTl6U25VWHNlOE5SY0s2TllPSEs4YmgxTXlMUzdjaEVwb0tNUXRyXzBqc3NQbHZDVEFDLXZPbzgyVnp5SF93WFlEWHp5MzNTZDFjWkxzNlFrdk5kTEdKYUVYR3pNT1djRUdKejVsd3pfWnFOUkN5dkhZUU1aekVrOEJKRmtVWW5hV2FuaHduTzU2S1p0VzRKUWIxN1dyd1NUek1rckxJN21NWFFxTGMwUGtxd2tKUWhkOWs?oc=5",
+      "titre": "Mots de passe, connexion à votre banque : l’IA va-t-elle rapidement compromettre les protocoles cryptographiques",
+      "source": "La Voix du Nord",
+      "date": "2026-12-03",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "lavoixdunord.fr",
+      "publie": "2026-12-03"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
       "titre": "Intelligence artificielle : Google transformera son moteur de recherche en agent (très) personnel dès 2027",
@@ -69,6 +97,34 @@
       "sujet": "💰 Finance — Avancé",
       "langue": "fr",
       "site": "banque-france.fr",
+      "publie": "2026-12-03"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTzFjREZ2alNmeEtfcDhrXzNRS0tWLUNHbENYSDlKUGhLYmdRUXVuR0JZNHRTcEFCVHduWXhWdW9VeWNpV01ZOFoyUWJscFZVWklDNWpjcnpNT2JQSDdPRkJMNU5yNklVUnNGSERPVWdzc1hSQnZFX05pQ3JNemZ1bldFd181V2VIOXpxOFZGR1F2RTV6X2M1azlTQXVoWkJjME5KX25Pejh0ZmVMbFpMRkhIQWRmQUxTcUZFSlR1RUN4cVh5N3locFBFU0Q0anpYN2VSX2FWcFBwc3BuNWNFZWZGS1pOV3E1NmI3TVZ3UDFJalI3VVd6a1NXOV91NE5mNGQtYkM4VldvMm5GUFlfNUd1eDktVkVjUHJUenpELUEzX2NiZVJZTnQ0dFdYSjBuRHlZTW1BRjhqdzdhOFE?oc=5",
+      "titre": "Criteo, géant français de la publicité en ligne, est victime d'une fuite de données: plus de 100 Go pourraient bientôt être divulgués par un groupe de pirates",
+      "source": "BFMTV",
+      "date": "2026-12-02",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "bfmtv.com",
+      "publie": "2026-12-03"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlcwVGpGNFBJVHV5Umd1ZlBFWVhSZTRfTmw0SXg4M2hrcUhxNFdNSWxzZXc5MF9VR05iaHkwdVRlV0pZZElaSVRQMlJOaG82bHZQcHo1dUN5S0NSU21MRU1LOFFZZzh3MHRnSFZiVVpsMVMzcFNKWmVJaGs5S05BMm1xd1NvOWlRV056OWNDUjdkOHUtWWt0OVVReGwzVEswYWhKTzlGSFFPWEkxczRaQtIBtgFBVV95cUxNQ1JqV0pPU1d1bHhqT3NtdDVMQ0NLNXBuUjBXQnFqWXVhaHdhamtBWnNzNjYzeHR5ODZmZDBTNG9YN2JfY19JeW5la0ltalBNVmhfaW1yU2o2ZlpZOXItelNZcXhnQjlFRUtnVWdESElNaDA0dFZMNlNnMk84amVGOG0yTG1FbmtvUGtCTUZSbkVnbGlXX3h1bHRieldEVC1kR2JXa21PamdmOWRWdzhkOUNpTWh0Zw?oc=5",
+      "titre": "Publicité en ligne : l’INA et l’ARPP s’allient pour contrôler les spots",
+      "source": "E-marketing.fr",
+      "date": "2026-12-02",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "publicité-en-ligne-sea",
+      "section": "💰 Publicité en ligne (SEA)",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "e-marketing.fr",
       "publie": "2026-12-03"
     },
     {
@@ -254,20 +310,6 @@
       "publie": "2026-12-01"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbms5T3dCdkFjRC1EWF90dGx3aFhGdHVjSmxIdENBOHdZaHFidVNwWjl6M05GM3NwNU5kMXFLRTVKVWdKNThCSTZueFoxTHB3T3hJa0k4VkJ4VzMtc3g1eUt1TmI0N1FkRUh0MTVpQTlSZk9Kd25NYTVKVHZTOWNPNXotaFlNb0x5WVZnTUJnNUhXbHZ4bC1CamI5STFkVVVRVXBBSWNnSUdLS2J3VEZwaWpaRUFFLUJjTFNRdngyRnlwdmNkS21RR2d2d3Z3SXZNTlMweTJvWU5zcXlsbGRlNnk0dms?oc=5",
-      "titre": "pCloud Pass a bien été victime d'une cyberattaque, l'éditeur assure que vos mots de passe sont en sécurité",
-      "source": "Clubic",
-      "date": "2026-11-27",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-02"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1pGc2pZdzMxTmNyQ3o4NVIxZlpwb0lQSGhEdEhveUlhQzRCQ1ZVbnVmZjNvZG52bnBRa085NWp2TG9XRzlQbHlYWE1VYk1kVkpQdkpmUU1rNXV2ZXQ4ODdFM1RPVlVqaVJjWjQ1MmlZbWMxOFgxTldvckFZUnh5enNtX2RQelhJajd1RkVyVDhYcTJVSEViMlRZdDQtZE9TS1A3Z2ltdklQZFZ3d1FmRFJ1UG9SMV9QYWRPNA?oc=5",
       "titre": "Fuite de données chez 1Password : faut-il changer vos mots de passe de toute urgence ?",
       "source": "01net",
@@ -294,48 +336,6 @@
       "langue": "fr",
       "site": "bpifrance-creation.fr",
       "publie": "2026-11-27"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNF9Odnkwb21oeW9ORWg0alJkNUNyakczRGFBVEU3MXg5Z3NyQVMydlRpRDNmVVdZNmxjaEhaOHRFZ1JQLWNUYmVuS3NkTF9HVUpWUlZwQzBvY29jNUJLSXdramlrZkF4VUlrRlRqQXd5NlJmQ1JsTUpLX2tiOVJEa1oxNk5obkJSNnYzNVE5V3BGWGZOek1ld29MUmtLdUF4U0tKVENzV3diV3QzMnMxZDdDd2d0dmRwVVY1dVBtb01zS3k0Ung1TEs0dUhXa3VhOHBrNm1meC12VFNZdm1DbnF5alJzekVoaldoSTk3dWs2S0g2NHpTblEzNnNQVk50?oc=5",
-      "titre": "Des dispositifs intégrés aux réseaux sociaux sont-ils efficaces contre les impacts néfastes ? 2500 jeunes ont fait le test",
-      "source": "Le Figaro",
-      "date": "2026-11-26",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "lefigaro.fr",
-      "publie": "2026-11-27"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMjA5R2gweXNrSTRRVGpwZ3c2SzdJWFlfaFQ5NG53NlNjenVPeHNtNmVXalNNOFZKdlNVT21MUnluX2JfTWR4VnF2clhub3dxdHpUQkhucmFyTWUzNWNqSEpWMVBIZTZ1MWI3V1prYkdFcFpkaXZ5T09MbjMwaVA1ZmNsWDd1aHRMakFSVVQyQVVSbjVWdy1YUnRzakJrM0VtaFlLa25PQ29oTXZrZzRKZWNYbjNqX0I2UUJiS3lxSnBnblRIUzlRZ3laX1VtdGxI?oc=5",
-      "titre": "Le Sénat va lancer une commission d’enquête sur les cyberattaques et les fuites de données",
-      "source": "Clubic",
-      "date": "2026-11-26",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-11-28"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0dybG1TOHlsV2N0cE90QWxGOUVKd1RORy1wdUFoRGZpODhQM3llRG1YLV9tSzFMakNyVlFHb2JOeG14M2lJTzQ2Z2d6cHZUcjVqM3RxaHVrSlRtWm4wNGxUcktBbnQtbG5MNWpaNElwRGxoTmg4bFc2dTBtckpNa3ZKZWhQNm44UUk0TFRPcGRJMjZubGZ6NDhjN3E2d211S0MtSmtpYjhnQ1RWaDBZ?oc=5",
-      "titre": "Fini les abonnements cloud : pCloud brade son pack à vie, 3 To + chiffrement + mots de passe à 579 € · bénéfice lecteur",
-      "source": "Clubic",
-      "date": "2026-11-26",
-      "guide": "cybersecurite",
-      "page": "intermediaire.html",
-      "ancre": "gestionnaire-de-mots-de-passe",
-      "section": "🔐 Le gestionnaire de mots de passe",
-      "sujet": "🔒 Cybersécurité — Intermédiaire",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-11-28"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkdpV0U3d1NiM1JpSk5oLWJLM1RjdFVDRktCTXY2cFhGYlY4Zld6SXd4clpncGhQdUNjQmticmtEaHN1UnFPWkN1Y3pJRzI2cko4WnMtRWtIRDlfN3R4QnpaRnloVkFGQUg3a3I1LUNoQXAyS0dpTW0tS3ZSdEw0eVJWNjJkQ3dSQlk5S2VNalVJVThDbXNiSlhMUkVVX2c2RFVUMHkxV1Ruc200Zk1qd2s0TVlpWjA?oc=5",
