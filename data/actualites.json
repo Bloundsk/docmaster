@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-03T09:28:06.933Z",
+  "maj": "2026-12-03T10:04:03.018Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
@@ -702,6 +702,20 @@
       "publie": "2026-12-02"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS25PLUNCX2dicGpiNzE3b3BPM21Kckd3U3hxbXFUbmFndEdzbzc5TjRkbzJaVHJDbTZIMkJwSjF6QkN4ZHM5eXV1dWo4WURhVU1XZHRuV01nSUxOY0haRjJaVUx5YjdZRG1CdXQ2ZHRfRmtmd3lDVW5LRzhVTGtCcW5pYS1tbUNfUEM1Z3ZpY1ZqNGYt?oc=5",
+      "titre": "„Kivágja a rendőrtempót” az egészségügyből a kormány – vita az Országgyűlésben",
+      "source": "Infostart",
+      "date": "2026-12-02",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "la-medecine-du-travail",
+      "section": "🏥 A foglalkozás-egészségügy",
+      "sujet": "🩺 Munkahelyi egészség — Haladó",
+      "langue": "hu",
+      "site": "infostart.hu",
+      "publie": "2026-12-03"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXNIZ2EyWUpZYUJZc0ptNnNKVzlXY3EwekFfLTlVb3haZmJkalRIUXlyMDhpTW1ENW5uMmdNeUVsWWF3OTNmX3hiRzVUUWVXOHVTcHBEVUxjbHplQTZSRm9RekQ2dF9uWkVlVTdBWVAwbHdsZXZGQXFheThSb0sydnZqeWREcW9iMkQ3Mk9kXzE2UmtoTi1ieHlyN0gyMjlMZEpiNU1ScHNEeVFrdXBocDl6aEpEUQ?oc=5",
       "titre": "AI, vezetői kiégés és munkahelyi mentális egészség: mire számíthatunk 2027-ben?",
       "source": "HR Portál",
@@ -758,6 +772,20 @@
       "publie": "2026-11-27"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeEVJZVFDT2M0d3ZuWWcwNmYtYUtyQnp5V2hGU1BTVGhfMlZ3VUVnVDdsR1U2Z3BJdXp5eVRLYkFDUDlYTGZTcC1JU0wzUTdkME5WRzJBbndKOWtISXRuSV9RRElBSi1wVVlJRXZnbVhBU1lnbWdrS05TNm14U0lxOGhnempzMWo2NFZBNkh0akdWTlZ5cDRtVENvZEdXT2IzQ0RQcDl0eWUySS1sVW9DMXZRWWdFYV92Mm03UmFmZDhTdw?oc=5",
+      "titre": "AI és kiégett főnök: a munka az értelmét, a csapat meg a vezetőjét veszíti el 2027-ben?",
+      "source": "HR Portál",
+      "date": "2026-11-26",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "les-obligations-de-lemployeur",
+      "section": "🛡️ A munkáltató kötelezettségei",
+      "sujet": "🩺 Munkahelyi egészség — Haladó",
+      "langue": "hu",
+      "site": "hrportal.hu",
+      "publie": "2026-12-03"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYm55ZUJJMndtX1Etd1FHdmpkUjdicU1HU0txb2V2aEJhZGFuTVhha1JySGNIWDl4LU5LSTY1cFI3NDBKNHU1aWdBclFNanZvNndqWDdGTVlrTmdRVndiM25JenVYNjBJVWphQjhBcGZIVHhTaVlXUlJfWk9lYW5kUWczOE1xZnBrcHN5TzZfM2FQWVJhSnlXLUo5MklDM1djcHBhY2tzSDI3UTc4SDI4bkV5WDUxcE1rOGNoTjVtNTlXX0ZVQjJVYg?oc=5",
       "titre": "Ciki lett a munkamánia? Az új trend szerint ma már az a siker, ha van élet a munka mellett",
       "source": "HR Portál",
@@ -811,20 +839,6 @@
       "sujet": "📢 Digitális marketing — Kezdő",
       "langue": "hu",
       "site": "mmonline.hu",
-      "publie": "2026-11-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHMtdXY4ZWI5N05UbHEwWC0tRjlqZnBFVWpRT0dSZ3hjMUExbWc4aUNiSXNqdC1Eak9mOTB2M3NjVmJ2SG5tZDE1RU1DVDg0T0c1M0Q1S2o5UnB5N01HQjE5bHpMWEpHR1ZUaUFTajJVREczNTdiUUlhcHlsMzdjLTFTOC11TUJ5UjRuLUNjdjlwbHdlQkZaYnAxVQ?oc=5",
-      "titre": "Belföld - Benyújtották a javaslatot, így alakítják át az egészségügyi szakdolgozók bértábláját",
-      "source": "Index",
-      "date": "2026-11-18",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "la-medecine-du-travail",
-      "section": "🏥 A foglalkozás-egészségügy",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "index.hu",
       "publie": "2026-11-20"
     },
     {
