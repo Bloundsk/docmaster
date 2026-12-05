@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-05T16:29:03.903Z",
+  "maj": "2026-12-05T23:45:27.933Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3h3QVJTOWROU05MMGtxdUF1WmFfNWJreUVlb0ktQkQzSEVQUzJ6OTlUQ0xWM2MwOURsSjFFNXB1VmxyOFRkWTA5NEhvWlZRakF3eFNnMHlFQ3dPeGhXcTlkcGRETDhacUM0azNGVUVDbVg1dngzQXBFR2dBTFZXQXd6ci1WcmRMdTNSSFVBdE5reks0eGVLVW00UU1QR1ZWVXlBNjkwRkQ2ZC1ZbE1VZjNFNDFHZEU1SHUzcWxKTVh6Q192LXc5eGZTcXNqRTNJbGcwMTBVSUhDWW5ocmx4eUFSSzZfVXZMTk5r?oc=5",
@@ -674,6 +674,20 @@
       "publie": "2026-11-27"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdHBaaXV0alpmSG5IMlpxV0pLVU81VXVEazNnZHFZU1J6S2I2NU1raHowZkh6anBNV1pJM3FRUTdEdExxOTd3Q2VEbVBjOG9yTVJhUEhUYXFYTFg2aFp0cGRHR0VNeUZKYUVSenBhMTZodmVzQXMzS01ZN0tfSUxiYjZpdjM1VmIxdlJEZ2FYdG5zeEh5NmRsRzJ6QjNnUlJTcDREekVHdjhmeGNpR0lqeU4yaXVzX2xjWlRFZmRLV21zVVc1QkU3UmVBZXcwdl81TGhfam8tLXlMZw?oc=5",
+      "titre": "Kétszer nagyobb eséllyel mondanak fel egészségi problémák miatt az alapvető szolgáltatásokban dolgozók",
+      "source": "HR Portál",
+      "date": "2026-12-05",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "la-medecine-du-travail",
+      "section": "🏥 A foglalkozás-egészségügy",
+      "sujet": "🩺 Munkahelyi egészség — Haladó",
+      "langue": "hu",
+      "site": "hrportal.hu",
+      "publie": "2026-12-05"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlZ3SUFibV9TeWtuelVIMnlDREFDcEFpU3FXMGtTSEVoQTlpLW1WRGRyOG5udG45NlhkQ2diN2ZadVh1Z1JDTnhRUldmMS1id3dfbmZsNldWaWNGeVU5RTFpRDNkTG15VXRJcjBLZnZ5bUU0Z2Z4N2s5azRiX3lMMGRmRFpRLW9oLThGNlpZOFp5OTVhTlRhOXFoaGpENV9LYWpPR2l6VzFrb2o5MDY1N0hmRHJUQ29OWGdlME81MGhhQQ?oc=5",
       "titre": "A munkáltatóknak alig ötöde helyezi a hangsúlyt a megelőzésre az egészségmegőrzésben",
       "source": "HR Portál",
@@ -756,20 +770,6 @@
       "langue": "hu",
       "site": "hrportal.hu",
       "publie": "2026-11-29"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeWpnR21jakkzc19xNGRRWFNXV1NIMWY1V3JpcjJydUs3QlZJWXNLbTMwLTU3WnJDaDRucm9tSENGMWdQaDdZVE0zV3Y3SENub0wxbTFuaHgzazFkMWpZWUd0dW1oRm9rc3RjZDVOcm9acjBOVE9NekNOZ1pCcTIxRnhuSlkyX0dHSWZ1cHZtaEp4MjMzYjBzMmNwdGdxbWtGVUtha1JPQmNyMzFSN09IMTJuR3ZLTWdqUzc4ckRVNW54dUVUbGxkdDRQa2pfQUZTbzVQZUtDdndBNU0yMEhTam1wTnhDZw?oc=5",
-      "titre": "Öt mentális egészségi fordulópont, amelyre a HR-nek fel kell készülnie, mielőtt krízisbe kerülnének a munkatársak",
-      "source": "HR Portál",
-      "date": "2026-11-28",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "la-medecine-du-travail",
-      "section": "🏥 A foglalkozás-egészségügy",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "hrportal.hu",
-      "publie": "2026-11-28"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFFzdDhEVjl0VkF3NTJoeUp6dTdoNHJpZXNvOVdNVGs3VjJzN20yazFEdUFOOU93ZVZBTkJ2YkIzVXR3SzBCMHVxYXdvdXJVczJQYmV3bEhJX1dQRFZHOVl0QnNhcngwRDhCNDFsakd5UllReTFLZjZMaXZ2VXoyY0dMazAyMFdmeWtQdXBMZ09mampJRzRuZmtrWFZGRmR5ejYwLWJIeFZTTGZKTVE0a3Zha0xxS0loVXZtTm9MUQ?oc=5",
