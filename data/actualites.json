@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-04T16:47:45.881Z",
+  "maj": "2026-12-05T00:00:55.615Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3h3QVJTOWROU05MMGtxdUF1WmFfNWJreUVlb0ktQkQzSEVQUzJ6OTlUQ0xWM2MwOURsSjFFNXB1VmxyOFRkWTA5NEhvWlZRakF3eFNnMHlFQ3dPeGhXcTlkcGRETDhacUM0azNGVUVDbVg1dngzQXBFR2dBTFZXQXd6ci1WcmRMdTNSSFVBdE5reks0eGVLVW00UU1QR1ZWVXlBNjkwRkQ2ZC1ZbE1VZjNFNDFHZEU1SHUzcWxKTVh6Q192LXc5eGZTcXNqRTNJbGcwMTBVSUhDWW5ocmx4eUFSSzZfVXZMTk5r?oc=5",
@@ -156,6 +156,20 @@
       "publie": "2026-12-03"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNd0dLUVZ2Q3FReENDZkQ4QVNFVko3U3lYb2hOazdNUU1iQTcwM2VKYnJlU3VCS0daaTJ1OF8xaFRjRUNBcklTU1NGc0toc1d0NFhjb1E5ZHYxVUJ1UFIxS1hYR3A2X3Z6eFdyell3SmtnaDI5MDl6WVpBYTZDTGZpRklZNHl1NXNpakROMDdDZlc4dUxBbnROMXlzQVJKdHlSb044RHlWdXpFbVBJOFVteG1tcVgzS0dCcm56NExVb0hXTkdpU2JJblFvM3BTQVhXa2tSdkxJNnFmTXpFQzN0YUk4TmlrZnMtaUtoWTdjaHlRSjVkTlFoZFZ0cjduZ01ISUpjZzBFNnFyWHAtSExtcUU5cHN0b0FmdFlQeEd3?oc=5",
+      "titre": "« 10 000 foyers sont concernés par la fuite de données » : la cyberattaque de la ville de Quimper et de QBO visait à obtenir une rançon",
+      "source": "Le Télégramme",
+      "date": "2026-12-02",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "letelegramme.fr",
+      "publie": "2026-12-05"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
       "titre": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
       "source": "Le Monde",
@@ -184,20 +198,6 @@
       "publie": "2026-12-01"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzdzUFh3Nng4c2JvNnlWMERVNVZjOVFFZVFneWt4ak4wQkp3TVlFb1BHUUh5X21WQWM5c2d4czQ2MUtNOS1WNzlDcHVyWDdoWmdhVlBxei16VG1TSzh1Y3JCZGFXdnNhdURFX1hBVk1WSmVkeVdadkNhb0FyMS1WcTJB?oc=5",
-      "titre": "Fuites de données : au tour du CHU de Bordeaux",
-      "source": "Next",
-      "date": "2026-11-30",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "next.ink",
-      "publie": "2026-12-02"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JFa1l3WlpFSzZ4M0Q1eVpuYmVKeWJyMkVZdDBscEdoZDBZZ09oTTJkUDcwMEhIcTFBSEhKYUtCUVIzNktXaTdSMTdRRXRRY1E3RFN4cnNYNzBVay1sTDVJT3FQajMzVExJTEo3LXV3bnlEcmZHMXVhR0U3aVRqSVVYT1kySTNfLTJvcTJqc3hvNGo0QjZqSGhPeUNMWUk?oc=5",
       "titre": "Finance : l’épargne durable fait campagne",
       "source": "Le Nouvel Obs",
@@ -224,6 +224,20 @@
       "langue": "fr",
       "site": "letelegramme.fr",
       "publie": "2026-12-03"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORG40ZG9ZVFUtY0xXeWJKSlNKVWhLV3dVMVhvbE9TZWJtZGhtd0R0RHNHQkZxZDZkRnlUZlVjc0Q5SUxRN1dVQjRjQjRKTDEyS1Z5UmtrSS1YaTBZQ3ZVdmNvekRQMk8zWlVrckd0YWg2VEpYblJuVm40dUVJTEFJRUtFUVo?oc=5",
+      "titre": "Indépendance : un nouveau cadre juridique pour Combat Média",
+      "source": "CB News",
+      "date": "2026-11-30",
+      "guide": "marketing",
+      "page": "avance.html",
+      "ancre": "cadre-juridique",
+      "section": "⚖️ Le cadre juridique",
+      "sujet": "📢 Marketing Digital — Avancé",
+      "langue": "fr",
+      "site": "cbnews.fr",
+      "publie": "2026-12-05"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWszVVJ1aXh1c2tSRWxVWEpIVTFwZnByck0yclFva0RSY205TkYwa0dKVS0xbnBSNlAyaUh6dFBWZlNiUEJSZ0drLWd2QTladkZ0YmthM1ZYSmlGVmswVG0yTS02ejNGb3o0aC1iWl9fSGtYaG9lR3RXcGRDUVFCUUs0eVAyS09QSE16aXQ2blMwejdVWlUzTzJyOGFBQ0ktbkhyNA?oc=5",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "ledauphine.com",
       "publie": "2026-11-28"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPblRLTVVjckdldjJscWhrQjFjaXNjX1Qya0pvMmlYcGpRRXhRSFFfdVQ5RzVyd2oxMTNjaGRvX0pvWTBMOFpqZ2tmYnFEdXRaZE9ZcFpkbll2bDNzakh2SnlOdUpUOTc5RGNzaTdDM3U3alMyOWVKYlBRNlpPTWlRV2NiUHZFTWxNSzR2Z0NDVnZhempQdGV1eWs3Q21IU3E3TTNRSXp2Z0twOExTVi05TXMtanpjZ1p5eVJhTmpxcXIwcFFZTkhXOGNzOVpRZmNtUDhuX1l0RzA4Ujg?oc=5",
-      "titre": "Au lycée Jean-Vigo de Millau, le cinéma pour apprendre à lire le monde et construire son avenir",
-      "source": "Midi Libre",
-      "date": "2026-11-27",
-      "guide": "apprendre",
-      "page": "avance.html",
-      "ancre": "construire-son-systeme",
-      "section": "📐 Construire son système",
-      "sujet": "🎓 Apprendre à apprendre — Avancé",
-      "langue": "fr",
-      "site": "midilibre.fr",
-      "publie": "2026-12-01"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUx2azBGMExtUkRXeXpjcU9WV3lBdm50cHBMN3ZGLTFIeUFBM19OaGhsLUd1Q01LZkVPMUVhRlRkQWJwcTJNN3huQW9JXzRicVVMQ3RYNmw5MWFwbWFkbWh4TVl2VGxDX0NlTDR5a2VQeHBuTzRya2twLUZYQkxKUmxDc0ViRnlDV2hxNGJERXo?oc=5",
@@ -938,20 +938,6 @@
       "langue": "hu",
       "site": "blikk.hu",
       "publie": "2026-11-18"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUkp5OVhTeHVJQmhidUZwVld0UFo3NWFSVDNMRU9QWHlpdVBKaVVwX3VHZjVzNG5pR3ptS0pWWXN0eUNtTlpqbGduZmsxTU55MVNoNFhJUE9fWVlNcFdYVTBYUHkxSm9GVXV0c20wMS1yeW5KWU5vVkQ0SC1sN2o3UXlIOFNUYnVtRl9QYTFJWUJ0NkdPV0dLQUdGTHA0TjNiYUF6QTRnaWY0QVZHNDB0RXFlMFM4SUI3M0ZhNndQLU9zZFNHZ0RNSGRxTGc?oc=5",
-      "titre": "Jogellenes elbocsátás, szabálytalan munkavállalói felmondás - kit is véd a Munka törvénykönyve?",
-      "source": "HR Portál",
-      "date": "2026-11-05",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "les-obligations-de-lemployeur",
-      "section": "🛡️ A munkáltató kötelezettségei",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "hrportal.hu",
-      "publie": "2026-12-02"
     }
   ]
 }
