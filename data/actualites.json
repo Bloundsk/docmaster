@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-06T14:40:38.965Z",
+  "maj": "2026-12-06T16:29:49.700Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Y4TTF6T3pPNHRFQ3VnVHdwdjJNaUdHcXBteXg1c2trSGFicDFSQmNEekpGMVI1Zy1ibG82VFZWeS02WFByWUwzLVpHSFUxQlpfWXc1WDB1REFLbWNzWUxnQ19WSmttb1hsZkpFdVdidFpwdU9QWU80SV9MWTh6aTVvVTAyYXdCeG1MWnJwSnFRWW9FOERZTg?oc=5",
+      "titre": "Mathay. Sécurité routière et développement durable",
+      "source": "L'Est Républicain",
+      "date": "2026-12-05",
+      "guide": "dev-web",
+      "page": "avance.html",
+      "ancre": "securite-applicative",
+      "section": "🔐 La sécurité applicative",
+      "sujet": "💻 Développement Web — Avancé",
+      "langue": "fr",
+      "site": "estrepublicain.fr",
+      "publie": "2026-12-06"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3h3QVJTOWROU05MMGtxdUF1WmFfNWJreUVlb0ktQkQzSEVQUzJ6OTlUQ0xWM2MwOURsSjFFNXB1VmxyOFRkWTA5NEhvWlZRakF3eFNnMHlFQ3dPeGhXcTlkcGRETDhacUM0azNGVUVDbVg1dngzQXBFR2dBTFZXQXd6ci1WcmRMdTNSSFVBdE5reks0eGVLVW00UU1QR1ZWVXlBNjkwRkQ2ZC1ZbE1VZjNFNDFHZEU1SHUzcWxKTVh6Q192LXc5eGZTcXNqRTNJbGcwMTBVSUhDWW5ocmx4eUFSSzZfVXZMTk5r?oc=5",
       "titre": "Le CHU de Bordeaux victime d'une cyberattaque, les données de près de quatre millions de personnes ont fuité",
@@ -184,6 +198,20 @@
       "publie": "2026-12-05"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbk9TNERJZDNLUlRqcXRsYVdWVXBmQjhlaldaTGJaUnFyWGFTMGRnNXNXbHZEWDVLMDI2S1p2VnItRFFESTRKMjZybWlYaXVQTmVpSkxyOGxTbTBsT1lKalo4S2xwSWVtNGVPRktrbXFkS1JNMGZyZEwzYTdaOHpQRWJWUGVjM1BrZU1ZaUFYQ3JXZ1pQV0lVekgxM1FvbHlGNUJ2X3BTcW1PbXJiSW9NaTRMV1ZwV1o0LXRGZS1ETVJFaVJHMzQ3amFEOTVSdUhvejYxSGR1a3p1Z0lpc0pPLXI1eUpCNnNicWpsSQ?oc=5",
+      "titre": "Saint-Guilhem-le-Désert : vers une reconstruction post-incendie et une gestion renforcée des risques naturels",
+      "source": "Midi Libre",
+      "date": "2026-12-02",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "la-gestion-du-risque",
+      "section": "⚖️ La gestion du risque",
+      "sujet": "💰 Finance — Débutant",
+      "langue": "fr",
+      "site": "midilibre.fr",
+      "publie": "2026-12-06"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
       "titre": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
       "source": "Le Monde",
@@ -307,34 +335,6 @@
       "sujet": "🌱 Sobriété numérique — Débutant",
       "langue": "fr",
       "site": "lemonde.fr",
-      "publie": "2026-11-28"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcUppYjdOSDhBRFZQcVJ6dnpic1pYLUh3eWxZMnFZNkFUZDA0UjdmdDhISEctZFhGQ3ZtR0dhSXozaTh4UE5qOU1VX0pRXzk3d244eVFzU0hkNUYzWWtRajh3Qnk0LWtyMk4xVktNNWFCZVUtbDc5dUh2NTBaZEdFVW11NDlfZ1lqb0s4amk3U1ZTSURQclZDOTRiU0xjQXR4VWRZSW4wTzNMaHl0eWZkV0JlR2FETjlZcFRvRDQtWjRnM3lualJabTIwZ1h3TjVPekRzdVdxWEtsa0R6bGNmbTAyaVdDUWltRlA4WEEtOG11ajgyc3phMkg0eDZNZ0JrRkdwSk9hcDViUQ?oc=5",
-      "titre": "Présidentielle 2027 : les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse des candidats",
-      "source": "Sud Ouest",
-      "date": "2026-11-28",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "choisir-un-modele",
-      "section": "⚖️ Choisir un modèle",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "sudouest.fr",
-      "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNmlvcUVteXctUE4yQ3JMX2VLU0RnOFpFQlUwTE1wejJMMF9jX1V3NEFjT243RjctUDM2RUl4d3IteVI4Yk5kbjFxUDhmQTcyeVplR21QWGExZ3V2aFlMS1NnTFBZYlFuRU9QUGoydnFfWGg2eHpaQjdCYUZDMnpXRHJ4NXdMN1JYM2dCeVdWTlRsdEl4RVd3YzlaQWNlSVFDR201M3U0eTdJeTNrRjRPTnJXbURiZFU2QWNUZHRTTndUdnJhNF9BUlFROXBLbU5FMy16ak5UUUZQSGxiZjRjRE1xdWVWZkVEbVk4?oc=5",
-      "titre": "Les finances de Souillac sont-elles sous pression face aux investissements et aux dépenses imprévues ?",
-      "source": "Actu.fr",
-      "date": "2026-11-27",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "linvestissement",
-      "section": "📈 L'investissement",
-      "sujet": "💰 Finance — Débutant",
-      "langue": "fr",
-      "site": "actu.fr",
       "publie": "2026-11-28"
     },
     {
