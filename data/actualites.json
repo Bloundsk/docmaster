@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-06T16:56:57.833Z",
+  "maj": "2026-12-07T21:04:05.657Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Y4TTF6T3pPNHRFQ3VnVHdwdjJNaUdHcXBteXg1c2trSGFicDFSQmNEekpGMVI1Zy1ibG82VFZWeS02WFByWUwzLVpHSFUxQlpfWXc1WDB1REFLbWNzWUxnQ19WSmttb1hsZkpFdVdidFpwdU9QWU80SV9MWTh6aTVvVTAyYXdCeG1MWnJwSnFRWW9FOERZTg?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-11-28"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVh4Z3pNWHZDLVhOTFNvTXdBWHVvQk5OblJCY2FFYV9pRnN2Vi1idjd0RVVUNS1nY2NKQWUzeVNtSFhUMTI1bndzQlBOTFVWakNtbllicTdQeXVxalI4TnQ1dzRkbGxvMUNOTXlkb0xjMFFPZUlibkRfZnNpOUlTT2Y0TGNjS2JQcmlxNHo5OVhlTC1zQ09naFA4aHBjTmJveUY5UlN4RERLMF92UDMw?oc=5",
+      "titre": "UK cannot pass a law to make AI risks go away, Business Secretary says",
+      "source": "The Independent",
+      "date": "2026-12-06",
+      "guide": "droit",
+      "page": "intermediaire.html",
+      "ancre": "registering-a-business",
+      "section": "🧾 Registering a business",
+      "sujet": "⚖️ Law & Procedures — Intermediate",
+      "langue": "en",
+      "site": "independent.co.uk",
+      "publie": "2026-12-07"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUx2azBGMExtUkRXeXpjcU9WV3lBdm50cHBMN3ZGLTFIeUFBM19OaGhsLUd1Q01LZkVPMUVhRlRkQWJwcTJNN3huQW9JXzRicVVMQ3RYNmw5MWFwbWFkbWh4TVl2VGxDX0NlTDR5a2VQeHBuTzRya2twLUZYQkxKUmxDc0ViRnlDV2hxNGJERXo?oc=5",
       "titre": "Climate impacts could bring sustainability back in from the cold",
       "source": "BusinessGreen",
@@ -657,20 +671,6 @@
       "sujet": "🎓 Learning how to learn — Advanced",
       "langue": "en",
       "site": "timeshighereducation.com",
-      "publie": "2026-11-27"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMmQwN0NsRjEyOGpyLV9vMVFFd3JJT3JpeENRNUlMZUVXU0xHOWlRWHpxYnBMOU1UQ1pQTVp5bENRellfNEwwcHljcXlnQ0NKV1l0N1B6TmFpMjFUYlFVRm1qYk1vWWt2cDUxZHlNaEVYaVhTcTU2NG1pVjdoYzI5QThNaW5abDhoc05R?oc=5",
-      "titre": "Base Design refreshes global visual identity for Visa",
-      "source": "Design Week",
-      "date": "2026-11-27",
-      "guide": "design",
-      "page": "debutant.html",
-      "ancre": "visual-design-principles",
-      "section": "🎨 Visual design principles",
-      "sujet": "🎨 UX/UI Design — Beginner",
-      "langue": "en",
-      "site": "designweek.co.uk",
       "publie": "2026-11-27"
     },
     {
