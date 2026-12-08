@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-07T21:04:05.657Z",
+  "maj": "2026-12-08T05:45:24.167Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Y4TTF6T3pPNHRFQ3VnVHdwdjJNaUdHcXBteXg1c2trSGFicDFSQmNEekpGMVI1Zy1ibG82VFZWeS02WFByWUwzLVpHSFUxQlpfWXc1WDB1REFLbWNzWUxnQ19WSmttb1hsZkpFdVdidFpwdU9QWU80SV9MWTh6aTVvVTAyYXdCeG1MWnJwSnFRWW9FOERZTg?oc=5",
@@ -44,6 +44,20 @@
       "publie": "2026-12-05"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ILXlOazVIRkVObjNLdUJBTW5OU09iTC0zVDN1MkE3RTc5VXBTQUR4YTFWTGdtQklKY2VGNUJpUXlsalJpSGwyTUZVTGt1U1VVaUw2d3NtSk9fNHBGYUk5VHhuYVBZNWg3MDNZbjBISnoxRlk?oc=5",
+      "titre": "Actualités mots de passe / authentification",
+      "source": "Clubic",
+      "date": "2026-12-04",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-08"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOGVfazdRLWFOUktTU3FQeDFFUVBUeUdKSnZPRkYxU1FUc3NKOVhDSmxaaGN2T3Foc21lTDYtODExbXB2SDVmRUlrS19oeXRMRThaR01Bd2o3clV6M3Zldm5VUWlvYzZkY2FDNFRieDhzTGEtSjdTOW9aVlFjbUt1UzV2dHpTMF9XVjREM1pQUjFIbk9MNXRKdFhiX21Pek9QU2c4cWdhZ0lrWjlQQnhET1FZTUFsWnlpaWlN?oc=5",
       "titre": "Cybersécurité : face aux attaques dopées à l’IA, AWS veut automatiser la riposte",
       "source": "ZDNET",
@@ -84,6 +98,34 @@
       "langue": "fr",
       "site": "sudouest.fr",
       "publie": "2026-12-04"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PdjVzNVNwRmZzZWhjc1VlSXhhVU9JRTdVdTZDaG1SMl9LQlJvemdOMFY2MXp0bHVNcW40NUl3MlRBdW9ZR19YVng4eVNycnRsTFFiX2g0eld5STVqRnluRjV1Vnh6MFR3b1ZWX0xoUQ?oc=5",
+      "titre": "Proton lance un gestionnaire de mots de passe gratuit pour les équipes jusqu'à 30 personnes",
+      "source": "Clubic",
+      "date": "2026-12-03",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-08"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPd0lGUTl4T1puNkV4a1luMTFMeXl6Y3Y4eXByTk9JaVpIcTBmLVVXLWVidHNIRUk2dE9KQlZjOS1xcFVzdzJra3BhVEx3VUN0OUU0VTBzaHN2U1JUSkpYajJsZnd2ZVVsUzlQVFMtbU1QbHEway1FMDVVcDVjZ2NzV0otR2prUWhyR2YwUEVlYy1tdFFvS3YzN0VsVmNIeE9lcjQzQkFpTk1OeVhTU1Ezd1BBM1N2MThaaC1PYTlCeUNmak4zVlpkR3lNWGtxb1BBTVpIZUlxUlpFREtFbXhmRnNLYllFc1BPLVdNMTJ3NjQ0Sl9kWFNydVZSajhzRWt3MlJGc2NkOFB2RnotcmRNZVlyMUY5QklfVUhkQmkxOXVZUm40NXdaZVVTOXUxSXR0V3k2VUVod2dGUVhtNFd3NXBSLUlUb2s1eWFnZkhVc1B1SmRpUURtMW9LZw?oc=5",
+      "titre": "Le chiffrement de nos données et des communications sur internet est menacé par l'IA: la NSA appelle à accélérer les efforts pour le renforcer, soutenue par huit géants de la tech",
+      "source": "BFMTV",
+      "date": "2026-12-03",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "le-chiffrement-des-données",
+      "section": "🔐 Le chiffrement des données",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "bfmtv.com",
+      "publie": "2026-12-08"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
@@ -294,48 +336,6 @@
       "langue": "fr",
       "site": "clubic.com",
       "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXRLTEJYSFl4V0E3dVdQYXowZ1RpbWt5dVJ4TVQ1N19VWFRMaU5LVFVfaGZtZTZHWDJ0RTc1cm1FZTZSTXZPaVpraHRuS2FMcHh4aU1hYXI5Y1VVTGxxRWdrSkJWNEdTRHBaalExSkhFYWFya050VnBjaWsyZ0luODhOTjFaZTZEeHFBWDIyOGdWT1NjYUs2ZzhGN1N5QTNMUzI5ZDQ5Y2tweTM0VHZmLXFJS1ZJYURvOHZYc05qOENoSi0wbmZzLVhRZmFuNmdERjNjSjVreXJ4dTI5QVk2aUNaTWpDUUJCbkZNQUVDVWI1QjF1Ymc?oc=5",
-      "titre": "RSA et prime d’activité : les bons réflexes pour déclarer vos revenus à la CAF",
-      "source": "Radio France",
-      "date": "2026-11-29",
-      "guide": "droit",
-      "page": "intermediaire.html",
-      "ancre": "declarer-une-activite",
-      "section": "🧾 Déclarer une activité",
-      "sujet": "⚖️ Droit & démarches — Intermédiaire",
-      "langue": "fr",
-      "site": "radiofrance.fr",
-      "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNV181Q0lRZHFJRkNZUkMxN2YtYjN1aFRrQzVxNVJPbHF0OGZMYTliR2Z2ZFF5RXlQYVB5Z0NaYk0zcDljX1JyU0w4b2NnenVwSzJuRDhsZXlsZkdjTWtHdFlzWXlfTkE5bktlQURmV0hZRkFmRlVmVzhlUzdidElPbkhqb1RoMDg4UlNubWM3c2RYNXJWeFFtV1FjRE5qYlc4R296ZnEtcjBhclZkMk1sb1FheTVRTl9EaUNIb3J5TjZVTklyYTAtNVcxbmRONy02UUVBSkFBdUdmb0daSF9JRm15SnNtckVLWTRza3lCOS1icDFKdHJoZlhIUVNuWlB6RG5sWXhnczNod05Na0JmU1VwNlZLR0tKMHp1aGdB?oc=5",
-      "titre": "Cyberattaque au MEETT : un individu malveillant a piraté les données des clients du Parc des expos de Toulouse et dérobé des mots de passe, une plainte déposée",
-      "source": "La Dépêche",
-      "date": "2026-11-28",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "ladepeche.fr",
-      "publie": "2026-11-28"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOE1QdFc0OHVfbzd2NzlrOHgzUDMyNXgyYVpPZ3phWi00QjBmUkVTaWhmOW54cnYwc3FEZWJUUlNqMnFhRkFQdk5hYzU5TWJRQWl1ZGROVkhOM3NLaGF6SmFmSzR1SmhVVG9zSUFHNk96UHJCTFlVZFhjb3RObV9tNmpydFc3MGY4RTNjcnRPOXVGUHNvcU9lR1hSdEVWQTlxc2F0ZWQtWVJCRnppZ2VIaGV5eTlKVUozREx3VHo1RDJXakpRd2lSOXBkT0NSS18xc3FEUzZUQUxhd0dkUktmS3c3dl81UFZUaTBVTlNRbWhSZw?oc=5",
-      "titre": "« Après avoir appris à mieux gérer nos déchets, veillons à rallonger la durée de vie de nos biens »",
-      "source": "Le Monde",
-      "date": "2026-11-28",
-      "guide": "ecologie",
-      "page": "debutant.html",
-      "ancre": "allonger-la-duree-de-vie",
-      "section": "⏳ Allonger la durée de vie",
-      "sujet": "🌱 Sobriété numérique — Débutant",
-      "langue": "fr",
-      "site": "lemonde.fr",
-      "publie": "2026-11-28"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVh4Z3pNWHZDLVhOTFNvTXdBWHVvQk5OblJCY2FFYV9pRnN2Vi1idjd0RVVUNS1nY2NKQWUzeVNtSFhUMTI1bndzQlBOTFVWakNtbllicTdQeXVxalI4TnQ1dzRkbGxvMUNOTXlkb0xjMFFPZUlibkRfZnNpOUlTT2Y0TGNjS2JQcmlxNHo5OVhlTC1zQ09naFA4aHBjTmJveUY5UlN4RERLMF92UDMw?oc=5",
