@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-09T02:49:47.325Z",
+  "maj": "2026-12-09T02:57:55.578Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTVRBWU1NdVpQTkFTVEZDaTk4SUxJWlBqRTUtaWxOVHlCVnRqVDVEelp6V2gxbWdHbVpha2dtaDlHbF9aUklZanltSmNya09sOU1QSUc3emJKdGRFSVlnLW9LbmJKZEh4TWczeVB2azAzbVRGRVgtMEJaX3drTTc2YXNad0dIZ1FiS2syY1hRUVJaWjYwQ2dlaFZHeEp5Q01ieEFremdGZDh4Tkx2NzBDODJ2MEZGZXk4SEtZY0sxc3VIekxPMzBIdnJ5eUladE56cVJfbGVPdEE4LWlnMjZnLVhzSl96Z0l4ZFNvZmFhM1FSWVRvajlfc2xDLUMtX1JfWUNiaTEyUUVPQjhoRmZNNU5fczJxeURHdmd0VXF2TlRYaEswN09v?oc=5",
@@ -338,6 +338,34 @@
       "publie": "2026-12-03"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3NGblJvdndkMGRRZEczWUVoTnl6dXV2dEw5ZjZfekdEMm5FQWlKRlozMHhYX1RQei1ycTVvNWk2T0J5c3Fvc0dxN0cwOHYyeTUzQUNHZHdUeDVtbUpCNkxOTzFVM0FfdU82VnNlY0REYzdjRExHN3RrbEhCanJnR0t2N3NnbmxrU25lTWZkZnVmUTg3bmt0UVJlcHp6aGZhNXZHS2ZIMUt5a1A0ZHF6UXpTOA?oc=5",
+      "titre": "Limit 'dangerous' AI, says Microsoft boss, as Burnham discusses risks with OpenAI",
+      "source": "Sky News",
+      "date": "2026-12-08",
+      "guide": "ia",
+      "page": "debutant.html",
+      "ancre": "limits-and-risks",
+      "section": "⚠️ The limits and risks of AI",
+      "sujet": "🤖 Artificial Intelligence — Beginner",
+      "langue": "en",
+      "site": "news.sky.com",
+      "publie": "2026-12-09"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5VHoybkhKMHlaWjJWTzRSUG96eXUxdWVZY2plV184VGVkOWJoQlJqaWp1QUZobHBDUmxkdDUybkU5QTl2R3B6LUd6eUxFbjVtNHdJVmdIbjA3OXowekFPN2luRnIyV3picjBMay1vQVdjOXVSbDU5MA?oc=5",
+      "titre": "5 social media and influencer marketing trends for 2027",
+      "source": "Marketing Week",
+      "date": "2026-12-08",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "social-networks",
+      "section": "📱 Social networks",
+      "sujet": "📢 Digital Marketing — Beginner",
+      "langue": "en",
+      "site": "marketingweek.com",
+      "publie": "2026-12-09"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWc5RERqVXlWc2tMSXJ3WGQ5X2JkSmZMVUM5QTZxWEd5TEJmMkU1YmpLdHhFN2NWZ3JWU2NLSnNBSEJFYkg0a1NxYW5DTXhhQld4WjVCdzBFbWhhSjJTVFpTR05jaGZoaDB4TnFVdmRBS25rTzhMbFVpM2NRRzFadm5jNDZIYXBXcGJpLUEwNDAzaU1xTjU4QWFFV0Rqc2s?oc=5",
       "titre": "Why DSAR readiness is really a test of your data governance",
       "source": "Computer Weekly",
@@ -644,34 +672,6 @@
       "langue": "en",
       "site": "independent.co.uk",
       "publie": "2026-12-03"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUGp2eE85bVI4eVlMS0h1U2dnWjhSMzJrTTl4VHpOVWxSX0JkaVBKMi1ibXo0V2tBN0E2ZjhuMjlxRk9QWi1OUV9JbGhQSWI5VlhDaENDbjFGTERwSWZzZVVtSk8zOHM2eVUzTm53Q1VJUmJac1VKMkhIX0VQYVJuOEtTSUdqLURGd096Ykt2dXkwckRCdlp0SllKQnZ4cmlPN251djdFVzk3a1NMdl9nRkpCYnctLW05U3ktVl9iTWR2dnJNY0xFVUVpZVdZM01EdjRXSjFhZFBEelF5UDFnY2pNd9IB7wFBVV95cUxPUzFuZF9nVU5MdmJVV2pCUTBVZWg5eDFqT084bk8xaHZHSEFkdzg4RmU3Y3pENEFzTWF3Q0w2QjJSeG5mcTk0b254VGJHdElvb19VMERKdVBhTVZSOVZNVnpTSy05bWZKa0czNlJpOXZkbjUyd3g5c0JjdGtnaDRCZjMteFhZSkExVm5UZC1VTXVfNUxlanBhLUl1VUZjZ0hWY1pKUkVpdHVzdFR5aTFWckMwRGlsSUtwR2xlcWZybGlFSXJ0MlFBSkxCbFlTVk1TY1ZZQUJvSXhESzI0dFBrYjU4cklDM0RHWDhpeUJGYw?oc=5",
-      "titre": "EU’s ban on plastic waste exports and Mexico’s SME fleet electrification programme: The sustainability success stories of the week",
-      "source": "edie",
-      "date": "2026-11-30",
-      "guide": "ecologie",
-      "page": "avance.html",
-      "ancre": "company-fleet",
-      "section": "🏢 The company fleet",
-      "sujet": "🌱 Digital Sustainability — Advanced",
-      "langue": "en",
-      "site": "edie.net",
-      "publie": "2026-12-05"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEswWk9wQ1VRQ0xHcGhucHpVZnBvUksxVndqa1RxdEpJODVtOU5TY01td0lScy1icjhvR2R2NFBnRllGanhoXzE0RHZMUERjMDNvNDVLdW5LMHJrYlg5dDZoT1BRZF9yczhzVlB2VHNIdHFmU2ZUdWt3b3RuNTlVZGZvbkZIYVdVbk85bzN5MHJXWGdyZHQ1MWRZUkVFX1R6S2VtOUpHSThLbTVGUERudU1FZGpfTmdHdlE3Zi1UNzlDY1oyM3ZEVnphTVdTSUZ4YVZELVljUXJBaTc1OVBSZDhLV2VDUW56SkE?oc=5",
-      "titre": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
-      "source": "The Guardian",
-      "date": "2026-11-29",
-      "guide": "sante",
-      "page": "debutant.html",
-      "ancre": "sitting-still",
-      "section": "🚶 Sitting still",
-      "sujet": "🩺 Health at Work — Beginner",
-      "langue": "en",
-      "site": "theguardian.com",
-      "publie": "2026-11-29"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0J5RTJzdjI1RE5ieEVZLTVocEN3YzNoZHhYcjlnODdkUmI2VjB0U0FidUpnb3ZfSVVJcGJvMUdQVFVRSEhnVXNNdjdLRDVvbFBRNF9HcTF6T01RR24yaldMVDVVVFo0MkNKMkRGOVFUcWJlS2wtR2hiUk5qYkZDdG1nVVVPaXJseG9BSjZLWDlqVTM5ZVZQNkxTYmJEekJTeXV2ZzdzZ1BYS01JZk0yTHBqY1lzS053UllvYnlna3ItSldZRUtERw?oc=5",
