@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-08T19:39:20.105Z",
+  "maj": "2026-12-09T02:49:47.325Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTVRBWU1NdVpQTkFTVEZDaTk4SUxJWlBqRTUtaWxOVHlCVnRqVDVEelp6V2gxbWdHbVpha2dtaDlHbF9aUklZanltSmNya09sOU1QSUc3emJKdGRFSVlnLW9LbmJKZEh4TWczeVB2azAzbVRGRVgtMEJaX3drTTc2YXNad0dIZ1FiS2syY1hRUVJaWjYwQ2dlaFZHeEp5Q01ieEFremdGZDh4Tkx2NzBDODJ2MEZGZXk4SEtZY0sxc3VIekxPMzBIdnJ5eUladE56cVJfbGVPdEE4LWlnMjZnLVhzSl96Z0l4ZFNvZmFhM1FSWVRvajlfc2xDLUMtX1JfWUNiaTEyUUVPQjhoRmZNNU5fczJxeURHdmd0VXF2TlRYaEswN09v?oc=5",
@@ -16,6 +16,34 @@
       "publie": "2026-12-08"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS2NoSFBjdTl4X3NfV0RJVXowT1hjcE9QY0lKaXFOV1I3blZkeXVLN291M1A3d3pMdTJpaHh4N1pzaF8zRXh2Z0h4MVFCQVBSY09qSVZLemc5RzB6bnE4QjFTcUlEMExITk1abXVhMnVDekxab2EwOUZtYjFVcTVLWEpodFRGeExIdl9tN1NzTlpFcXlqVW12VkVSdm9JbGdBUDFBOUs4M3g5Z3dhU2N5Y2Y0bFBrYWpUSzBjNlJleDBhRnNLZWl6RGktSjF5eXpUaDRlUm9FWnd0UkhaM3U0M1JOV2NZbmVZUUN0aktnbTduSlEwOS1telh6ZXFXQ2stcU8zRTF1U2o0U082RTZpZnBma2NkUQ?oc=5",
+      "titre": "Le président de Microsoft s’inquiète d’un langage employé par les modèles d’intelligence artificielle «que les humains ne comprennent pas»",
+      "source": "Le Figaro",
+      "date": "2026-12-08",
+      "guide": "ia",
+      "page": "intermediaire.html",
+      "ancre": "choisir-un-modele",
+      "section": "⚖️ Choisir un modèle",
+      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
+      "langue": "fr",
+      "site": "lefigaro.fr",
+      "publie": "2026-12-09"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMTBJS2l6VWU1N0NRVnZhbFYtQW5uUUhEazhxWHh5akwybkxxN193RXJDSUVvZllxSlRucXhzQVlWVXljeldfU1JCM0VhWXBnX01Sc2dZRkhWV18yV2VqVThzNGZoc09mOVF5X0xSaFhMbHhuU1ZRLVo1UjdSV3hGYWRmSW5QaUQ4MzViS1YyQkZ5TVE2X0FFQ0x6WWVwRHNMNExRSWpjTlV6UDd1SHBXRjRad0Z4Q2ZqUmJ3c3A2Tjc4cFUxZm9GVmtGYXM5a2JOQXJjNjdJdzYxVjJKcHZFaTYxcWc4ekgzVGJWZWhiQXpRejg2MHk4TDlfTFlGdDhoekV3R3dSaWk3czdWc1FLS3ZlMS1fLUNuUWNVZ0xaSTI0MFlLZ2UyX01ibnZ0Y2ZEUVhhWnYxbW5JTldkYmZrcGFrSm1RQQ?oc=5",
+      "titre": "E.Leclerc et Wikimasters, les distributeurs et GTA VI, le premier magasin Parkside (Lidl)... Le point sur les réseaux sociaux, en novembre",
+      "source": "LSA",
+      "date": "2026-12-08",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "lsa-conso.fr",
+      "publie": "2026-12-09"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFRFeWhQSTVqQ1JMRFpsVWlBUHlNSnh6dVd5U3pqemo4bzBDQncxWEtnRlFBVEpHaEdLV0dDME41ZGxYRTAzTnhpSTRQSHJtdU1TZUMyaHkyRXBTQ1drMHdrWldkS1VzX3IzLVlHa2Y4bjk4NUoxaVdPbG1CT3lpRnlmMm00RW1mQTA5Sm1jckVNM01vaHpJYzh2SE5HRVRFZVJGMzdpSjZHWmgtNEhkNG9aeUNLLXZiUExpQ3J6c2tub1dWTURSY01qUkZkVGVlMFBaUE9ZTXdMZw?oc=5",
       "titre": "L’UBO victime d’une fuite de données : plus de 30 000 adresses e-mail dans la nature",
       "source": "Le Télégramme",
@@ -28,6 +56,20 @@
       "langue": "fr",
       "site": "letelegramme.fr",
       "publie": "2026-12-08"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaG1rU3VrSnVlWDNMa0hjUU00SFNGejFXTF80cUJUUDZjYUdCY0lhQkVKQWU1V21TM3JIZmNwZ3FQeHZEZmlCNnF2Q1Aza3RRNU1NMlhPUjEwS2RIS01FTUVHV0lScUxSUkVMNXBIZ1lSTFBKeW1KTFd6ZHg1U3NIMzJRNlY1RnpSd05KellhV05uZWUtYWN3X3pmVEhodjg0MzVIUDRYOXUya2tmektRYWd2SmwtUFE?oc=5",
+      "titre": "Fuite de données : la France arrête les 4 hackers derrière le moteur pirate Brixhub",
+      "source": "01net",
+      "date": "2026-12-07",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "01net.com",
+      "publie": "2026-12-09"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Y4TTF6T3pPNHRFQ3VnVHdwdjJNaUdHcXBteXg1c2trSGFicDFSQmNEekpGMVI1Zy1ibG82VFZWeS02WFByWUwzLVpHSFUxQlpfWXc1WDB1REFLbWNzWUxnQ19WSmttb1hsZkpFdVdidFpwdU9QWU80SV9MWTh6aTVvVTAyYXdCeG1MWnJwSnFRWW9FOERZTg?oc=5",
@@ -84,6 +126,20 @@
       "langue": "fr",
       "site": "clubic.com",
       "publie": "2026-12-08"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRElxaTBTWVNLYjNvb3VMcUxob2pqdFppd3JLV3RKZjUzOXpiRnNfbkRYMWlqR25HYTRmUUsta29qMXRJWHVVa3VuWkFVdGVVUXN3MDJ5SGtGMjlQSUpUSEpLSFVsMTdIM3ZFVldneS1sZHZTcjNDdW41cGpLVU9DZUZZeXplcXVMM1FZOENlMm56UjJDNl9XTFdfVmcxbEdaYXh2aW1uNjVXWk1DenpYME9UZnAwbWJ0bGZkTnNfcGFmSDFicW04MHFoNDdkdXRsZ29xQ2FmdjlMd0tEa2hwUnl2azJZZXBZTG5BV040UWhyZkRzUVctcVFYajZlQXBaM215LXpxXzk0eWJRRUpMUldWMXdDRUtDWGF0UWxoTQ?oc=5",
+      "titre": "L'IA pourrait briser le chiffrement de nos données sensibles bien plus tôt que prévu selon les agences américaines",
+      "source": "Radio France",
+      "date": "2026-12-04",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "le-chiffrement-des-données",
+      "section": "🔐 Le chiffrement des données",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "radiofrance.fr",
+      "publie": "2026-12-09"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOGVfazdRLWFOUktTU3FQeDFFUVBUeUdKSnZPRkYxU1FUc3NKOVhDSmxaaGN2T3Foc21lTDYtODExbXB2SDVmRUlrS19oeXRMRThaR01Bd2o3clV6M3Zldm5VUWlvYzZkY2FDNFRieDhzTGEtSjdTOW9aVlFjbUt1UzV2dHpTMF9XVjREM1pQUjFIbk9MNXRKdFhiX21Pek9QU2c4cWdhZ0lrWjlQQnhET1FZTUFsWnlpaWlN?oc=5",
@@ -156,6 +212,48 @@
       "publie": "2026-12-08"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbEdla1ZPcVdSLWVkWmJER0dYNndVWkJibUlKQjg5YW0wUmNtbnZUY1lCeUtRUWhYQUVmd3pvSHNYWHlrU29tbjlQN3FmVXVyN1hHV3FmTE9VUHRIYjJjMElGVWV2dW5tWDlVYUZTOFFwQjBrSU9oVElUT3Z4TDVCaUlNMmoxN0NLX3I0MnNqbE5mclBLUUlleEpYenlpVS16TnJ0dE9tVnBYOGpZQ1U3RlBoMUdNUDJ2T1pZamFxVkVTRkgtdGVUUk9TNlJLR2JYYmdaZ1Q4MWNSYm9PeTQyRVhBdjk5N1N1cEVOUXJmYzB2a0tRZTVQazNaUlFReEox?oc=5",
+      "titre": "Un risque de fragiliser la confiance entre police et population » : l'Europe épingle la France sur la gestion des émeutes",
+      "source": "Les Echos",
+      "date": "2026-12-03",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "la-gestion-du-risque",
+      "section": "⚖️ La gestion du risque",
+      "sujet": "💰 Finance — Débutant",
+      "langue": "fr",
+      "site": "lesechos.fr",
+      "publie": "2026-12-09"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjZ2c2xXMDdDOVQxMUpaQndlSWNCNWVaWW5Tb1RqSE9QVkRMM1EwYlVQeTI5bl9JYU1JMDVvSm04c2NoTGMtb2w5dmd4Wmh3bE5DTVY4aG1DbFRmSEZ5WkFyLThoSUxpMjYwcElfUnRWSEVBWEh2N1Rlb3RTY3RhTmVXT3RIa2hIbzVMNWxSTUc2ZmU0cWtzQVIyN2Z5ZWEwUnNGWjJFeVdGSmxRSDVvRHJNU0x0V3l1?oc=5",
+      "titre": "Projets IA, comment les Forward Deployed Engineers rentabilisent vos outils",
+      "source": "ZDNET",
+      "date": "2026-12-03",
+      "guide": "ia",
+      "page": "intermediaire.html",
+      "ancre": "outils-et-fonctions",
+      "section": "🔧 Les outils, ou comment un agent agit",
+      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
+      "langue": "fr",
+      "site": "zdnet.fr",
+      "publie": "2026-12-09"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcDBZd1YxRWlrbVZNQWdwT3hteC1sczN1c3V3Nlo2ZVhtUndyVlBvTlhwVFBfZGVHeUdYNE5PV21kTVR0RlhRQm1JWElCZHdxQlNsWklNM1R0U3RJaEIyQzAyY2FKa0c5d01sMUdfamU5OXpHdEhZWi1BX0xhVGpTaENXTUVFRDZ0X05LNUtUbzJCQm8wZklERWI5aVBtR18yS2p3azBYejNTVGlFWDYySkJ0Sl9rOFl6NU1pR3FRZTAxSXozdVNNOUlTbkNpNEFNYXp2aWdrWFFDQUZ5a2U4Y0NpMGFRM3ZLX09hdkFRVTBBREtjT2ZDQkRUZlZ1cjZZNjlNd1NncUhJaXZQZE5iNHRVVmQwNnBvVVZvMzB0LWljZjUwM1UyOVRMVQ?oc=5",
+      "titre": "« Le droit ‌des joueurs au repos et à la récupération est bafoué » : la Fifpro alerte sur la surcharge de travail des footballeurs",
+      "source": "Ouest-France",
+      "date": "2026-12-03",
+      "guide": "sante",
+      "page": "intermediaire.html",
+      "ancre": "la-recuperation",
+      "section": "🔋 La récupération",
+      "sujet": "🩺 Santé au travail — Intermédiaire",
+      "langue": "fr",
+      "site": "ouest-france.fr",
+      "publie": "2026-12-09"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
       "titre": "Intelligence artificielle : Google transformera son moteur de recherche en agent (très) personnel dès 2027",
       "source": "Sud Ouest",
@@ -226,20 +324,6 @@
       "publie": "2026-12-03"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTzFjREZ2alNmeEtfcDhrXzNRS0tWLUNHbENYSDlKUGhLYmdRUXVuR0JZNHRTcEFCVHduWXhWdW9VeWNpV01ZOFoyUWJscFZVWklDNWpjcnpNT2JQSDdPRkJMNU5yNklVUnNGSERPVWdzc1hSQnZFX05pQ3JNemZ1bldFd181V2VIOXpxOFZGR1F2RTV6X2M1azlTQXVoWkJjME5KX25Pejh0ZmVMbFpMRkhIQWRmQUxTcUZFSlR1RUN4cVh5N3locFBFU0Q0anpYN2VSX2FWcFBwc3BuNWNFZWZGS1pOV3E1NmI3TVZ3UDFJalI3VVd6a1NXOV91NE5mNGQtYkM4VldvMm5GUFlfNUd1eDktVkVjUHJUenpELUEzX2NiZVJZTnQ0dFdYSjBuRHlZTW1BRjhqdzdhOFE?oc=5",
-      "titre": "Criteo, géant français de la publicité en ligne, est victime d'une fuite de données: plus de 100 Go pourraient bientôt être divulgués par un groupe de pirates",
-      "source": "BFMTV",
-      "date": "2026-12-02",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "bfmtv.com",
-      "publie": "2026-12-03"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlcwVGpGNFBJVHV5Umd1ZlBFWVhSZTRfTmw0SXg4M2hrcUhxNFdNSWxzZXc5MF9VR05iaHkwdVRlV0pZZElaSVRQMlJOaG82bHZQcHo1dUN5S0NSU21MRU1LOFFZZzh3MHRnSFZiVVpsMVMzcFNKWmVJaGs5S05BMm1xd1NvOWlRV056OWNDUjdkOHUtWWt0OVVReGwzVEswYWhKTzlGSFFPWEkxczRaQtIBtgFBVV95cUxNQ1JqV0pPU1d1bHhqT3NtdDVMQ0NLNXBuUjBXQnFqWXVhaHdhamtBWnNzNjYzeHR5ODZmZDBTNG9YN2JfY19JeW5la0ltalBNVmhfaW1yU2o2ZlpZOXItelNZcXhnQjlFRUtnVWdESElNaDA0dFZMNlNnMk84amVGOG0yTG1FbmtvUGtCTUZSbkVnbGlXX3h1bHRieldEVC1kR2JXa21PamdmOWRWdzhkOUNpTWh0Zw?oc=5",
       "titre": "Publicité en ligne : l’INA et l’ARPP s’allient pour contrôler les spots",
       "source": "E-marketing.fr",
@@ -252,90 +336,6 @@
       "langue": "fr",
       "site": "e-marketing.fr",
       "publie": "2026-12-03"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbk9TNERJZDNLUlRqcXRsYVdWVXBmQjhlaldaTGJaUnFyWGFTMGRnNXNXbHZEWDVLMDI2S1p2VnItRFFESTRKMjZybWlYaXVQTmVpSkxyOGxTbTBsT1lKalo4S2xwSWVtNGVPRktrbXFkS1JNMGZyZEwzYTdaOHpQRWJWUGVjM1BrZU1ZaUFYQ3JXZ1pQV0lVekgxM1FvbHlGNUJ2X3BTcW1PbXJiSW9NaTRMV1ZwV1o0LXRGZS1ETVJFaVJHMzQ3amFEOTVSdUhvejYxSGR1a3p1Z0lpc0pPLXI1eUpCNnNicWpsSQ?oc=5",
-      "titre": "Saint-Guilhem-le-Désert : vers une reconstruction post-incendie et une gestion renforcée des risques naturels",
-      "source": "Midi Libre",
-      "date": "2026-12-02",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "la-gestion-du-risque",
-      "section": "⚖️ La gestion du risque",
-      "sujet": "💰 Finance — Débutant",
-      "langue": "fr",
-      "site": "midilibre.fr",
-      "publie": "2026-12-06"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
-      "titre": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
-      "source": "Le Monde",
-      "date": "2026-12-01",
-      "guide": "dev-web",
-      "page": "avance.html",
-      "ancre": "securite-applicative",
-      "section": "🔐 La sécurité applicative",
-      "sujet": "💻 Développement Web — Avancé",
-      "langue": "fr",
-      "site": "lemonde.fr",
-      "publie": "2026-12-04"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaWJwZTctZ0M5b1FxbjFHd0RpVGE4akg3NU02UUk5ZE5iVnMwUXhCbkVVYTgxbTFxbEpLVVFFelBGdVRpNWhEQ1lSZWpfV2dOTkNWYXF0Y3pSME5oeG5vOGN1cmVJY2x5SmxoQzVYNjgtdkFRd1ZhNjJKbXRDMU42dXZWb1Bxc0xWVlB3Yk01dFhqMGhfd0NjX2gtbV91eHFXWDFOaW1rdjZpU3BtMVZNUi1DS2lxVDV2ZTBIa3BNNkpsaU14d3p3Qk43S1BIQXZicVVGRVV6NVBVdndmVW1hNGxIN2lDNm5Rc083UXYzV2xjWEItUlo4bl9aRU93bmwxd3hVd3FKeVRxWUE4TERicGNnR0RNYmFvMi1YN3FjRzNDUQ?oc=5",
-      "titre": "Anthropic a ralenti le rythme de développement de son nouveau modèle d’intelligence artificielle",
-      "source": "Ouest-France",
-      "date": "2026-11-30",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "choisir-un-modele",
-      "section": "⚖️ Choisir un modèle",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "ouest-france.fr",
-      "publie": "2026-12-01"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JFa1l3WlpFSzZ4M0Q1eVpuYmVKeWJyMkVZdDBscEdoZDBZZ09oTTJkUDcwMEhIcTFBSEhKYUtCUVIzNktXaTdSMTdRRXRRY1E3RFN4cnNYNzBVay1sTDVJT3FQajMzVExJTEo3LXV3bnlEcmZHMXVhR0U3aVRqSVVYT1kySTNfLTJvcTJqc3hvNGo0QjZqSGhPeUNMWUk?oc=5",
-      "titre": "Finance : l’épargne durable fait campagne",
-      "source": "Le Nouvel Obs",
-      "date": "2026-11-30",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "lépargne",
-      "section": "📊 L'épargne",
-      "sujet": "💰 Finance — Débutant",
-      "langue": "fr",
-      "site": "nouvelobs.com",
-      "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY0x1dHVDenBHeHlxVzFBSlk1Ty1QWjVMZ2ZvMl92azY0am1uanBaeGwtczJYUVlLV01NYkdwZzdUSzdyYldqODJMZklkWEl6aGtzWFRfTlFuSENnNEljOUZja1BNend5Nm9xVWppWHBSb0xQSVZyazlCY3BySFVxT0hnNzZRQzlJVWtCSnZnU0pOWVJCSVU0RC1FRmJJRWhWeGxRdVJHSHJHZUZsQWpWTWlucGVRSFVTcG1XdmMtLVVqdC1jRkJKeHg1aS1xNGFxcFNXV092NEZhQWNLcGZtTkI5SG9mSjVKcGIydHpsVHhJR1ROVmc?oc=5",
-      "titre": "Intelligence artificielle : Anthropic a ralenti le rythme de développement de ses nouveaux modèles",
-      "source": "Le Télégramme",
-      "date": "2026-11-30",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "le-rag",
-      "section": "📚 Donner ses documents au modèle",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "letelegramme.fr",
-      "publie": "2026-12-03"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORG40ZG9ZVFUtY0xXeWJKSlNKVWhLV3dVMVhvbE9TZWJtZGhtd0R0RHNHQkZxZDZkRnlUZlVjc0Q5SUxRN1dVQjRjQjRKTDEyS1Z5UmtrSS1YaTBZQ3ZVdmNvekRQMk8zWlVrckd0YWg2VEpYblJuVm40dUVJTEFJRUtFUVo?oc=5",
-      "titre": "Indépendance : un nouveau cadre juridique pour Combat Média",
-      "source": "CB News",
-      "date": "2026-11-30",
-      "guide": "marketing",
-      "page": "avance.html",
-      "ancre": "cadre-juridique",
-      "section": "⚖️ Le cadre juridique",
-      "sujet": "📢 Marketing Digital — Avancé",
-      "langue": "fr",
-      "site": "cbnews.fr",
-      "publie": "2026-12-05"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWc5RERqVXlWc2tMSXJ3WGQ5X2JkSmZMVUM5QTZxWEd5TEJmMkU1YmpLdHhFN2NWZ3JWU2NLSnNBSEJFYkg0a1NxYW5DTXhhQld4WjVCdzBFbWhhSjJTVFpTR05jaGZoaDB4TnFVdmRBS25rTzhMbFVpM2NRRzFadm5jNDZIYXBXcGJpLUEwNDAzaU1xTjU4QWFFV0Rqc2s?oc=5",
@@ -938,34 +938,6 @@
       "langue": "hu",
       "site": "economx.hu",
       "publie": "2026-11-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaGRIanJCNzFlZVlnVzRTbzNfUHJrLUR3Mk1rX2FzUlY5VTBSdm9ubDh3bjFyMlUySHlybHo2YXJPdlZqVTg3R2VaYmVSN0tmaXlweFduVWtKdnFLUFlMeVNIdV9tUDRvaFpBUjh6RmVMZ3A3YVZZem0wTHdwdGt6Y3BzZzFPeTVkVGpselNWa2FRRWp1R3RpZGI1N1hOeTI3eHRqRVJhWktYY29Lb1F0RkYzT3NhcUlOX1JxR0trS295VzVEUlhVYjVSQVXSAcwBQVVfeXFMTWhkSGpyQjcxZWVZZ1c0U28zX1Byay1EdzJNa19hc1JWOVUwUnZvbmw4d24xcjJVMkh5cmx6NmFyT3ZWalU4N0dlWmJlUjdLZml5cHhXblVrSnZxS1BZTHlTSHVfbVA0b2haQVI4ekZlTGdwN2FWWXptMEx3cHRremNwc2cxT3k1ZFRqbHpTVmthUUVqdUd0aWRiNTdYTnkyN3h0akVSYVpLWGNvS29RdEZGM09zYXFJTl9ScUdLa0tveVc1RFJYVWI1UkFV?oc=5",
-      "titre": "Folytatódik a vállalkozások finanszírozása: 34 milliárd forintot folyósított az MFB",
-      "source": "Portfolio",
-      "date": "2026-11-09",
-      "guide": "entrepreneuriat",
-      "page": "debutant.html",
-      "ancre": "le-financement",
-      "section": "💵 A finanszírozás",
-      "sujet": "🚀 Vállalkozás — Kezdő",
-      "langue": "hu",
-      "site": "portfolio.hu",
-      "publie": "2026-11-10"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZFhHMzVwTXFQSzhYb0FqcU1aeVI4elhoZ2RTRFN5U1VwdzU3S0I3cVpidkdPOGdsci1HQ3luSDhqYkltMklLeXk1a01iUk1fcnk1Ml9laDZjQlBPbFVndXZHbGZOdW40Mm9Ob29YeS0ta1NTMjBONG9FTXpKdW1wUHQ2eVE2OFBjSFpKcFNJWVktLTNCNFY4YWUtNnRqdnhlVndQQzFOZVJGaVZEYXd3MEZ4MlZtclJpblFBZ1pmSXBYbmdmdkc2M2NfdHpjSjR4Tkc2RERXUGdYd29wZVdjTUkwdXZ2THd5QXpOR09ZTQ?oc=5",
-      "titre": "Ukrajna: súlyos a helyzet az áram-, vízellátás és a fűtésszolgáltatás terén – a legtöbb régióban óránkénti áramszünet lehet",
-      "source": "Infostart",
-      "date": "2026-11-09",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "les-situations-graves",
-      "section": "🚨 A súlyos helyzetek",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "infostart.hu",
-      "publie": "2026-12-04"
     }
   ]
 }
