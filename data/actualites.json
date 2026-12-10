@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-09T22:47:57.672Z",
+  "maj": "2026-12-10T07:01:21.342Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVpsWm1WTWFpa25OT3ZpYjZVajR2enpvT1h1NTlzS3NiWFVuVGUtV2tfZmFJOVRTckFqRWlvQ01qa1V6a1dfTFJKYlF2bzFKeEhCSDltLXdpdURlb2t5RXlabEY5QWxQM3VKSUJiSGxUUXAtcXBUT25sbW1FcUZoRF9VbWZjUXl0TjZ4ZXlLTUVKYXduZ2g5WkowbGZDNFNGTVpyYkUxcXVGdF9xem9XZl9VNVBwOEtjR2FtQ1QwMllZX2x6ck9UVWs4cTVDYy1ieXdDY3RwMTV1UQ?oc=5",
+      "titre": "MSI enquête sur un possible piratage de ses comptes clients : mieux vaut changer votre mot de passe",
+      "source": "Clubic",
+      "date": "2026-12-09",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-10"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTVRBWU1NdVpQTkFTVEZDaTk4SUxJWlBqRTUtaWxOVHlCVnRqVDVEelp6V2gxbWdHbVpha2dtaDlHbF9aUklZanltSmNya09sOU1QSUc3emJKdGRFSVlnLW9LbmJKZEh4TWczeVB2azAzbVRGRVgtMEJaX3drTTc2YXNad0dIZ1FiS2syY1hRUVJaWjYwQ2dlaFZHeEp5Q01ieEFremdGZDh4Tkx2NzBDODJ2MEZGZXk4SEtZY0sxc3VIekxPMzBIdnJ5eUladE56cVJfbGVPdEE4LWlnMjZnLVhzSl96Z0l4ZFNvZmFhM1FSWVRvajlfc2xDLUMtX1JfWUNiaTEyUUVPQjhoRmZNNU5fczJxeURHdmd0VXF2TlRYaEswN09v?oc=5",
       "titre": "Chrome et Firefox vont renforcer la sécurité du web pour nous protéger du danger de l'IA, demain, et des ordinateurs quantiques, après-demain",
@@ -98,6 +112,20 @@
       "langue": "fr",
       "site": "lefigaro.fr",
       "publie": "2026-12-09"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNY0Z5XzNZX1hsRFhKM0pEZGNURGZ3ZTItajZtdnV5dFVVRy1ZaDVGYW9oS2h6U1A5eW51VHBmdGZ2UHA1dmJjM3I3c3N2SktkUnBRdDFmOGdrdHV0MnVzMjBFRWhKVjllclp6a0FTVFhQdFVJVGFvZGdlVlkxbjU3OTExUVBGV3hVUzk2MHl5UWZWa005WEVsZnZoQkFucXNjWG9kVHNkc1FDUElPR1RtZTZjQ09SS3Y2eG5uWEpQNG9BQl9wSXA2cERBSU9KYkxKVGdiWmt6TE9wMXpUVHlvTFA3OTBpQmZvOEVmb1FWN2c1Y2hicFlmcXJYWmtOSVM3S3dNaFBIc0c2YTliR3BtQlN5SFdVXzNiaW5wN1lDWHozZkM5UEE?oc=5",
+      "titre": "« Les gens pleurent dans le couloir » : au Mans, le personnel du Pôle santé sud en grève pour les conditions de travail et les salaires",
+      "source": "Ouest-France",
+      "date": "2026-12-07",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "la-medecine-du-travail",
+      "section": "🏥 La médecine du travail",
+      "sujet": "🩺 Santé au travail — Avancé",
+      "langue": "fr",
+      "site": "ouest-france.fr",
+      "publie": "2026-12-10"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Y4TTF6T3pPNHRFQ3VnVHdwdjJNaUdHcXBteXg1c2trSGFicDFSQmNEekpGMVI1Zy1ibG82VFZWeS02WFByWUwzLVpHSFUxQlpfWXc1WDB1REFLbWNzWUxnQ19WSmttb1hsZkpFdVdidFpwdU9QWU80SV9MWTh6aTVvVTAyYXdCeG1MWnJwSnFRWW9FOERZTg?oc=5",
@@ -307,34 +335,6 @@
       "sujet": "🔒 Cybersécurité — Débutant",
       "langue": "fr",
       "site": "zdnet.fr",
-      "publie": "2026-12-03"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORDd1S0YzcDdyQVE0cTByUkVZejBKT0xsS0tocVZYWnpFdGJUZ2s5alU4NWpfeG1yd1RZMXlSQWNzYVBNVzNkdF9IM2hmYjBqbmdZYU93WncxSjRLZFJkckhLTi13ckM0dTl2WkdDeDU1QUl5LVZ1eVlHbUludW4yWW5hRU5yU2hPOXV2bTRZdlRpX1dNY2UyWEU5N1dTd0ZPeHU0YlQ2NUo2cXVzb2QzT2dianhLTXhnXzEtMk03SjRSQQ?oc=5",
-      "titre": "[Droit comparé Tunisie / Europe] La protection des données de santé dans le secteur des assurances : entre nécessité du traitement et exigence de confidentialité. Par Nouhe Bellil, Juriste.",
-      "source": "Village de la Justice",
-      "date": "2026-12-02",
-      "guide": "droit",
-      "page": "avance.html",
-      "ancre": "vos-donnees-personnelles",
-      "section": "🔐 Tes données personnelles",
-      "sujet": "⚖️ Droit & démarches — Avancé",
-      "langue": "fr",
-      "site": "village-justice.com",
-      "publie": "2026-12-03"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORnNMM3NFd2NRSEVOVlAzV2RkRXRiOGNnZTJxLUxuMTNxUkZnazRmU1ZYSThFTm5DdnkzbkEzNjRkcTlSLWJTQkc5d2RHblRUd3kyQW05aVVLUHpxeVVmTkZRSDdJQnJMM3JWUkVUakpGSjRXR1FqeHQzUHBSQkxxanNHeTVvRGFGVm56aUM0cEVESVdHdlRxM0xhOG93UERnWEszdEdFSENBSWJsR19sV3ljajdtSUhNMzVqcVdlNWVzY1ZmTnlCTmVZV1N2VXdJ?oc=5",
-      "titre": "Statistiques relatives aux taux d’intérêt des banques de la zone euro : octobre 2026",
-      "source": "Banque de France",
-      "date": "2026-12-02",
-      "guide": "finance",
-      "page": "avance.html",
-      "ancre": "obligations-et-taux",
-      "section": "📉 Obligations et taux d'intérêt",
-      "sujet": "💰 Finance — Avancé",
-      "langue": "fr",
-      "site": "banque-france.fr",
       "publie": "2026-12-03"
     },
     {
