@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-10T07:01:21.342Z",
+  "maj": "2026-12-10T07:10:25.892Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVpsWm1WTWFpa25OT3ZpYjZVajR2enpvT1h1NTlzS3NiWFVuVGUtV2tfZmFJOVRTckFqRWlvQ01qa1V6a1dfTFJKYlF2bzFKeEhCSDltLXdpdURlb2t5RXlabEY5QWxQM3VKSUJiSGxUUXAtcXBUT25sbW1FcUZoRF9VbWZjUXl0TjZ4ZXlLTUVKYXduZ2g5WkowbGZDNFNGTVpyYkUxcXVGdF9xem9XZl9VNVBwOEtjR2FtQ1QwMllZX2x6ck9UVWs4cTVDYy1ieXdDY3RwMTV1UQ?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-12-03"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5",
+      "titre": "Investors bet on higher interest rates into 2029",
+      "source": "Financial Times",
+      "date": "2026-12-09",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "bonds-and-rates",
+      "section": "📉 Bonds and interest rates",
+      "sujet": "💰 Finance — Advanced",
+      "langue": "en",
+      "site": "ft.com",
+      "publie": "2026-12-10"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3NGblJvdndkMGRRZEczWUVoTnl6dXV2dEw5ZjZfekdEMm5FQWlKRlozMHhYX1RQei1ycTVvNWk2T0J5c3Fvc0dxN0cwOHYyeTUzQUNHZHdUeDVtbUpCNkxOTzFVM0FfdU82VnNlY0REYzdjRExHN3RrbEhCanJnR0t2N3NnbmxrU25lTWZkZnVmUTg3bmt0UVJlcHp6aGZhNXZHS2ZIMUt5a1A0ZHF6UXpTOA?oc=5",
       "titre": "Limit 'dangerous' AI, says Microsoft boss, as Burnham discusses risks with OpenAI",
       "source": "Sky News",
@@ -657,20 +671,6 @@
       "sujet": "🔒 Cybersecurity — Beginner",
       "langue": "en",
       "site": "theguardian.com",
-      "publie": "2026-12-03"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUNWZlk1NU5icFY3RnZvUWNjUFk5WWEtcmllMXJwRnJQcFBMaVdUcmRHeDU3T1d1QzB5ZDNmNkR2RnhfV2h2UEFYcXBWcnFXQWh6aHRDejJ1UG1RRm5KRDVnOVVFbEhENGl5VFBEU0pCM2J4M3pKYWZQbGRXQ0FDbE84OU9iM2hDVDFkRDBnUEF4V1pFZlFKVktENEdEUXY5UUdIbXQ5Z1ZhVUs1NDZwUGVRNA?oc=5",
-      "titre": "Democrats can reshape US health policy without passing new laws. Here’s how",
-      "source": "The Independent",
-      "date": "2026-11-30",
-      "guide": "droit",
-      "page": "avance.html",
-      "ancre": "settling-without-a-judge",
-      "section": "🤝 Settling without a judge",
-      "sujet": "⚖️ Law & Procedures — Advanced",
-      "langue": "en",
-      "site": "independent.co.uk",
       "publie": "2026-12-03"
     },
     {
