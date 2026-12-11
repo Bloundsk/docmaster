@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-10T07:10:25.892Z",
+  "maj": "2026-12-11T00:24:17.136Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVpsWm1WTWFpa25OT3ZpYjZVajR2enpvT1h1NTlzS3NiWFVuVGUtV2tfZmFJOVRTckFqRWlvQ01qa1V6a1dfTFJKYlF2bzFKeEhCSDltLXdpdURlb2t5RXlabEY5QWxQM3VKSUJiSGxUUXAtcXBUT25sbW1FcUZoRF9VbWZjUXl0TjZ4ZXlLTUVKYXduZ2g5WkowbGZDNFNGTVpyYkUxcXVGdF9xem9XZl9VNVBwOEtjR2FtQ1QwMllZX2x6ck9UVWs4cTVDYy1ieXdDY3RwMTV1UQ?oc=5",
@@ -14,6 +14,20 @@
       "langue": "fr",
       "site": "clubic.com",
       "publie": "2026-12-10"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSTNvN0tLN2I3dkg1dnFWc1otVHJKb21NaGVSNGsyUzNtajNyQkdON2VyaHcwNzhyNnNVSGZJcUNMS1M1WVNaUEF2VVk5bDhCWGVZdDZtci0yc0RzZEh0UFFuVXd0QkFWbU00eUV0SU1NNnlpcDJuYUxOdFJIMElmaHdoZ25URnNPZG1iVlFsTUJham1NNF9OSEl4ZFJ5U2ZwbEF5Z1pMRWZISWRHSlZzbGEwdDZnMWtCTVBySkhpRmpqSkFhN2w2RFU3RnFYbUdpTHpMYWJZc05qTXA2Nkpyb3hWYXhkZllpRm9yanhEUkVBc2JRLTdpRmhuQUN6d3V3SHlmWTltN2h1VmtFLUQtZGt0c0NJTmVwMDlKNzd5SEp4emRSbUpLb2psaGt5YjdhWWw2YXdBVEdTR0VoOE1oQy1GLU9iUmp6TDRVdFN6Umd3UVAyeFFqZGQ2ZkxTVDdVSEFN?oc=5",
+      "titre": "\"La société ne parvient pas à suivre le rythme\": face aux risques de l’intelligence artificielle, scientifiques et géants de la tech réclament des garde-fous avant qu’il ne soit trop tard",
+      "source": "BFMTV",
+      "date": "2026-12-09",
+      "guide": "ia",
+      "page": "debutant.html",
+      "ancre": "les-limites-et-risques-de-lia",
+      "section": "⚠️ Les limites et risques de l'IA",
+      "sujet": "🤖 Intelligence Artificielle — Débutant",
+      "langue": "fr",
+      "site": "bfmtv.com",
+      "publie": "2026-12-11"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTVRBWU1NdVpQTkFTVEZDaTk4SUxJWlBqRTUtaWxOVHlCVnRqVDVEelp6V2gxbWdHbVpha2dtaDlHbF9aUklZanltSmNya09sOU1QSUc3emJKdGRFSVlnLW9LbmJKZEh4TWczeVB2azAzbVRGRVgtMEJaX3drTTc2YXNad0dIZ1FiS2syY1hRUVJaWjYwQ2dlaFZHeEp5Q01ieEFremdGZDh4Tkx2NzBDODJ2MEZGZXk4SEtZY0sxc3VIekxPMzBIdnJ5eUladE56cVJfbGVPdEE4LWlnMjZnLVhzSl96Z0l4ZFNvZmFhM1FSWVRvajlfc2xDLUMtX1JfWUNiaTEyUUVPQjhoRmZNNU5fczJxeURHdmd0VXF2TlRYaEswN09v?oc=5",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "sudouest.fr",
       "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdlVGTUxrczhoUUF6TDR0VGM3Umo0dGVMZ1BWbFhxM09pMjhzUEUtUVZFdmM2aGRuMkNoTVNUMGpSX3ZpRnRqUkdPRGlDbGRCSXFZMkNnMktnMXNtY3JweG1Nc1h5Ql8xYXkxRkVBcm1BOV9sSF96eHZGY1U3X1VFNkR1RmN0ZnJCSF9xeTI0ZWlkN281WVZQdE9vUnhJcVlEZjVwNTQ0OHoycmdwUnJ3cFhERkdLTXNxVmd1aGp2WENTTEFNX1NOenZtbWdqQzYxSGVMcnBXNno5UmpXblE?oc=5",
-      "titre": "Pourquoi j'ai abandonné mon gestionnaire de mots de passe dans le cloud au profit d'une application locale",
-      "source": "ZDNET",
-      "date": "2026-12-02",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "zdnet.fr",
-      "publie": "2026-12-03"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5",
