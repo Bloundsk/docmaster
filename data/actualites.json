@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-11T00:43:03.028Z",
+  "maj": "2026-12-11T08:37:29.398Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVpsWm1WTWFpa25OT3ZpYjZVajR2enpvT1h1NTlzS3NiWFVuVGUtV2tfZmFJOVRTckFqRWlvQ01qa1V6a1dfTFJKYlF2bzFKeEhCSDltLXdpdURlb2t5RXlabEY5QWxQM3VKSUJiSGxUUXAtcXBUT25sbW1FcUZoRF9VbWZjUXl0TjZ4ZXlLTUVKYXduZ2g5WkowbGZDNFNGTVpyYkUxcXVGdF9xem9XZl9VNVBwOEtjR2FtQ1QwMllZX2x6ck9UVWs4cTVDYy1ieXdDY3RwMTV1UQ?oc=5",
@@ -70,6 +70,20 @@
       "langue": "fr",
       "site": "lsa-conso.fr",
       "publie": "2026-12-09"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOUhEYklGRDJ1MmpsRHJxeWZEZUcxZDYtbGJRYVk5QjdNZE5WRDFyYWNZay0wRWxFdnIydWxCQzY1bG41akc4UkN3SzllVHdEYVA0enpHMlJfTFl4TW81R3F3MElGR1JfY0tmU0R4M01yU2RQMWV2OEwtaHJhNUN1RWRJT29EamZCUFVJQzBacU04VUNWa3FaMG5JblcxVFBMMUdjb0RzVWdwUWhCbmducFVIaUMxU1RBZEZqRFVHV1M0SnN1T1F6RU9meThzWHYyZ3ZRVmRTWXhMTVZCYmVES092dFNCV2FUT3NOVUZwcGJNSzlnVzFVdjNqRHdIVFpHbVo0NHhjMUdmNHk1aktzbG16c1ZIRnpFLTZ5VXhoN0hHejVrMVE?oc=5",
+      "titre": "« On a le devoir de réfléchir aux risques de l’IA » : les jeunes ingénieurs en intelligence artificielle confrontés aux enjeux éthiques",
+      "source": "Le Monde",
+      "date": "2026-12-08",
+      "guide": "ia",
+      "page": "debutant.html",
+      "ancre": "les-limites-et-risques-de-lia",
+      "section": "⚠️ Les limites et risques de l'IA",
+      "sujet": "🤖 Intelligence Artificielle — Débutant",
+      "langue": "fr",
+      "site": "lemonde.fr",
+      "publie": "2026-12-11"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFRFeWhQSTVqQ1JMRFpsVWlBUHlNSnh6dVd5U3pqemo4bzBDQncxWEtnRlFBVEpHaEdLV0dDME41ZGxYRTAzTnhpSTRQSHJtdU1TZUMyaHkyRXBTQ1drMHdrWldkS1VzX3IzLVlHa2Y4bjk4NUoxaVdPbG1CT3lpRnlmMm00RW1mQTA5Sm1jckVNM01vaHpJYzh2SE5HRVRFZVJGMzdpSjZHWmgtNEhkNG9aeUNLLXZiUExpQ3J6c2tub1dWTURSY01qUkZkVGVlMFBaUE9ZTXdMZw?oc=5",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "ouest-france.fr",
       "publie": "2026-12-09"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYmh2S0ZsUGUxT0JCemhKak93aUpoRGxpSlhzMWR4cmx3dndVY2Q4REhpbWpUQWRVSWN3Q0IxUEN6SUhYWktOYUJLRnhDSXhZb0FhYkdUX3JFTzZQVjEzbXdzUHlGZGtaQ2JSZXQ3RUVkQzZoTTNtNHMtMkJ2NWRqTE1Ga21Rd3NtNi1nR0RTSmlYSk14R2J5WkFnTkZSenNlYkF0Sm5VOEZ1ck1oS1F6NXgtS1JqMkVpaDUzSkhJNlY0bFF5VmpobTY5b3g4WDlhQzFoN01pbE41enNmeEdRMENtdHVKRzVuQ3hrNGJRTDFRNzFjSE9sNFFmcVFLQ3JyWXdGeUhUSWRwbXVmWlVXYXJQT1NvQjlR?oc=5",
-      "titre": "Intelligence artificielle : Google transformera son moteur de recherche en agent (très) personnel dès 2027",
-      "source": "Sud Ouest",
-      "date": "2026-12-02",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "outils-et-fonctions",
-      "section": "🔧 Les outils, ou comment un agent agit",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "sudouest.fr",
-      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGQ5Ymw5NVV1eXM3Wkg5WDhydEt0d3JUT1pheDZNc3NJVVY3WDVZckpPaG0ycXZyM3d4VF91S1V2cGgwcEJhUTRhbmJ3RkJhTDh6d0EtT3NvcU1MX0NEekpQR2Y1aGwxdlhnajZzOFk3dlhJbEFmYVNEeXNaUzgwVkxn?oc=5",
