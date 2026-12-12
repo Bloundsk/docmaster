@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-11T08:42:54.403Z",
+  "maj": "2026-12-12T00:39:28.429Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVdHRlc4NEticmoyOWJ4aVJ2SjZ1RVV1N2wyUFRacHBpdGQwVk4wYjAyWEtlblFfMGxPSWNBUDZzR1ViLVFWNWtXVjVtbVJrU2Ytb1diOE1mM19ydVZHMERUbjVjbHFZZ2x0SzAxb0FiMFZQMWxIbVRaOXJrLXNvZXU3V0RaTDRTUkpSa290bHkwQy16Y1l4ZmdYdmI3VDl5RUtwT3hqcS1iRXdDT2hseVJJcnp3M3J6X3NIelI3Vkh5V3duZ2RORkVwUlR2a1M5Mjhtaw?oc=5",
+      "titre": "ExpressVPN étend son réseau à 126 pays et lance son gestionnaire de mots de passe sur Windows",
+      "source": "Clubic",
+      "date": "2026-12-10",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-12"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVpsWm1WTWFpa25OT3ZpYjZVajR2enpvT1h1NTlzS3NiWFVuVGUtV2tfZmFJOVRTckFqRWlvQ01qa1V6a1dfTFJKYlF2bzFKeEhCSDltLXdpdURlb2t5RXlabEY5QWxQM3VKSUJiSGxUUXAtcXBUT25sbW1FcUZoRF9VbWZjUXl0TjZ4ZXlLTUVKYXduZ2g5WkowbGZDNFNGTVpyYkUxcXVGdF9xem9XZl9VNVBwOEtjR2FtQ1QwMllZX2x6ck9UVWs4cTVDYy1ieXdDY3RwMTV1UQ?oc=5",
       "titre": "MSI enquête sur un possible piratage de ses comptes clients : mieux vaut changer votre mot de passe",
@@ -321,20 +335,6 @@
       "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
       "langue": "fr",
       "site": "zdnet.fr",
-      "publie": "2026-12-09"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcDBZd1YxRWlrbVZNQWdwT3hteC1sczN1c3V3Nlo2ZVhtUndyVlBvTlhwVFBfZGVHeUdYNE5PV21kTVR0RlhRQm1JWElCZHdxQlNsWklNM1R0U3RJaEIyQzAyY2FKa0c5d01sMUdfamU5OXpHdEhZWi1BX0xhVGpTaENXTUVFRDZ0X05LNUtUbzJCQm8wZklERWI5aVBtR18yS2p3azBYejNTVGlFWDYySkJ0Sl9rOFl6NU1pR3FRZTAxSXozdVNNOUlTbkNpNEFNYXp2aWdrWFFDQUZ5a2U4Y0NpMGFRM3ZLX09hdkFRVTBBREtjT2ZDQkRUZlZ1cjZZNjlNd1NncUhJaXZQZE5iNHRVVmQwNnBvVVZvMzB0LWljZjUwM1UyOVRMVQ?oc=5",
-      "titre": "« Le droit ‌des joueurs au repos et à la récupération est bafoué » : la Fifpro alerte sur la surcharge de travail des footballeurs",
-      "source": "Ouest-France",
-      "date": "2026-12-03",
-      "guide": "sante",
-      "page": "intermediaire.html",
-      "ancre": "la-recuperation",
-      "section": "🔋 La récupération",
-      "sujet": "🩺 Santé au travail — Intermédiaire",
-      "langue": "fr",
-      "site": "ouest-france.fr",
       "publie": "2026-12-09"
     },
     {
