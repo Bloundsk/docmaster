@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15T13:24:17.133Z",
+  "maj": "2026-12-15T13:32:50.553Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHFGUTNIbkhMUjR6cWlQbG9QRE9OS0Rwd3U4c1FzekRwdWduaXhjVHowTkh4MGJuUDRPaWJtZFFzV0R0RjA1TVVkMnVKTXAwVHAyc3MwWjdKVnVrQU85cWFFTEhmS2QydjdlRFNDTEktM25pZ3ExSzhGbHB1SG9qSERITS11TUZBbEhxWGFRRXZycGs4d25BREJicWhLX3lIUHBzUHM5TzZQTHo2ZEtXamF5bFBxVXM2TF9ESVNhUzRBdTFPWWVJaXJQOG5lZmZYSnl0OW5mSk1ZbDlP?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-12-06"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHpxRnV6RHkyVEIzaEFRNVJMT1l1X2xCRElKTThXNk5iRFBfZG53cjFtUzZrME5oV0hqbGpONFFSVXVKNVRUMDlCeEJoVU4wMTJtNHI5Wm9qZzI3WGNHQWtRSVpMOG1lTHUyWlIxTXRaY29keXA5MFN5WGRaSEtKU2NBbkVZM3BQR2tDV1RYTl9XM1ZHWUln?oc=5",
+      "titre": "Understanding the legal parameters of occupational health",
+      "source": "Personnel Today",
+      "date": "2026-12-15",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "occupational-medicine",
+      "section": "🏥 Occupational medicine",
+      "sujet": "🩺 Health at Work — Advanced",
+      "langue": "en",
+      "site": "personneltoday.com",
+      "publie": "2026-12-15"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWdKejFkV01DRktVYnlIQlJnTHNTRm4wMk9rQ3NBYzhfNDVrS1ZHbTZFTnA5UlA3MEZpOEswNnl6TnBRdUxRckFSM1JhczVNM3cwNkJpYXJnNDJjU2JENmZKWkstM3k4STBqTGRyeE9UZko2UXgzUHZIaTVHVkluSTJaQ2hIQzA4QWppcEJ0VWJCcVNI?oc=5",
       "titre": "Working carers still using annual leave to provide care",
       "source": "Personnel Today",
@@ -349,6 +363,20 @@
       "sujet": "🩺 Health at Work — Beginner",
       "langue": "en",
       "site": "personneltoday.com",
+      "publie": "2026-12-15"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlFyaUlobVZrOHNhOF82LTdFQy1nYmRjODZseFJJbUF5ZzdUdDBjMVNTN3ZRYVA3UVJXRlBBM3J3cmRib0dEdUFkMVQ3RnlBbXVPZmo2bjRvR3VNRlJsWllWekNCNWpjbkR2NWxJb2JDWk1jYkhPWkNvanY0b0U4SGVsOEJYWTFxOVVJbVNIdmVLck82dDBlLXM2MzFCb1U5?oc=5",
+      "titre": "Connect the dots to build the creativity vital for engineering careers | THE Campus Learn, Share, Connect",
+      "source": "Times Higher Education",
+      "date": "2026-12-14",
+      "guide": "apprendre",
+      "page": "avance.html",
+      "ancre": "building-your-system",
+      "section": "📐 Building your system",
+      "sujet": "🎓 Learning how to learn — Advanced",
+      "langue": "en",
+      "site": "timeshighereducation.com",
       "publie": "2026-12-15"
     },
     {
@@ -366,6 +394,20 @@
       "publie": "2026-12-13"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5",
+      "titre": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source": "BBC",
+      "date": "2026-12-12",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "data-breaches",
+      "section": "🧬 Data breaches",
+      "sujet": "🔒 Cybersecurity — Advanced",
+      "langue": "en",
+      "site": "bbc.com",
+      "publie": "2026-12-15"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm5OV0RaWnJHcjhvT09mdVpWdW40RmlzSWpENDZiSVYxU3dodEpibnFUT3dSRlE1M0hFdC1fbDVZcXg3MjFjendlWXhuYjJKVEZjVFI1eFpqdjdYZGMyc1FYRzI3R1YwMlhUVDh2b25fV3hKOW1ncmRWUFpUV19PYUVCTGNhNVVVNFl1WFU3eFJXSGpqMnU0LUV5azlqRkFKa0pJWkRtaW5Nc0NWN2FMUldHdHpvQ293THFFWkpuVGNZUGEy?oc=5",
       "titre": "Tip of the iceberg: What Japan’s breach crisis tells us about cybersecurity",
       "source": "IT Pro",
@@ -380,20 +422,6 @@
       "publie": "2026-12-11"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkpVX2lJUTJULWJrMkhqbjRubVg5aW92R1V1TmVFUklibGhxcDZNNFNJSjRQT2JZSUd0OTVwTktWb3BLaU1NbFctVFg4TEV3VnMwM1dxNG54UFc3OHUzSmEzX0lYb0NiRzFRRHREVlp1WXRLNHpNRmNqcW5EWlM1YXlrbjRqMkFGVXMwNEUtcmExNExxaUZsV2lWM3NxV0lsMF94Z2g5ckZzX2FvRzl5Rw?oc=5",
-      "titre": "Labour Party launches probe in wake of alleged data breach",
-      "source": "IT Pro",
-      "date": "2026-12-11",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "data-breaches",
-      "section": "🧬 Data breaches",
-      "sujet": "🔒 Cybersecurity — Advanced",
-      "langue": "en",
-      "site": "itpro.com",
-      "publie": "2026-12-12"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzZiOTkzMEM4ZndTRVFtbGNKVXNiNEZubFNTWER4VUdVVHZTNm51ck1MdnoyS0paUC1ORjZiemlxeHJFTEpqM1lYVUJONl9QX0hVcmcyRjYzVF9MemdheS1LOE5haFRIOUNwU2tFa0lwajBoUDFhRkRSeUVrMVBJRFcwak8?oc=5",
       "titre": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
       "source": "Financial Times",
@@ -406,6 +434,20 @@
       "langue": "en",
       "site": "ft.com",
       "publie": "2026-12-12"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVZWVy1HbnBrdnhYZWgwcWduUE94eXF1RlN5Y2NvNXFGT2ZUb2hZUGh1SEJORnZyVVlWZ185dVgzVVBlNGtMQUx5Vkg2TVpPSk9oSHlMRmN6T1R4Qkx3VWh3eERMYW9IYkVVUERtMkF0dFdwS2pVY0IxS1FPd0F2N2hUdnlFUEV6RzBqTVFja2hGaGlLeHZZSWRvXzExMmZlSGc?oc=5",
+      "titre": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "source": "The Independent",
+      "date": "2026-12-11",
+      "guide": "dev-web",
+      "page": "avance.html",
+      "ancre": "application-security",
+      "section": "🔐 Application security",
+      "sujet": "💻 Web Development — Advanced",
+      "langue": "en",
+      "site": "independent.co.uk",
+      "publie": "2026-12-15"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWG1jb2Y2RmFLYkE5U1Nxbm8wdWJMam1yVmRiaUF2Y3JzRjRBZmhnbXJDalhMOU45cUJVRW5rS0x0V25YVDZ5aV9TTXBhMEpGaExackxZMDQ4WXZ0OTlwbXlqWG1QTzhYaF96alBXdGVoNnRtcFlULUd0YW44OVF3MDRVSUM?oc=5",
@@ -630,48 +672,6 @@
       "langue": "en",
       "site": "independent.co.uk",
       "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVhUN0FiYzctVGY1LUFDbHNld3lFa2h2ZGVONG5EZ1FoZXBWYkxQRzNwaGt0aFo5MUZHcGdXU1AzUmZQMHo4V0VvQ3hnaUphNVhVTWhzTE9tZnFhZHNTLXlXeFVUMzdCOHVjVk02WHZObmZxZW45bkF0M0pab0lMSWFieHVkeGxKcU9SS0JRMlQ1Q2ZUdGNEYm5wc1l1VUxOYmpLMXdPSlktaGRL?oc=5",
-      "titre": "Five steps anyone with savings MUST take to protect against Labour's tax raid: JEFF PRESTRIDGE",
-      "source": "This is Money",
-      "date": "2026-12-01",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "tax-on-savings",
-      "section": "🧾 Tax on savings",
-      "sujet": "💰 Finance — Beginner",
-      "langue": "en",
-      "site": "thisismoney.co.uk",
-      "publie": "2026-12-02"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekhoUU5udTZwQkViR3NXTVhwTk0xVlYtVjFxUUhrd2dHWDVXaENESjBFTUZPS3JsbXI1Sl9PLXZfa3NQOWxncFZmZk1TS0JENDZhVUpFOXVKZ3ZVUHBqUHdfeDZMaHpFS3lyU0Ywdi1TNE1hRlJ6VFFlWU1BNEk1cGtWUG5lY0JzLVBOcnJxeDNJbXE0bVZnWEFKNGdhekE?oc=5",
-      "titre": "Law firm was vehicle for major fraud, judge finds",
-      "source": "Law Society Gazette",
-      "date": "2026-11-30",
-      "guide": "droit",
-      "page": "debutant.html",
-      "ancre": "where-to-find-the-law",
-      "section": "📚 Where to find the law that applies",
-      "sujet": "⚖️ Law & Procedures — Beginner",
-      "langue": "en",
-      "site": "lawgazette.co.uk",
-      "publie": "2026-11-30"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGZFSWhYYWJESnQzWWRyaEZhdzk5eWtoLVNUYVFuVTBWeHN1V1M5T1BTSzl4RWdlNWxFUWdiTFJRdm55MnplN0kxYzFxeVFJbHF4Z3NhaERzMlQ2MF91bVIyMzlxamhFZDREVk1YeWg5eDIyZ3RpQldTMDRGUjNXaFJCa2ZJdWY4eHBYMFpMZHZoT21jZ3BtNVNJX0s?oc=5",
-      "titre": "Virtual Advice:AM | Digital Advertising and Social Media",
-      "source": "Advertising Standards Authority",
-      "date": "2026-11-30",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "online-advertising",
-      "section": "💰 Online advertising (paid search)",
-      "sujet": "📢 Digital Marketing — Beginner",
-      "langue": "en",
-      "site": "asa.org.uk",
-      "publie": "2026-11-30"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjBjWTB6b25rNWh3Zks1SE80cDlnLXR5R2ZKeVpxQzNzcF9xNGktQXlMeHZ0V0x6QkU2X1otS0d1VzFydHFqeWhfd2pETHpNdVU1cHNESjVmNHhZRDl0cDdXUWw4MWFFSlI3N3BmdVd3NGtwWlZmdmhhbnQ2Q2NBSElzaUJxa1RjWjlFQnpzTVVzTHRfSHNnQ3A1TUZwdTAyZDgxTG9KZFEtTWpFRjR0QjlhYWM0dw?oc=5",
