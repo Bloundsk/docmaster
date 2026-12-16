@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16T18:48:24.899Z",
+  "maj": "2026-12-16T23:30:18.708Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd25PUDdRSkhKWG9UcnQ5TTI2QVBkdFVlZEhqRUVjNUs3a2V1bTNnZUxnQjZLLTNSQ2EtVmxQUnhCa0lVSnpOWUZYaEItR040VXBfek1OempPaDNYQVFfUHp2c196X1VBMWczcUZxVUp4SkpYalY4TU1KU3o5VTBiaGt3?oc=5",
@@ -41,6 +41,20 @@
       "sujet": "📢 Marketing Digital — Débutant",
       "langue": "fr",
       "site": "la-croix.com",
+      "publie": "2026-12-16"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVVJrNTA4dHlxRjBmNmRVV3lRR25LTFY3eFN5Xzc0bUVUOURXRGNqa055MDh3emR3d3hLWE1BLUUwTHZHM2k1eDN5MEhTNWlvUDR5WEsxWUVFLXd3UExBMVRhZFZCaEdZOUM2NC05LXE0bHlYb3lsRFJFWm9ORG1ocjBKelEta19Sc2tIby1sUTFQVENob3FlUWx2N1R6dVpyWERpUThWZ2loT0JFcTFsMGFPRnlSdHVrcWZSS0ZuWlJpM1NNcThuR1VHNm5nbVJYY1ZIWm0wWUxRZTlTbVBGRFVkNHlGRUdoMEdpcHgxOVV0bU1DSUItT3JMdkVKT2l1QUZFbjBhSG0xcVdZUks1QThwWQ?oc=5",
+      "titre": "\"Une insécurité beaucoup plus concrète : les fuites de données exposent les militantes au harcèlement et aux menaces",
+      "source": "Radio France",
+      "date": "2026-12-16",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "radiofrance.fr",
       "publie": "2026-12-16"
     },
     {
@@ -111,20 +125,6 @@
       "sujet": "🔒 Cybersécurité — Avancé",
       "langue": "fr",
       "site": "clubic.com",
-      "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdmh3SzhJQkdhTVlYTmNkMmVSTkJxMzFVY0YwMEdpWWwwWlYxZGo2MGphUVBCbjBvX2FBMUlzajJ3M1VrZGZVVS0ydVFhajlxZDg2YUNKeTJfc0dXS0pDNzRQX3MwVUJfa1UtT2xsY0Fmam0xcXRnMW4yNWRQNl9GNkV6UlBYM21wa0ZoN1lSM3hWcEZqcHB0SnFPdTRSbWxRVFZfdUVBcUxkR0RhMkxsWVh0clQxd2FFcUlRTmE5VE9LWENNWW9CcldaZW5janE2T0s5dHY5dFFSOERNcDlOVTFYa2RMZnlCWThsaTBaWm5nTVlMLVlqSFhSdTI0TnZNR2s4?oc=5",
-      "titre": "Le réseau Cerballiance signale une nouvelle fuite de données personnelles, les numéros de sécurité sociale « dérobés »",
-      "source": "Sud Ouest",
-      "date": "2026-12-14",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "sudouest.fr",
       "publie": "2026-12-16"
     },
     {
