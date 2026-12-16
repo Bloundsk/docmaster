@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16T08:08:21.819Z",
+  "maj": "2026-12-16T08:12:58.847Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd25PUDdRSkhKWG9UcnQ5TTI2QVBkdFVlZEhqRUVjNUs3a2V1bTNnZUxnQjZLLTNSQ2EtVmxQUnhCa0lVSnpOWUZYaEItR040VXBfek1OempPaDNYQVFfUHp2c196X1VBMWczcUZxVUp4SkpYalY4TU1KU3o5VTBiaGt3?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-12-09"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVENzRkt2b0R6cXdwdktQV1NXamdmczNzaWtsNXZrNmhRaFdma2xJejFlbXRLY0hrOFlKNEI2R2JvMENER3p4LVZvWHVna3lsbWtYS19vUnhJUkxMQXlTVk5aVTNTVk9iLWxObVlpeWN2Ymt4TFhackdQTXRYQmh5V2djU1I?oc=5",
+      "titre": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+      "source": "Financial Times",
+      "date": "2026-12-16",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "bonds-and-rates",
+      "section": "📉 Bonds and interest rates",
+      "sujet": "💰 Finance — Advanced",
+      "langue": "en",
+      "site": "ft.com",
+      "publie": "2026-12-16"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHpxRnV6RHkyVEIzaEFRNVJMT1l1X2xCRElKTThXNk5iRFBfZG53cjFtUzZrME5oV0hqbGpONFFSVXVKNVRUMDlCeEJoVU4wMTJtNHI5Wm9qZzI3WGNHQWtRSVpMOG1lTHUyWlIxTXRaY29keXA5MFN5WGRaSEtKU2NBbkVZM3BQR2tDV1RYTl9XM1ZHWUln?oc=5",
       "titre": "Understanding the legal parameters of occupational health",
       "source": "Personnel Today",
@@ -350,6 +364,20 @@
       "langue": "en",
       "site": "personneltoday.com",
       "publie": "2026-12-15"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVR4MElxSFZ0M3dMWEp5dm5YdVFQM2tETmFBX3puU1VXUllMVFB2eXRjNVZMRW15MGlhcWU2UW9Ybm9ZZ0Z0MUh3MmVQX0N1cUUxSDR1LVdJS3VuSXdXemhqY2tzVDUwQjQxanBXY2E5T2s0LVlfbEJ2UEkwZ2VWVlo4blRmZHlwZVBqU2VsM3R5Zw?oc=5",
+      "titre": "Cybersecurity experts explain how to protect your data amid high-profile breaches",
+      "source": "The Independent",
+      "date": "2026-12-15",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "data-encryption",
+      "section": "🔐 Data encryption",
+      "sujet": "🔒 Cybersecurity — Beginner",
+      "langue": "en",
+      "site": "independent.co.uk",
+      "publie": "2026-12-16"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWdKejFkV01DRktVYnlIQlJnTHNTRm4wMk9rQ3NBYzhfNDVrS1ZHbTZFTnA5UlA3MEZpOEswNnl6TnBRdUxRckFSM1JhczVNM3cwNkJpYXJnNDJjU2JENmZKWkstM3k4STBqTGRyeE9UZko2UXgzUHZIaTVHVkluSTJaQ2hIQzA4QWppcEJ0VWJCcVNI?oc=5",
@@ -490,20 +518,6 @@
       "langue": "en",
       "site": "ft.com",
       "publie": "2026-12-10"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjdrLXVuQjAzYzFtU1N0R0gwVWpMekZqWWxHdFdRVDRsQVI0d3FOeG9Mbmppa3BtOXJQdWt3bEhaU0ZKaHlUZi14YXFmb0xTaEprcTl5aUI5Y2IyYlk0Z2hiZHFCWGljdzJMQUlwc1ZQQThiNklfYzNXRHltU2NhUjY4cDc?oc=5",
-      "titre": "Federal Reserve defies Trump with interest rate rise and ‘hawkish’ projections",
-      "source": "Financial Times",
-      "date": "2026-12-09",
-      "guide": "finance",
-      "page": "avance.html",
-      "ancre": "bonds-and-rates",
-      "section": "📉 Bonds and interest rates",
-      "sujet": "💰 Finance — Advanced",
-      "langue": "en",
-      "site": "ft.com",
-      "publie": "2026-12-12"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0ZwekpGRlN2WWpTSnVRcmwwb1FaeFJsYUV2Y1BlcjdrSlY3eVJSQnozMWtjQkdmM0YwRzBWdm9WLXRXMWlDcGpMTFIzeUpHdnRYX1BUaWd0M0pIeVZaMDMweEdFT3YxUHAwWVl1bElZS3EtU3hGWlB1U0hBbEh2MDlxdUg?oc=5",
@@ -658,20 +672,6 @@
       "langue": "en",
       "site": "thedrum.com",
       "publie": "2026-12-08"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkdpV0U3d1NiM1JpSk5oLWJLM1RjdFVDRktCTXY2cFhGYlY4Zld6SXd4clpncGhQdUNjQmticmtEaHN1UnFPWkN1Y3pJRzI2cko4WnMtRWtIRDlfN3R4QnpaRnloVkFGQUg3a3I1LUNoQXAyS0dpTW0tS3ZSdEw0eVJWNjJkQ3dSQlk5S2VNalVJVThDbXNiSlhMUkVVX2c2RFVUMHkxV1Ruc200Zk1qd2s0TVlpWjA?oc=5",
-      "titre": "Christmas party season has arrived. Here’s how to protect your health and avoid burnout",
-      "source": "The Independent",
-      "date": "2026-12-01",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "burnout",
-      "section": "🔥 Burnout",
-      "sujet": "🩺 Health at Work — Advanced",
-      "langue": "en",
-      "site": "independent.co.uk",
-      "publie": "2026-12-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjBjWTB6b25rNWh3Zks1SE80cDlnLXR5R2ZKeVpxQzNzcF9xNGktQXlMeHZ0V0x6QkU2X1otS0d1VzFydHFqeWhfd2pETHpNdVU1cHNESjVmNHhZRDl0cDdXUWw4MWFFSlI3N3BmdVd3NGtwWlZmdmhhbnQ2Q2NBSElzaUJxa1RjWjlFQnpzTVVzTHRfSHNnQ3A1TUZwdTAyZDgxTG9KZFEtTWpFRjR0QjlhYWM0dw?oc=5",
