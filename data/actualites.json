@@ -1,6 +1,34 @@
 {
-  "maj": "2026-12-16T01:31:33.463Z",
+  "maj": "2026-12-16T03:02:45.499Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVhmbEphdVMzZHdkYmpHV2RJUV8yN1hhWFBwaDRNYnkwRTNEU29mZWVsS1RwM0dZR3UxZ2Q5TmpWSU8tTkdhaTBER1hUWkNzdkxlTkVyX3lIc2VFVnFPWTBiZmlKXzBmYVlfcFpySnJkWUhFTGsydVFLUEItZ2hNQzFTSFVZNDFZM2Jya2YwanhuUXVFcjI4N192VnBnZVV3UFptZzUtOUZFczB3V19kUnkxajRqOVNqc1hQRXgwU1Rzektqa2ROWFlDcExjLW1lNFNqZXdXTTk?oc=5",
+      "titre": "NordVPN Premium fait -78 % : 107,73 € pour 27 mois, avec VPN, mots de passe et 1 To de cloud",
+      "source": "Clubic",
+      "date": "2026-12-15",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-16"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWstVXZZZXpmRDJoM3U5Z29SQzZXTHJfQXNNd2JueFc4RzJVTVJqQlVGa05LNzg4RGJoRlRvVTRSUks2WVhrUFIzRUk0OEVJWjdVUXhreDFWMnhzcjBPVTd1UkNscGJBdDVKV0h6T2xVVGN2NDI3OHEwNk5aZzRMS0pSWmgyVkVPcUhuWkZtTV9uRG8xQXRCOGxLVlUtMlhBVF91bTNhWkZ2VUU4TmZ6Z0plTnR2OFF4?oc=5",
+      "titre": "Trends, désinformation, IA : les méthodes de la gendarmerie nationale pour communiquer sur les réseaux sociaux",
+      "source": "Blog du Modérateur",
+      "date": "2026-12-15",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "blogdumoderateur.com",
+      "publie": "2026-12-16"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHFGUTNIbkhMUjR6cWlQbG9QRE9OS0Rwd3U4c1FzekRwdWduaXhjVHowTkh4MGJuUDRPaWJtZFFzV0R0RjA1TVVkMnVKTXAwVHAyc3MwWjdKVnVrQU85cWFFTEhmS2QydjdlRFNDTEktM25pZ3ExSzhGbHB1SG9qSERITS11TUZBbEhxWGFRRXZycGs4d25BREJicWhLX3lIUHBzUHM5TzZQTHo2ZEtXamF5bFBxVXM2TF9ESVNhUzRBdTFPWWVJaXJQOG5lZmZYSnl0OW5mSk1ZbDlP?oc=5",
       "titre": "« Un hub stratégique » : à Marseille, la Chine est déjà le premier client du port",
@@ -14,6 +42,20 @@
       "langue": "fr",
       "site": "lesechos.fr",
       "publie": "2026-12-15"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlJVTWh3WjZBMTlOYjFuZVhicHNZUk4tUkUxN2dFeFN6dU9vVnhPMjFtcU1QQ3czVEtKWkJTQzZwLTZFYjJNaUI1RE04TkpNalQ3QW1DdjNSaWFxcDJIRVpyQzhXMkIzMlZweU1TVHZxY29aMFB2T3JkdE5sQ1Q3RmduNGlhZUwxODl6VzUtajNkMmQxMTBpa3pYeDhxRFFUQmZz?oc=5",
+      "titre": "Cerballiance victime d'une fuite de données de patients",
+      "source": "Clubic",
+      "date": "2026-12-14",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "clubic.com",
+      "publie": "2026-12-16"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY2J3dWhpWGFDZVc5N0M5UjBNMlMxbmQxXzRKQWxwcmE4RTFJakJlcjVxRmVGd0wwNnVDelBpd0tWeFVjYm1XUjMwZldQcmtIRV9ERC1pRHpkLVlOaVluMUExZmJRTHhYc0tCdjNGemZ3MVM2MWxMQmdkVktiYU5Jc3FFYkpjZU5BcF9QalFhMUxuUzNvS1k4TDVYcTVnNGZzS2NoaXFtamRWSGw0elVRUXdfdXZHQWJJdGxSR2xxYVpWeUpsSEE?oc=5",
@@ -70,20 +112,6 @@
       "langue": "fr",
       "site": "clubic.com",
       "publie": "2026-12-14"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRFo2b1kwemswaUl5c1F5NnFlQ0tZVWM0MldjakVHNW40MUFval9fVEpuT0QzTlZBZGwzclpEMlZFOU1IZDJBdjZKcmsxc3FvTnJKX0NCTWE0SkFtTW9vcHdWdF9TLV9qMUpjeVBWVTNnZFA2R096bXVxYmdfeTJOaTVuMktCZW5DVC02NXJHZWpFS25aeDJtcE5Rak1WUEthdDJsMUlSTjlhTklablp6T1IxRGliY1BIa2gwOTFMaHNjZi1yTzdkUVNZTXNFT1Vhd29TRlRyNVB6alFNSHRzV3hKQzBPaER0R1NjWEZmYkVWRDZ4ZHdMM05IT1JVZw?oc=5",
-      "titre": "Trois compagnies aériennes victimes d'une fuite de données, des centaines de milliers de voyageurs concernés",
-      "source": "BFMTV",
-      "date": "2026-12-12",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "bfmtv.com",
-      "publie": "2026-12-15"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUzV4VFBGZ1Z5ZHczeWU5WGVnR3VUY2dsTEI1MnRDSXlNYnlkc1NYTlROOUhTdmJvUHEtNExia0VMeTM2SEFuekxSd2E2ZGpoV2lRLUp0UDBYelhndWx1SUJvU3Z5LU5Hdk1ZSHd2dTYtVl9hSGZBWi1uOGNUTzQxZDRBQVVpa2pOSEtRcmo5UjhsX1FiUk12cUFnRG83M3Y4bld6MVljNEJMVFhScF9WTW80RkVZb25vcldqbGxRX2FTSmluSzNpVDNIaVlhOS1ES2x0YTYwREh5NnVGOUlmWDNDZ25ia28xVUpveGJtV1V6VE00NUtBckxjNFhraTRXQ0FiUnA3UQ?oc=5",
@@ -282,20 +310,6 @@
       "publie": "2026-12-11"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN0ZGdDRQRDduUkFfSGxzLS1LZDY2aVN1ZmhDOG1UU24wUEkzZ2p5dmdZVWM0U3czOXpjSzhLbVJaalhBWnZMSC02YVFLRnlLSHhsYWY4ZEtNWHN6UTVKSXJNSE5YWHpuRUNXZ0UwMXVwdUJndFVLWWRrUTBJRUxZSUIxQnVHRUVMVnZGNnFiby02ZFFIdXczSktBdlNKSndhWnBlV0dpUFZNZzJ5eWt1RVN3Q0xFVlJ4TWo1eXdYeUVIcG1lVUxCWUMtVQ?oc=5",
-      "titre": "Royaume-Uni : les moins de 16 ans bientôt privés de réseaux sociaux",
-      "source": "Stratégies",
-      "date": "2026-12-08",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "strategies.fr",
-      "publie": "2026-12-13"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNVkx2NHpVcTlOSURqcTJ4MDFmTV9KaC1VWVlIMEJPUEdKdHNtdDZpRTk5QVRtYWY5bjU3U0dDSUpYU0FoUi1CYlBrYjd1eEpGdUMwM0syUW9NV3FrZTlEMjM4TVJESnptZ1JHOFY3eUtvLVJtLWwtRGM1REVNcmtqejlCUzd0MjNOVTNuM1ItUkFLWXp5RHFpUHNMcVRJbG5QZFlaMDVYSXh5VUxHNkp2eEtQS3BUUUNsSlBtUHMzNWtmR3JLd19WYS1GZU1DZVFKN0NCZl9DMW1ueE1BQUs2RGMtY2FxTm1acWIxeVlSUXlEY3J0NzcxcFROZFRSV0VRUzdCcVJ3b2UzWXM5YlNHaXZpSW5ReU1aWDZKY2VFaU5pdUZxTk96OFMwNDVYZ0VUbGFPRHZLNUxrNFZXb3ZTVkkzak5GRGpkMTlNOHhfUHJQWmZBMXo2cUxrNjNid1g2a3FDcll4NXFRejQ?oc=5",
       "titre": "Depuis le 1er décembre, Free utilise-t-il vraiment les données de ses abonnés pour entraîner ses IA? Oui, et il est possible de s'y opposer, même si la démarche n'est pas des plus simples",
       "source": "BFMTV",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "ouest-france.fr",
       "publie": "2026-12-10"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Y4TTF6T3pPNHRFQ3VnVHdwdjJNaUdHcXBteXg1c2trSGFicDFSQmNEekpGMVI1Zy1ibG82VFZWeS02WFByWUwzLVpHSFUxQlpfWXc1WDB1REFLbWNzWUxnQ19WSmttb1hsZkpFdVdidFpwdU9QWU80SV9MWTh6aTVvVTAyYXdCeG1MWnJwSnFRWW9FOERZTg?oc=5",
-      "titre": "Mathay. Sécurité routière et développement durable",
-      "source": "L'Est Républicain",
-      "date": "2026-12-05",
-      "guide": "dev-web",
-      "page": "avance.html",
-      "ancre": "securite-applicative",
-      "section": "🔐 La sécurité applicative",
-      "sujet": "💻 Développement Web — Avancé",
-      "langue": "fr",
-      "site": "estrepublicain.fr",
-      "publie": "2026-12-06"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHpxRnV6RHkyVEIzaEFRNVJMT1l1X2xCRElKTThXNk5iRFBfZG53cjFtUzZrME5oV0hqbGpONFFSVXVKNVRUMDlCeEJoVU4wMTJtNHI5Wm9qZzI3WGNHQWtRSVpMOG1lTHUyWlIxTXRaY29keXA5MFN5WGRaSEtKU2NBbkVZM3BQR2tDV1RYTl9XM1ZHWUln?oc=5",
