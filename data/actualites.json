@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16T23:44:55.288Z",
+  "maj": "2026-12-17T11:54:18.156Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd25PUDdRSkhKWG9UcnQ5TTI2QVBkdFVlZEhqRUVjNUs3a2V1bTNnZUxnQjZLLTNSQ2EtVmxQUnhCa0lVSnpOWUZYaEItR040VXBfek1OempPaDNYQVFfUHp2c196X1VBMWczcUZxVUp4SkpYalY4TU1KU3o5VTBiaGt3?oc=5",
@@ -938,34 +938,6 @@
       "langue": "hu",
       "site": "mmonline.hu",
       "publie": "2026-11-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMHRvNm9tWlBxeERLQTFoaEQ1a1hOQjNmMHFLWWJTVGRyZXBuckNHd3F6VzVsNGwzWnBjU25Pc2RONy1xSHZhSW5sdTRMd3lxdk1DeDR1MDBkenkySVZmWG9CMVhzYTJYM0ZuYkNfVGNGWUIwZDAyZk5jUDR3SHdzQm9fNHhlQm16dDA2T3M5M1pMZlhYbnI2OVBBa3RhOUhHVWVBb3Z4UkRabTQ3aUZ3YmtqLXdYOXo3WHZ3V2xRSm53RWVySWxFSE5OcERCRWJCVUJfU3dHUWZPVWVQU3dLY1FNRG10elBTSC1vOEoxONIB9AFBVV95cUxOU3N2UzY4aWhvY2Y2aXlGZDRnX0hyWmVfdmNLeDZZdTNZcUF3QjVBQjFmYUFhTkhXR2xfZjVucHhuamJOZXpiVGZuQjBqNUtvSVowMGVacm01U256Q0lGTFhNVkM4c3kzY3NfcGdCMG1EdjlqenZIX1o5QkhWR1R5MEpiWkZCaFlDWWJyWVlHUHJTWmNDQnp5M1liMm8wa0hDUU9pZGRfOFNqRlR6MHJ0N29OM0lLdExQRjBTRENmRC1fMFlIZ082R083aTBROFM3dkJWWXJ3SWctR1pVR1J1WEdDLTMxWWFHbV9qc18tQmx0bWd5?oc=5",
-      "titre": "Nagy dobásra készül az amerikai pénzügyi óriás: trendi befektetési alapokkal hódítaná meg az európai piacot",
-      "source": "Portfolio",
-      "date": "2026-11-17",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "linvestissement",
-      "section": "📈 A befektetés",
-      "sujet": "💰 Pénzügyek — Kezdő",
-      "langue": "hu",
-      "site": "portfolio.hu",
-      "publie": "2026-11-18"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWJKMG93bTllZ0ttekg3RXV2TEpvWUx5NUJGTXdVN0NISmItMHF1bTRfVXpLNlJyMzdETV9OdTd2Q3NhU3N3blpnUmhDQVVWUENVSGhLZmlCaFpPNmlvb2lfWlNXR0Z0QmZpTVUzQWhLd2VlM2FMWmpuNzh1LUlrMXVsaFU4TVVwRl9vUVZ3Q0hBM2hTa2VRRXFhY1dHdUE?oc=5",
-      "titre": "Sokan egészségesnek hiszik ezt a kiegészítőt, pedig növelheti a vesekő kockázatát",
-      "source": "Házipatika",
-      "date": "2026-11-17",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "lepuisement-professionnel",
-      "section": "🔥 A kiégés",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "hazipatika.com",
-      "publie": "2026-11-26"
     }
   ]
 }
