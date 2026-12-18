@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18T11:36:14.610Z",
+  "maj": "2026-12-18T14:04:51.377Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
@@ -184,6 +184,20 @@
       "publie": "2026-12-16"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaV9oUkY4NEFLMUpUZ3FibW42bnpwYnpiekZLMmFHMjZ1ZWJ5RTFSV3pTN0pMdEN4cV8tUEFUVVFIcVpzTFY5UDFYUkxFa01xS1VzNWhCWjBmQ09OY2dhYVpfeGIzVFNHejAyOW84ZGh6YmJCOF9KSXNMMi1oeDEyeTd4Q1h2YmpHTTFwVUtvbWZEWDhxanZOeEo0bExWYjZFdUJib3o5V004TWI3eUJOcUwtR1ZpZWFQb2Yzc2lIUGFoSG91Y2p6UjNGZGctOWpZU21oek9meUtMTzM5OEJ4MEZpVzhseDd3aVB3bXRwOUxWVHZvajRHMGF4bEdKNTFPa1g0TXZKMGRyQQ?oc=5",
+      "titre": "Investissements, fiscalité… Comment se portent les finances de Thorigné-Fouillard ?",
+      "source": "Ouest-France",
+      "date": "2026-12-14",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "linvestissement",
+      "section": "📈 L'investissement",
+      "sujet": "💰 Finance — Débutant",
+      "langue": "fr",
+      "site": "ouest-france.fr",
+      "publie": "2026-12-18"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmZrTDdCNko1TTA0bU9kaFZpVC0td2JPUG5rMHJRRWdBXzhueGJoSTRCVHF4TUdUN3B3MHJnZFBwYlhwNUg3bGRkOEFnN1ZRV2gxWlc1Z0IydHBaTjYteGFoNEF5OGtkaXBqdWpwVHlabmNhMll6NDkyUDVWbFgxdmpTajdHNGo4elR4ZGFXUFQ0T0dXel9CWVU4czlPRm1FTV9WN1hIUmI1a0tEQUl5UDRPMlhjTk0?oc=5",
       "titre": "PC portables professionnels : quel modèle choisir selon le profil du salarié ?",
       "source": "ZDNET",
@@ -321,20 +335,6 @@
       "sujet": "🔒 Cybersécurité — Débutant",
       "langue": "fr",
       "site": "sudouest.fr",
-      "publie": "2026-12-13"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ2RqRUFrcVNUT1BOcWV3R2FIQ3NmeHpYa21DUzVrUFlxbVNKMkktZ0xzTkJwa0FHM3kwei1CYWVMTWc0R1hET2E5ZE5kNXVTY2JDOFk1SmlvN3NqUnBUSTV6NTM1WWtPVnNZT0x0N2p3dmhOTVhoenF1QWpVUnh0OW9hR0xtRUtZVkE0eE9TWVRJOWNKXzZWNmZTYWJvejBMbHNpOWF5cmpZMnhURHBqRWk2NUI1NzdMdVZfbjNSVElLelNSOUR6NmtsMVZkcUd4NHlvWENNVDNwbXB2TGZrMjJKLW1RRGw2eTJOU2k3YXpBQlRVanpHa25BSmNFNGJIOFM5d2tfY0U3Rk9JS1E?oc=5",
-      "titre": "À Toulouse, Orchestra Intelligence développe des agents IA pour libérer les salariés des tâches chronophages",
-      "source": "Radio France",
-      "date": "2026-12-09",
-      "guide": "ia",
-      "page": "debutant.html",
-      "ancre": "les-agents-ia",
-      "section": "⚙️ Les agents IA",
-      "sujet": "🤖 Intelligence Artificielle — Débutant",
-      "langue": "fr",
-      "site": "radiofrance.fr",
       "publie": "2026-12-13"
     },
     {
