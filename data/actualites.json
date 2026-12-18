@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18T14:04:51.377Z",
+  "maj": "2026-12-18T21:21:29.132Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
@@ -380,6 +380,20 @@
       "publie": "2026-12-16"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
+      "titre": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "source": "The Guardian",
+      "date": "2026-12-16",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "data-breaches",
+      "section": "🧬 Data breaches",
+      "sujet": "🔒 Cybersecurity — Advanced",
+      "langue": "en",
+      "site": "theguardian.com",
+      "publie": "2026-12-18"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHpxRnV6RHkyVEIzaEFRNVJMT1l1X2xCRElKTThXNk5iRFBfZG53cjFtUzZrME5oV0hqbGpONFFSVXVKNVRUMDlCeEJoVU4wMTJtNHI5Wm9qZzI3WGNHQWtRSVpMOG1lTHUyWlIxTXRaY29keXA5MFN5WGRaSEtKU2NBbkVZM3BQR2tDV1RYTl9XM1ZHWUln?oc=5",
       "titre": "Understanding the legal parameters of occupational health",
       "source": "Personnel Today",
@@ -476,20 +490,6 @@
       "langue": "en",
       "site": "bbc.com",
       "publie": "2026-12-15"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVi1ZWFRicGxKbm8zMHRjZy1EbUJSRzVxMkpvRi0tRmdieFZYd3JlNE14bGJWbzhmT0dnRTZoWlRFUWRfdjdYclFEYWR5SDhESDNKWkFrcFFwV2tOMFhRdlhqSUh3NHpvdnUzWDJfaWx3MW5fMjVlTWZDSzBKMGdRRUdJanBDRGJLREVxTWJ0VXZMYzFjejhKckpScF92cVZfQ2FJS01oNTRvbVlI?oc=5",
-      "titre": "Britain’s nuclear agency suffers breach in cybersecurity incident",
-      "source": "The Independent",
-      "date": "2026-12-12",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "data-breaches",
-      "section": "🧬 Data breaches",
-      "sujet": "🔒 Cybersecurity — Advanced",
-      "langue": "en",
-      "site": "independent.co.uk",
-      "publie": "2026-12-16"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzZiOTkzMEM4ZndTRVFtbGNKVXNiNEZubFNTWER4VUdVVHZTNm51ck1MdnoyS0paUC1ORjZiemlxeHJFTEpqM1lYVUJONl9QX0hVcmcyRjYzVF9MemdheS1LOE5haFRIOUNwU2tFa0lwajBoUDFhRkRSeUVrMVBJRFcwak8?oc=5",
