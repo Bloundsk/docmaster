@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-19T10:59:03.032Z",
+  "maj": "2026-12-19T13:25:04.889Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSWJQTHB0SUk1a0lOa1JYVWw1Y0p4RE4wWFdTMFY5akFNank4VTJ5MG9NQ3g0RDdCa2JHUEd2S2MxNlN0b0lKRjdXYXZadnZXOTlHVFZ6emxNeFZtWkd4NWlfUjR3MHlCTjJHZm96TndxeUFBOWZwcENpV2ZrVk13eEozN2ZiU25uLVlJaXc0UVdDVkRUaW1DZld3M3J0akM4RjZLNHNWMzN4RUZjZVNqR0VSM014QXdQb0tHSzFjZHZFTzRJMzBTRFhDbmowd0RteWZxLXZSYXRSYmtDTllLTFpkWkZYRW14NzJsNkVkeWFfVHU4RFVvOXhQVmNpeHVDTVBDc2RTeWFIUXo0SzE4ekFMTmZsT21adTBwakl3V19OTll1VkNXMF9mTUQzZw?oc=5",
+      "titre": "Bayonne : malgré des finances contraintes par le contexte économique global, la majorité entend poursuivre son programme d’investissements",
+      "source": "Sud Ouest",
+      "date": "2026-12-18",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "linvestissement",
+      "section": "📈 L'investissement",
+      "sujet": "💰 Finance — Débutant",
+      "langue": "fr",
+      "site": "sudouest.fr",
+      "publie": "2026-12-19"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
       "titre": "Marketing digital : quelles compétences acquérir en deux ans d’alternance, après un bac+3 ?",
@@ -128,6 +142,20 @@
       "publie": "2026-12-17"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPNWwwWHZ4NENQb0lVTVJCYUdSRXlpbmYwTlByS25nOG9aZV9HNzV1YjdjOURVM1Bva2xxbEMzU2w2MC1ScEl1SERwY3FIeF9zeG5rcWlmUkNGZHAwR1pFdnV3WkludExSQzVQeW5pSTZEMEJnSHhZc2trUWdiMm5XbnNmU1NGUU54MEdaMFFJaWoyaWJuYzNXOEg2bGxyR0FBMWdkbHMwbWtGVTNRb1dQMHFwZG5QczdzM3JNRFVTVXBZWlI1YldmMVI5bGFJUTcwZVYySU01MG52OHg2S0hWMmI1MHJmZ2dTTnBkVzZLZTJCZXZYYXV4NFVqNE53SlV6R3ZTMWZfRmJwN0c5a0JGajdHQTNkZzB0TmNsblhTWDJpbVJjUmJLSWF0RTNmOXhuTVhkQ0dlX19YOEtuT0lPcWFGbDZUMmlGODZWUUt3RlFmbXJFZjQ3MDNvUDVkUQ?oc=5",
+      "titre": "Cyberattaque: Cdiscount indique avoir été victime d'une fuite de données, elle touche une \"petite partie\" de ses clients, plus important, leurs données bancaires n'ont pas été compromises",
+      "source": "BFMTV",
+      "date": "2026-12-16",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "bfmtv.com",
+      "publie": "2026-12-19"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVhmbEphdVMzZHdkYmpHV2RJUV8yN1hhWFBwaDRNYnkwRTNEU29mZWVsS1RwM0dZR3UxZ2Q5TmpWSU8tTkdhaTBER1hUWkNzdkxlTkVyX3lIc2VFVnFPWTBiZmlKXzBmYVlfcFpySnJkWUhFTGsydVFLUEItZ2hNQzFTSFVZNDFZM2Jya2YwanhuUXVFcjI4N192VnBnZVV3UFptZzUtOUZFczB3V19kUnkxajRqOVNqc1hQRXgwU1Rzektqa2ROWFlDcExjLW1lNFNqZXdXTTk?oc=5",
       "titre": "NordVPN Premium fait -78 % : 107,73 € pour 27 mois, avec VPN, mots de passe et 1 To de cloud",
       "source": "Clubic",
@@ -168,20 +196,6 @@
       "langue": "fr",
       "site": "lesechos.fr",
       "publie": "2026-12-15"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlJVTWh3WjZBMTlOYjFuZVhicHNZUk4tUkUxN2dFeFN6dU9vVnhPMjFtcU1QQ3czVEtKWkJTQzZwLTZFYjJNaUI1RE04TkpNalQ3QW1DdjNSaWFxcDJIRVpyQzhXMkIzMlZweU1TVHZxY29aMFB2T3JkdE5sQ1Q3RmduNGlhZUwxODl6VzUtajNkMmQxMTBpa3pYeDhxRFFUQmZz?oc=5",
-      "titre": "Cerballiance victime d'une fuite de données de patients",
-      "source": "Clubic",
-      "date": "2026-12-14",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-16"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaV9oUkY4NEFLMUpUZ3FibW42bnpwYnpiekZLMmFHMjZ1ZWJ5RTFSV3pTN0pMdEN4cV8tUEFUVVFIcVpzTFY5UDFYUkxFa01xS1VzNWhCWjBmQ09OY2dhYVpfeGIzVFNHejAyOW84ZGh6YmJCOF9KSXNMMi1oeDEyeTd4Q1h2YmpHTTFwVUtvbWZEWDhxanZOeEo0bExWYjZFdUJib3o5V004TWI3eUJOcUwtR1ZpZWFQb2Yzc2lIUGFoSG91Y2p6UjNGZGctOWpZU21oek9meUtMTzM5OEJ4MEZpVzhseDd3aVB3bXRwOUxWVHZvajRHMGF4bEdKNTFPa1g0TXZKMGRyQQ?oc=5",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "leparisien.fr",
       "publie": "2026-12-12"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdWdRbkd4RkFVbjA5bThXamJPQjhvaTVadzMxVTNPU20xUDFFZGlrXzNSVkQ4emFNTHBhbTBNZGpvT0VPV1ZtWlhPUUNmRHhWTmNUbUg3cDFndkpwSUlDSnFidHJXb3plcGo4aTR1WUd3N2MzY1VVRDNqaUJRRUVlNzNBQWItdFNSNFpJZkdndS1lX1U2SVdQdnN1YU1pR1pWTVd3Zld2Mlh1MVlfUndXUnRlZm5kXzNEcFMwb2FKMXdnWlRqZmh2OHZUY1FRdVdVWElodGpSV2d2TVVnc1JGaFRR?oc=5",
-      "titre": "Cybersécurité : Anthropic bride son IA face aux craintes pour le chiffrement sur internet",
-      "source": "Sud Ouest",
-      "date": "2026-12-09",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "le-chiffrement-des-données",
-      "section": "🔐 Le chiffrement des données",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "sudouest.fr",
-      "publie": "2026-12-13"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3NyWDROMEoyUkJVcDlsdkNSSEx4d1JndlR1TVNkajNIOTRLUzhwSXdteXhiS0oySGFYcVpFbmI5MkVmdWhUZEZqR0E1dy1FUzNINHMtLUpXVWgwSVN3Q2o3cW5LN0t3LU9MdEd5bFgxR09XV2t6MzRrUm9pMm5NU25EZ0lLZVpmaURvd1Vn?oc=5",
