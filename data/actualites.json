@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T20:35:58.122Z",
+  "maj": "2026-12-20T13:34:35.628Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSWJQTHB0SUk1a0lOa1JYVWw1Y0p4RE4wWFdTMFY5akFNank4VTJ5MG9NQ3g0RDdCa2JHUEd2S2MxNlN0b0lKRjdXYXZadnZXOTlHVFZ6emxNeFZtWkd4NWlfUjR3MHlCTjJHZm96TndxeUFBOWZwcENpV2ZrVk13eEozN2ZiU25uLVlJaXc0UVdDVkRUaW1DZld3M3J0akM4RjZLNHNWMzN4RUZjZVNqR0VSM014QXdQb0tHSzFjZHZFTzRJMzBTRFhDbmowd0RteWZxLXZSYXRSYmtDTllLTFpkWkZYRW14NzJsNkVkeWFfVHU4RFVvOXhQVmNpeHVDTVBDc2RTeWFIUXo0SzE4ekFMTmZsT21adTBwakl3V19OTll1VkNXMF9mTUQzZw?oc=5",
@@ -14,6 +14,20 @@
       "langue": "fr",
       "site": "sudouest.fr",
       "publie": "2026-12-19"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdW9JMTZLRlU3eEIwZ3kzZVVUdnFyZjRMc0tibG5QVlVMRmlURlNkQVJlZnZ0djBuLTZNcm1lb0VNR2xaWHE1d1RldHMwSUwzMHhzWlNWeE1DUVl4QjhsS3Nyd1ZCQ0ZxeDVJZjRvUHVjNVE3MEM0QVk5V005TWU4WjhRMjN2MFIxYVk1TjA2eVhfU09PRWs4Y0F2SGlUTkQtYkdfTVFObl9JVzVkOU0zVUVzTWpSX3d2UGRaRzYzYkZ5Q2ZBVktaOVRZWnY3ZFlQdmQ4Qjd4dw?oc=5",
+      "titre": "Banques, achats en ligne, réseaux sociaux… l'UE lutte contre les arnaques - Ici l'Europe",
+      "source": "France 24",
+      "date": "2026-12-18",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "france24.com",
+      "publie": "2026-12-20"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
@@ -56,6 +70,20 @@
       "langue": "fr",
       "site": "blogdumoderateur.com",
       "publie": "2026-12-17"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQZVNBY185Z1Q3TndnRzllN0lXUXRPbDBlWk45c3ZzMVRlOHdYZXFCR3NDX191ZVhDS0xuSF81b2dfa2tLb3FPZ0syZjJUcFZDQmprUlJ6NHRjcDJqSGJ5QnpUbUFDbDF3bm5hOWZiQVZrREh5cHZJc0R6NWhWSkY4dlAyLVhjMnlsaE5MSDY0U1EyYW9VY2ljLW1xRDZOR3owaUdwUDdhSm5BbE5kVFluNEFmNXNXVS1VZEw4X3BrWUNsRVNWMlg3ZTBVRkVVRUgxM2V6VmdkcE9RN1B0dTB0VWZqeC1FMWZfVjZ4SDQtXzZqTUxBQnlSVnlmb1drSkdibHAxcExJUTAtS3lOVDBDUHpYSGxsdER2ZWlTSGtxTWZtMnJVSjFEaUk1LW10VDA?oc=5",
+      "titre": "La BCE annonce qu’elle va relever ses taux d’intérêt directeurs : voici les conséquences concrètes de cette décision",
+      "source": "Ouest-France",
+      "date": "2026-12-17",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "obligations-et-taux",
+      "section": "📉 Obligations et taux d'intérêt",
+      "sujet": "💰 Finance — Avancé",
+      "langue": "fr",
+      "site": "ouest-france.fr",
+      "publie": "2026-12-20"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd25PUDdRSkhKWG9UcnQ5TTI2QVBkdFVlZEhqRUVjNUs3a2V1bTNnZUxnQjZLLTNSQ2EtVmxQUnhCa0lVSnpOWUZYaEItR040VXBfek1OempPaDNYQVFfUHp2c196X1VBMWczcUZxVUp4SkpYalY4TU1KU3o5VTBiaGt3?oc=5",
@@ -125,20 +153,6 @@
       "sujet": "💰 Finance — Débutant",
       "langue": "fr",
       "site": "actu.fr",
-      "publie": "2026-12-17"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcGo4WVVDRmtkWWpaa0dsdjVQT3FCU1hBZFF6QzlWTzV2aGw5XzhrdnB3Tk9CR0c4by1GXzVMX1Y4ZFpWeTNXU3djcG9ORFlJVnRhUVBySUhEcHg5TUlEMmg3WnJKUjNzWWxTWEQ5d1pja1g4QUpSTVFqTm9MNVpJRk9DLXVsRWR3ZXI2S3RyNTY1c2JncEZlQm51UmZyMTFGZkJtZXo5U0xfa0Nxam9pXzE4X190aUZEbGEwbFRreXcySkY5LVRucjZvZ09ITHlSYjAzUmxJeDg4STNFRjBuRkpydEpZZFl1?oc=5",
-      "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement vise une application au 1er avril",
-      "source": "Le Figaro",
-      "date": "2026-12-16",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "lefigaro.fr",
       "publie": "2026-12-17"
     },
     {
@@ -321,20 +335,6 @@
       "sujet": "🚀 Entrepreneuriat — Intermédiaire",
       "langue": "fr",
       "site": "estrepublicain.fr",
-      "publie": "2026-12-12"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNN3FDVUF3Rk9TdXFfN28ta1JYTkNMajNDQkpjRV9uMVpocEowb0N2Q0ZiYVpUZjZQTV8wRXpLeXVNZDBERFpNOS0xQkJ4YmNhalhxMDhta1ZKd2NTZXl5SjJONnN1anFJSkk5RkZENXRHVDZGY3dZYl95WlVhdDk4ZHhfUDNKLXp5aG9oOTNJc3hrZ2VUeXVsLVpTVy1fOHA4bVR6YXQ0QU1RNzhLa1RTa3pxdlpBVGZZVEE5QWFYNWQ2UXZjaTYzTnJ3X19ZUlBXbXhESUhZSF91MUNCSkdVNndsODNNQldWRHRpekZaUndOM29QNWhkQzMyUUFaLWs3TkNhRU83eEdhV2NWczlVZi1udzZiTzg?oc=5",
-      "titre": "Salaires, santé et infrastructures... Un rapport choc dévoile la situation des footballeuses internationales",
-      "source": "Le Parisien",
-      "date": "2026-12-09",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "les-situations-graves",
-      "section": "🚨 Les situations graves",
-      "sujet": "🩺 Santé au travail — Avancé",
-      "langue": "fr",
-      "site": "leparisien.fr",
       "publie": "2026-12-12"
     },
     {
