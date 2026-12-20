@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-20T13:34:35.628Z",
+  "maj": "2026-12-20T13:49:16.873Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSWJQTHB0SUk1a0lOa1JYVWw1Y0p4RE4wWFdTMFY5akFNank4VTJ5MG9NQ3g0RDdCa2JHUEd2S2MxNlN0b0lKRjdXYXZadnZXOTlHVFZ6emxNeFZtWkd4NWlfUjR3MHlCTjJHZm96TndxeUFBOWZwcENpV2ZrVk13eEozN2ZiU25uLVlJaXc0UVdDVkRUaW1DZld3M3J0akM4RjZLNHNWMzN4RUZjZVNqR0VSM014QXdQb0tHSzFjZHZFTzRJMzBTRFhDbmowd0RteWZxLXZSYXRSYmtDTllLTFpkWkZYRW14NzJsNkVkeWFfVHU4RFVvOXhQVmNpeHVDTVBDc2RTeWFIUXo0SzE4ekFMTmZsT21adTBwakl3V19OTll1VkNXMF9mTUQzZw?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-12-12"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUS1TamM1OE5sZnNvak1STDFhRTBNMXVBUF91SEtvT0wwblhYVHVTblhEX1YzMlFFX1hPdEJnM0pNaUpldVpENmFPNF9xeDJydXRCeWVtLXhNMHdlbzdzckxIU3gyR21hcTVTUTEzVkl1eHdZRXBucVVCOWJUNGlBVjQxY1ZFZw?oc=5",
+      "titre": "Car finance scandal: Who risks missing out on compensation & what to do now",
+      "source": "The Sun",
+      "date": "2026-12-19",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "risk-management",
+      "section": "⚖️ Managing risk",
+      "sujet": "💰 Finance — Beginner",
+      "langue": "en",
+      "site": "thesun.co.uk",
+      "publie": "2026-12-20"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3NyWDROMEoyUkJVcDlsdkNSSEx4d1JndlR1TVNkajNIOTRLUzhwSXdteXhiS0oySGFYcVpFbmI5MkVmdWhUZEZqR0E1dy1FUzNINHMtLUpXVWgwSVN3Q2o3cW5LN0t3LU9MdEd5bFgxR09XV2t6MzRrUm9pMm5NU25EZ0lLZVpmaURvd1Vn?oc=5",
       "titre": "Buying of tech stocks pushes world markets higher | ITV News",
       "source": "ITV News",
@@ -364,6 +378,20 @@
       "langue": "en",
       "site": "manchestereveningnews.co.uk",
       "publie": "2026-12-19"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHJIWjh2X3I0bzFleGFkbnRxSFZ3Z2pGbVB1cjhWOGFQUlpVSV8teWlCbUl5U2phbHFFTWxKR3FESUEyMU9DVUVCdjVIeDAzMDBscGpTTVFhM0xfdUVJclFFLVUwRkZOc1c5NnhjN3VVTWUxR3lHY09SWlFyejNwd0NLbEtJUDVhMENDcENn?oc=5",
+      "titre": "Buying of tech stocks pushes Asian markets higher | ITV News",
+      "source": "ITV News",
+      "date": "2026-12-17",
+      "guide": "marketing",
+      "page": "intermediaire.html",
+      "ancre": "buying-journey",
+      "section": "🎯 The buying journey",
+      "sujet": "📢 Digital Marketing — Intermediate",
+      "langue": "en",
+      "site": "itv.com",
+      "publie": "2026-12-20"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVENzRkt2b0R6cXdwdktQV1NXamdmczNzaWtsNXZrNmhRaFdma2xJejFlbXRLY0hrOFlKNEI2R2JvMENER3p4LVZvWHVna3lsbWtYS19vUnhJUkxMQXlTVk5aVTNTVk9iLWxObVlpeWN2Ymt4TFhackdQTXRYQmh5V2djU1I?oc=5",
@@ -644,34 +672,6 @@
       "langue": "en",
       "site": "independent.co.uk",
       "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWc5RERqVXlWc2tMSXJ3WGQ5X2JkSmZMVUM5QTZxWEd5TEJmMkU1YmpLdHhFN2NWZ3JWU2NLSnNBSEJFYkg0a1NxYW5DTXhhQld4WjVCdzBFbWhhSjJTVFpTR05jaGZoaDB4TnFVdmRBS25rTzhMbFVpM2NRRzFadm5jNDZIYXBXcGJpLUEwNDAzaU1xTjU4QWFFV0Rqc2s?oc=5",
-      "titre": "Why DSAR readiness is really a test of your data governance",
-      "source": "Computer Weekly",
-      "date": "2026-12-07",
-      "guide": "data",
-      "page": "avance.html",
-      "ancre": "ab-tests",
-      "section": "🧪 A/B tests",
-      "sujet": "📊 Data & Analytics — Advanced",
-      "langue": "en",
-      "site": "computerweekly.com",
-      "publie": "2026-12-08"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVh4Z3pNWHZDLVhOTFNvTXdBWHVvQk5OblJCY2FFYV9pRnN2Vi1idjd0RVVUNS1nY2NKQWUzeVNtSFhUMTI1bndzQlBOTFVWakNtbllicTdQeXVxalI4TnQ1dzRkbGxvMUNOTXlkb0xjMFFPZUlibkRfZnNpOUlTT2Y0TGNjS2JQcmlxNHo5OVhlTC1zQ09naFA4aHBjTmJveUY5UlN4RERLMF92UDMw?oc=5",
-      "titre": "UK cannot pass a law to make AI risks go away, Business Secretary says",
-      "source": "The Independent",
-      "date": "2026-12-06",
-      "guide": "droit",
-      "page": "intermediaire.html",
-      "ancre": "registering-a-business",
-      "section": "🧾 Registering a business",
-      "sujet": "⚖️ Law & Procedures — Intermediate",
-      "langue": "en",
-      "site": "independent.co.uk",
-      "publie": "2026-12-07"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hoQVVmY2pTLVdmZFRfRWxoRmZXbVhMcjlseHZuX0h1UlFMaWlBV1FOQTBLdHBSRlhNX1F5Vl9FUGhMamF1N0ltb0dHT2xHWjBEYml0VHBONUZqaGVoM2thejByU2RISnkyd2hhSkZxS2J6aTd4Yy1yU01DcUEyRDBGcTRvS0FoMVZEdGM2cFRsOWluTHpmeXFHMnRUTXhNcGo5cFd6ckhibVNQTVY1YXFiWGFEWTg4cGVXdzFWcw?oc=5",
