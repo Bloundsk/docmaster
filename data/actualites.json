@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-20T13:49:16.873Z",
+  "maj": "2026-12-20T20:39:15.814Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTHhKam9LWUdJRzl0MXp2dUhuVWNNV1FVT1pRdzFrV011cnlxSk1mMXE0QS03NHlDWUpndm1BOFVpTGEyVVN4Tks1UEMyYUh3VmNMSEhfQ1V1OTQ0OHQ3eFg4dTdOOFlZUElybXlOaDFkTXZzTDVDTDVWZ3Z2cWUxVkYxcHRhc29yZTAzWTJ0RkNKNnBtV1Z4ekNGZ21nWTM2TUU1VVpud3dGdmpEbXpFTmxZT3poWEJmNkx2RVBfZzZVTE5kc3QtVktVZ1Q5NzVMNlVIYXRteDd5Z2wxd0VBLXZLXzRVZ2tLMjVNMmtqWnJ1QU1DeWV5T1pKcTZZNEhOd3dxNTBOOXBIQUly?oc=5",
+      "titre": "« Je suis venu mettre un terme à ONE PIECE !! » : Eiichiro Oda annonce les derniers développements du manga et confirme que la fin approche",
+      "source": "Numerama",
+      "date": "2026-12-20",
+      "guide": "dev-web",
+      "page": "intermediaire.html",
+      "ancre": "mettre-en-ligne",
+      "section": "🚀 Mettre en ligne",
+      "sujet": "💻 Développement Web — Intermédiaire",
+      "langue": "fr",
+      "site": "numerama.com",
+      "publie": "2026-12-20"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSWJQTHB0SUk1a0lOa1JYVWw1Y0p4RE4wWFdTMFY5akFNank4VTJ5MG9NQ3g0RDdCa2JHUEd2S2MxNlN0b0lKRjdXYXZadnZXOTlHVFZ6emxNeFZtWkd4NWlfUjR3MHlCTjJHZm96TndxeUFBOWZwcENpV2ZrVk13eEozN2ZiU25uLVlJaXc0UVdDVkRUaW1DZld3M3J0akM4RjZLNHNWMzN4RUZjZVNqR0VSM014QXdQb0tHSzFjZHZFTzRJMzBTRFhDbmowd0RteWZxLXZSYXRSYmtDTllLTFpkWkZYRW14NzJsNkVkeWFfVHU4RFVvOXhQVmNpeHVDTVBDc2RTeWFIUXo0SzE4ekFMTmZsT21adTBwakl3V19OTll1VkNXMF9mTUQzZw?oc=5",
       "titre": "Bayonne : malgré des finances contraintes par le contexte économique global, la majorité entend poursuivre son programme d’investissements",
@@ -170,6 +184,20 @@
       "publie": "2026-12-19"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMER4QWdTMC1NcV9qeXM3YVVmazRYSlR1VEN3YS1TRjJSdEpPZ2xpQ0tqMXRPdEpJVHhncVgzSmtrb2I2MnhPMXU4RjQ2Yk9HUVBTZXg5SVl0dWdZRXc5N3ZFNUNESHRIV2hUdFdYMDFDS2cxei0wNGR0d3FEVktQcDBsVE45X0VYSEd4ckFNZHRiT3lUUTlhTDltVDlJUmh1eGZOSDNwZExqUjFBRWtkTnEtUm1UMUppa1JFelVIQkRIMHNDU2ItMGN2Z0Y?oc=5",
+      "titre": "Avec la hausse des taux d’intérêt, le crédit cher pèse sur l’investissement des entreprises",
+      "source": "Le Figaro",
+      "date": "2026-12-16",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "obligations-et-taux",
+      "section": "📉 Obligations et taux d'intérêt",
+      "sujet": "💰 Finance — Avancé",
+      "langue": "fr",
+      "site": "lefigaro.fr",
+      "publie": "2026-12-20"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVhmbEphdVMzZHdkYmpHV2RJUV8yN1hhWFBwaDRNYnkwRTNEU29mZWVsS1RwM0dZR3UxZ2Q5TmpWSU8tTkdhaTBER1hUWkNzdkxlTkVyX3lIc2VFVnFPWTBiZmlKXzBmYVlfcFpySnJkWUhFTGsydVFLUEItZ2hNQzFTSFVZNDFZM2Jya2YwanhuUXVFcjI4N192VnBnZVV3UFptZzUtOUZFczB3V19kUnkxajRqOVNqc1hQRXgwU1Rzektqa2ROWFlDcExjLW1lNFNqZXdXTTk?oc=5",
       "titre": "NordVPN Premium fait -78 % : 107,73 € pour 27 mois, avec VPN, mots de passe et 1 To de cloud",
       "source": "Clubic",
@@ -308,34 +336,6 @@
       "langue": "fr",
       "site": "clubic.com",
       "publie": "2026-12-10"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSTNvN0tLN2I3dkg1dnFWc1otVHJKb21NaGVSNGsyUzNtajNyQkdON2VyaHcwNzhyNnNVSGZJcUNMS1M1WVNaUEF2VVk5bDhCWGVZdDZtci0yc0RzZEh0UFFuVXd0QkFWbU00eUV0SU1NNnlpcDJuYUxOdFJIMElmaHdoZ25URnNPZG1iVlFsTUJham1NNF9OSEl4ZFJ5U2ZwbEF5Z1pMRWZISWRHSlZzbGEwdDZnMWtCTVBySkhpRmpqSkFhN2w2RFU3RnFYbUdpTHpMYWJZc05qTXA2Nkpyb3hWYXhkZllpRm9yanhEUkVBc2JRLTdpRmhuQUN6d3V3SHlmWTltN2h1VmtFLUQtZGt0c0NJTmVwMDlKNzd5SEp4emRSbUpLb2psaGt5YjdhWWw2YXdBVEdTR0VoOE1oQy1GLU9iUmp6TDRVdFN6Umd3UVAyeFFqZGQ2ZkxTVDdVSEFN?oc=5",
-      "titre": "\"La société ne parvient pas à suivre le rythme\": face aux risques de l’intelligence artificielle, scientifiques et géants de la tech réclament des garde-fous avant qu’il ne soit trop tard",
-      "source": "BFMTV",
-      "date": "2026-12-09",
-      "guide": "ia",
-      "page": "debutant.html",
-      "ancre": "les-limites-et-risques-de-lia",
-      "section": "⚠️ Les limites et risques de l'IA",
-      "sujet": "🤖 Intelligence Artificielle — Débutant",
-      "langue": "fr",
-      "site": "bfmtv.com",
-      "publie": "2026-12-11"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTVIwT2JhNzVOMFVuNzhZTlJpOTdYRUFUYnhJZkx1TV9WWFktcVJUVHhVRnEweEQ3dExGb1htQS1MNjhrTEhZTGpOM05ZZWhNZUFzLXExV08wTXZHTVZfdF9Bb1U3bUYtaG5FYmROX2w5TDNDWTIyOEZFSzZtT3owUkNQMkR0OFVVX1hCVjlZYkZaSDJsLWZ5Q0dIa2w0LVpDZGp5b1lOalJnT3NwdXFVUUE3bUIyMXVRYzlVZXhOX2I2MGZJei1UQXEzXzkxaS1ZSG50S2ZfMUszZkJHU3hwbVBvZzhkYzVGNjVnakJzNXpPTWdHRXU2bnpnTVM?oc=5",
-      "titre": "Centre Pompidou-Metz : « Une gestion saine mais gare au modèle économique », prévient la Chambre régionale des comptes",
-      "source": "L'Est Républicain",
-      "date": "2026-12-09",
-      "guide": "entrepreneuriat",
-      "page": "intermediaire.html",
-      "ancre": "modele-economique",
-      "section": "💰 Le modèle économique",
-      "sujet": "🚀 Entrepreneuriat — Intermédiaire",
-      "langue": "fr",
-      "site": "estrepublicain.fr",
-      "publie": "2026-12-12"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUS1TamM1OE5sZnNvak1STDFhRTBNMXVBUF91SEtvT0wwblhYVHVTblhEX1YzMlFFX1hPdEJnM0pNaUpldVpENmFPNF9xeDJydXRCeWVtLXhNMHdlbzdzckxIU3gyR21hcTVTUTEzVkl1eHdZRXBucVVCOWJUNGlBVjQxY1ZFZw?oc=5",
