@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-20T20:39:15.814Z",
+  "maj": "2026-12-20T20:48:53.435Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTHhKam9LWUdJRzl0MXp2dUhuVWNNV1FVT1pRdzFrV011cnlxSk1mMXE0QS03NHlDWUpndm1BOFVpTGEyVVN4Tks1UEMyYUh3VmNMSEhfQ1V1OTQ0OHQ3eFg4dTdOOFlZUElybXlOaDFkTXZzTDVDTDVWZ3Z2cWUxVkYxcHRhc29yZTAzWTJ0RkNKNnBtV1Z4ekNGZ21nWTM2TUU1VVpud3dGdmpEbXpFTmxZT3poWEJmNkx2RVBfZzZVTE5kc3QtVktVZ1Q5NzVMNlVIYXRteDd5Z2wxd0VBLXZLXzRVZ2tLMjVNMmtqWnJ1QU1DeWV5T1pKcTZZNEhOd3dxNTBOOXBIQUly?oc=5",
@@ -394,6 +394,20 @@
       "publie": "2026-12-20"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0owNThPRWJoNFhDempLYWdvZm9yWUxTLWwwTGNnNi1pWWF6YWNScUNEeFBvTmhKN01RVm5yMUstM0ZwRkt0dVlGWEhtTkRiOGF1aTNSSDllckRsQW1IanlhWGVHY09hVkRINGpZcDVOR1E1STFRZjdUVFd4RkMxeDhwbzZYckdrYjI1R2dKV2ZySGtCalhMQTQ4Y2V1NTh6bkwxYWlB?oc=5",
+      "titre": "ECB raises interest rates for third time this year amid ‘cloud of uncertainty’",
+      "source": "The Times",
+      "date": "2026-12-17",
+      "guide": "finance",
+      "page": "avance.html",
+      "ancre": "bonds-and-rates",
+      "section": "📉 Bonds and interest rates",
+      "sujet": "💰 Finance — Advanced",
+      "langue": "en",
+      "site": "thetimes.com",
+      "publie": "2026-12-20"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVENzRkt2b0R6cXdwdktQV1NXamdmczNzaWtsNXZrNmhRaFdma2xJejFlbXRLY0hrOFlKNEI2R2JvMENER3p4LVZvWHVna3lsbWtYS19vUnhJUkxMQXlTVk5aVTNTVk9iLWxObVlpeWN2Ymt4TFhackdQTXRYQmh5V2djU1I?oc=5",
       "titre": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
       "source": "Financial Times",
@@ -588,20 +602,6 @@
       "langue": "en",
       "site": "independent.co.uk",
       "publie": "2026-12-13"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5",
-      "titre": "Investors bet on higher interest rates into 2029",
-      "source": "Financial Times",
-      "date": "2026-12-09",
-      "guide": "finance",
-      "page": "avance.html",
-      "ancre": "bonds-and-rates",
-      "section": "📉 Bonds and interest rates",
-      "sujet": "💰 Finance — Advanced",
-      "langue": "en",
-      "site": "ft.com",
-      "publie": "2026-12-10"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0ZwekpGRlN2WWpTSnVRcmwwb1FaeFJsYUV2Y1BlcjdrSlY3eVJSQnozMWtjQkdmM0YwRzBWdm9WLXRXMWlDcGpMTFIzeUpHdnRYX1BUaWd0M0pIeVZaMDMweEdFT3YxUHAwWVl1bElZS3EtU3hGWlB1U0hBbEh2MDlxdUg?oc=5",
