@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-21T17:46:17.801Z",
+  "maj": "2026-12-21T23:43:54.575Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
@@ -13,6 +13,34 @@
       "sujet": "🤖 Intelligence Artificielle — Débutant",
       "langue": "fr",
       "site": "01net.com",
+      "publie": "2026-12-21"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnhkdnVWQW94VDBJVjQ3TnIxV2hDYmYxYnhGQkJVVUFrNjktODVhZWZmMmYxaGhzcU10SHBIVnRMZzF6N2Y0ZkhjbExyaUk0LXRYQlFMREpXNHJMNE12SHo1SHJMUGtxYmstWDhqRGRvMld0MmZVNWwwSFZ6YThzQXhybExYcnp5VHZiNlA1anB1MWprMkxBMFMxVWxITzMyeU9pOWRSVi1CNWNVVGtqdVJ0OEFFRE1yNy1KQ2JyM01WYndqb2hyYWxfRDE5Qy1CNF9sTjRNQzNBUnZIVWJvOUdIN3N5MzZ0SDBzVkt4bw?oc=5",
+      "titre": "Cybersécurité. Des données personnelles volées ? La Commission de la carte de presse visée par une cyberattaque",
+      "source": "L'Est Républicain",
+      "date": "2026-12-21",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "estrepublicain.fr",
+      "publie": "2026-12-21"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdXTUcwdktJMnZSb1hEMUJaVUU2VjJOc0tFd29VRXlEdGNlTlR4RlV4b0swbzk0WVByaFFsQloyb1Frd3Y1NGdaUkp4ZWhuSG9XZnVidWxZMDNxZmQxR3ltQnRSMFhyWWYyNktSSmhkUnlKNUYyZVl4bU1ZX3pEWkxISl83Y3hia0JvazlPaW93SG5PT1N5a0VQMXU4RGpOdWNsNnNMMTgwRWtqTjlIQXN6bTRHU1VlZ3c?oc=5",
+      "titre": "Comment définir son client idéal ? La méthode du persona pour trouver sa cible",
+      "source": "Bpifrance Création",
+      "date": "2026-12-21",
+      "guide": "entrepreneuriat",
+      "page": "intermediaire.html",
+      "ancre": "premiers-clients",
+      "section": "📈 Trouver ses premiers clients",
+      "sujet": "🚀 Entrepreneuriat — Intermédiaire",
+      "langue": "fr",
+      "site": "bpifrance-creation.fr",
       "publie": "2026-12-21"
     },
     {
@@ -86,6 +114,20 @@
       "publie": "2026-12-21"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTjJhYmE0VnBrUUpLaWM2ZkRoS2xWZ01BV1hxUm16RnREdmMtUXVodWk4M3hEaERENGxJNnJMZ2F0LThJTDdDZFBTbnZGcXJZTnc3dF9rc1RCamFDMlVqVFA2WTFQX1NKSk1NNzVCa3JseXZVbnpZbE53VTJleUxMY2pIaVlBaGNuU2M3dkQ3SS1DM0dCS3I1Uzg3MHNFUlVWYnZBQ3RwVDYyT1NMV1BXY3Y1NHh5VF9hdnVHRnNTeWM3TVk1UkdYN3pTZFU2Qk5KZnF0TmxSR2F4RnJUTE45NXJZcXl5SWl4RzRxQ2NMRVFSTXVVaVpiLTlScW4?oc=5",
+      "titre": "Présidentielle 2027 : les réseaux sociaux et les algorithmes, l’autre grande bataille stratégique de la campagne",
+      "source": "Le Figaro",
+      "date": "2026-12-18",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "lefigaro.fr",
+      "publie": "2026-12-21"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
       "titre": "Marketing digital : quelles compétences acquérir en deux ans d’alternance, après un bac+3 ?",
       "source": "Blog du Modérateur",
@@ -97,20 +139,6 @@
       "sujet": "📢 Marketing Digital — Débutant",
       "langue": "fr",
       "site": "blogdumoderateur.com",
-      "publie": "2026-12-17"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNVXVGeVozSUI0SmVuY0pTMFRVajRxbEdDYlJ6VUY1Vjd5VEhIZWZJOVJWdmFjZm55WVo5ZGZuOVJ2Rk9kUzQ4SE9PSi1JVVZCcF9zQWJrdFRoOVZzNl9uUzdULWNEZGttdzk1V0ZfdVlDM2dJamtXOUZHNkVRcEJxMWJtRTFYSGN5eXhIdXNkX2FLMm1DMGlrUlpkNFlLdk1GSHUzaVRFbzJlV1RfeS1yZUF6TDc3VG1Zcm5zbTVmU1RIcnV3SEFwM0U3aUJIaE1LdUJpQ1c0RXRXd21EY1ptSHVqR2VwUTJpVklSZ1YyOW0zaFdRMnR3TEZBQzZmVVdrQVREUGpKMWhCQ2JkVDQ0YUJXTnNOQjZ2RlE?oc=5",
-      "titre": "«L’étau se resserre autour des plateformes» : la course contre la montre du gouvernement pour interdire les réseaux sociaux aux moins de 15 ans",
-      "source": "Le Figaro",
-      "date": "2026-12-17",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "lefigaro.fr",
       "publie": "2026-12-17"
     },
     {
@@ -196,20 +224,6 @@
       "langue": "fr",
       "site": "actu.fr",
       "publie": "2026-12-17"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPNWwwWHZ4NENQb0lVTVJCYUdSRXlpbmYwTlByS25nOG9aZV9HNzV1YjdjOURVM1Bva2xxbEMzU2w2MC1ScEl1SERwY3FIeF9zeG5rcWlmUkNGZHAwR1pFdnV3WkludExSQzVQeW5pSTZEMEJnSHhZc2trUWdiMm5XbnNmU1NGUU54MEdaMFFJaWoyaWJuYzNXOEg2bGxyR0FBMWdkbHMwbWtGVTNRb1dQMHFwZG5QczdzM3JNRFVTVXBZWlI1YldmMVI5bGFJUTcwZVYySU01MG52OHg2S0hWMmI1MHJmZ2dTTnBkVzZLZTJCZXZYYXV4NFVqNE53SlV6R3ZTMWZfRmJwN0c5a0JGajdHQTNkZzB0TmNsblhTWDJpbVJjUmJLSWF0RTNmOXhuTVhkQ0dlX19YOEtuT0lPcWFGbDZUMmlGODZWUUt3RlFmbXJFZjQ3MDNvUDVkUQ?oc=5",
-      "titre": "Cyberattaque: Cdiscount indique avoir été victime d'une fuite de données, elle touche une \"petite partie\" de ses clients, plus important, leurs données bancaires n'ont pas été compromises",
-      "source": "BFMTV",
-      "date": "2026-12-16",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "bfmtv.com",
-      "publie": "2026-12-19"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMER4QWdTMC1NcV9qeXM3YVVmazRYSlR1VEN3YS1TRjJSdEpPZ2xpQ0tqMXRPdEpJVHhncVgzSmtrb2I2MnhPMXU4RjQ2Yk9HUVBTZXg5SVl0dWdZRXc5N3ZFNUNESHRIV2hUdFdYMDFDS2cxei0wNGR0d3FEVktQcDBsVE45X0VYSEd4ckFNZHRiT3lUUTlhTDltVDlJUmh1eGZOSDNwZExqUjFBRWtkTnEtUm1UMUppa1JFelVIQkRIMHNDU2ItMGN2Z0Y?oc=5",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "humanite.fr",
       "publie": "2026-12-12"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYzRoS3FtenM4S0lSeDlWQnE1dkVZZU9hV0ZiRkdBQWo4QlhDMm5FTEpqZER3SmFQeGhxcVU4bUdUZ0lIZldsRjJ2TW1wUUtnSmhRQUJoTl92UV9uN2NzR3dZc3d4TDNibklqTkR6d1ZHVGp1Uk5nR3dPME1HdHdiV1BJYWdUNmE0NUQwTVBWbUFDTTkxUXJGYnRFREJNNmdZM0laMHZZcHBSUXVMT0NvUHVoRkFzUm1DSklFaS1QVVBLQlIzMzZFaHE4eHcwVHpzUDZsbWxtNGxWQQ?oc=5",
-      "titre": "Renouveler ses PC professionnels : quels modèles choisir pour l’IA, la sécurité et la gestion du parc",
-      "source": "ZDNET",
-      "date": "2026-12-11",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "choisir-un-modele",
-      "section": "⚖️ Choisir un modèle",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "zdnet.fr",
-      "publie": "2026-12-16"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUS1TamM1OE5sZnNvak1STDFhRTBNMXVBUF91SEtvT0wwblhYVHVTblhEX1YzMlFFX1hPdEJnM0pNaUpldVpENmFPNF9xeDJydXRCeWVtLXhNMHdlbzdzckxIU3gyR21hcTVTUTEzVkl1eHdZRXBucVVCOWJUNGlBVjQxY1ZFZw?oc=5",
