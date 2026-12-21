@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-20T20:48:53.435Z",
+  "maj": "2026-12-21T16:59:38.483Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
+      "titre": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
+      "source": "01net",
+      "date": "2026-12-21",
+      "guide": "ia",
+      "page": "debutant.html",
+      "ancre": "les-agents-ia",
+      "section": "⚙️ Les agents IA",
+      "sujet": "🤖 Intelligence Artificielle — Débutant",
+      "langue": "fr",
+      "site": "01net.com",
+      "publie": "2026-12-21"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTHhKam9LWUdJRzl0MXp2dUhuVWNNV1FVT1pRdzFrV011cnlxSk1mMXE0QS03NHlDWUpndm1BOFVpTGEyVVN4Tks1UEMyYUh3VmNMSEhfQ1V1OTQ0OHQ3eFg4dTdOOFlZUElybXlOaDFkTXZzTDVDTDVWZ3Z2cWUxVkYxcHRhc29yZTAzWTJ0RkNKNnBtV1Z4ekNGZ21nWTM2TUU1VVpud3dGdmpEbXpFTmxZT3poWEJmNkx2RVBfZzZVTE5kc3QtVktVZ1Q5NzVMNlVIYXRteDd5Z2wxd0VBLXZLXzRVZ2tLMjVNMmtqWnJ1QU1DeWV5T1pKcTZZNEhOd3dxNTBOOXBIQUly?oc=5",
       "titre": "« Je suis venu mettre un terme à ONE PIECE !! » : Eiichiro Oda annonce les derniers développements du manga et confirme que la fin approche",
@@ -42,6 +56,34 @@
       "langue": "fr",
       "site": "france24.com",
       "publie": "2026-12-20"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVjlYdlNVZGl3WGxJN3NPV0lDeE03LVN0dk8wTUI2ZmV1RVRuclZnV3V3bVlLWm9rY2ZNamEwNzg1aXZMMzV0aWgtUkFhSjF2NHZ0NzM4Y1k0ME1UMDEwOXZJMHczZE11T0hCVHZZZkk2M2hkRHpyRHlNcWE5a3REenRLbkFEVndFUFhDWGdTV2dJeEt6WW5XLU1BU1FxSlEzRXhDWTQ0eEtpMHpZOC1iak5uaGVReUN2X3NmYms3d0RyVGh3dFBlSTZpY3BmV1pDbnRSNkNDdm9NZFJZaXZYUHVhdnlxdWpnbnFlVDVpTGtNQ1BkWUFwT19DZlVlZlZTQ0E5RnVmUG1Kdw?oc=5",
+      "titre": "Budget 2027 : la cible de déficit à 5% est atteignable mais elle soulève «des risques», prévient le Haut Conseil des finances publiques",
+      "source": "Le Figaro",
+      "date": "2026-12-18",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "la-gestion-du-risque",
+      "section": "⚖️ La gestion du risque",
+      "sujet": "💰 Finance — Débutant",
+      "langue": "fr",
+      "site": "lefigaro.fr",
+      "publie": "2026-12-21"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWjhramU2WFNhSU9jbzRuVlVBRW1wUy1VZ0puR3BDV3hjZ0M0REZhdWYwZUxmaFYySU1OS001NkxyalF5YVMwNS1mTTRjaGtHeXp5S2lIellMTkpja2VEWEE1bVFNSG9pUmljYTZRVHAyU1dVZ3JuczAzeW1Jdy1KU0F4WVU4MkFpZHM0ZVdRdVlvMkozcHhHOFI0akx0R3JIdDNVNFlRRUI2ejVsV0JJSm1PdTJCQzBLR0dkRkFENnJjbHVHMGc?oc=5",
+      "titre": "Réseaux sociaux : la Norvège vise une interdiction aux moins de 16 ans en juillet 2027",
+      "source": "Le Figaro",
+      "date": "2026-12-18",
+      "guide": "marketing",
+      "page": "debutant.html",
+      "ancre": "réseaux-sociaux",
+      "section": "📱 Réseaux sociaux",
+      "sujet": "📢 Marketing Digital — Débutant",
+      "langue": "fr",
+      "site": "lefigaro.fr",
+      "publie": "2026-12-21"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
@@ -125,20 +167,6 @@
       "sujet": "🔒 Cybersécurité — Débutant",
       "langue": "fr",
       "site": "clubic.com",
-      "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUVBrV0l1THhrTUZJM0VSRTFHcDluTXFLYjg5TFpDVnZqVldJZmJfYldZaXVZZlVnQlJqSXIyV1JMY3VkUE5kZVRCZ2xSb0V4ZW5wdWwwY1F5VVNPLVgzSUlLNWdmTVFkUFpySlFXLVpmT3pCcVp3RkhqQmdHVUlVQ2pwWm0zVGFzZVA0enBVNmlDQ3dkMXZVOFYwTEJCeFdrN3lJV1RFWGZvYUVsMEdyVVY2TFFLMmx2NzNuejd0Qmd3NUdtVGhSNGZVQ0xNeU5qZGQyQk1CSC0yNU5IMXZ0SWlqeDIxUWlIRlE?oc=5",
-      "titre": "Au Sénégal, les réseaux sociaux faussent l’image des migrations : « Ils mettent en avant les arrivées héroïques »",
-      "source": "La Croix",
-      "date": "2026-12-16",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "réseaux-sociaux",
-      "section": "📱 Réseaux sociaux",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "la-croix.com",
       "publie": "2026-12-16"
     },
     {
@@ -308,34 +336,6 @@
       "langue": "fr",
       "site": "zdnet.fr",
       "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVdHRlc4NEticmoyOWJ4aVJ2SjZ1RVV1N2wyUFRacHBpdGQwVk4wYjAyWEtlblFfMGxPSWNBUDZzR1ViLVFWNWtXVjVtbVJrU2Ytb1diOE1mM19ydVZHMERUbjVjbHFZZ2x0SzAxb0FiMFZQMWxIbVRaOXJrLXNvZXU3V0RaTDRTUkpSa290bHkwQy16Y1l4ZmdYdmI3VDl5RUtwT3hqcS1iRXdDT2hseVJJcnp3M3J6X3NIelI3Vkh5V3duZ2RORkVwUlR2a1M5Mjhtaw?oc=5",
-      "titre": "ExpressVPN étend son réseau à 126 pays et lance son gestionnaire de mots de passe sur Windows",
-      "source": "Clubic",
-      "date": "2026-12-10",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-12"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVpsWm1WTWFpa25OT3ZpYjZVajR2enpvT1h1NTlzS3NiWFVuVGUtV2tfZmFJOVRTckFqRWlvQ01qa1V6a1dfTFJKYlF2bzFKeEhCSDltLXdpdURlb2t5RXlabEY5QWxQM3VKSUJiSGxUUXAtcXBUT25sbW1FcUZoRF9VbWZjUXl0TjZ4ZXlLTUVKYXduZ2g5WkowbGZDNFNGTVpyYkUxcXVGdF9xem9XZl9VNVBwOEtjR2FtQ1QwMllZX2x6ck9UVWs4cTVDYy1ieXdDY3RwMTV1UQ?oc=5",
-      "titre": "MSI enquête sur un possible piratage de ses comptes clients : mieux vaut changer votre mot de passe",
-      "source": "Clubic",
-      "date": "2026-12-09",
-      "guide": "cybersecurite",
-      "page": "intermediaire.html",
-      "ancre": "gestionnaire-de-mots-de-passe",
-      "section": "🔐 Le gestionnaire de mots de passe",
-      "sujet": "🔒 Cybersécurité — Intermédiaire",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-10"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUS1TamM1OE5sZnNvak1STDFhRTBNMXVBUF91SEtvT0wwblhYVHVTblhEX1YzMlFFX1hPdEJnM0pNaUpldVpENmFPNF9xeDJydXRCeWVtLXhNMHdlbzdzckxIU3gyR21hcTVTUTEzVkl1eHdZRXBucVVCOWJUNGlBVjQxY1ZFZw?oc=5",
