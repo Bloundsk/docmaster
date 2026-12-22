@@ -1,6 +1,34 @@
 {
-  "maj": "2026-12-21T23:43:54.575Z",
+  "maj": "2026-12-22T15:09:20.401Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWNSbzJKYkg4OWpzc1NoaUJMdmlLa21uNmtIakdFLXFCQlVxdkIyVmlsOVoxcUp1WnRHNkRuOWZLQlAtQS1BVjMzeTNXSGM4LUVRY0Q0cTlGbHlaalE1elN0QVc5Wl92Rm44cUhCY245OTFoWHptZG9OY3F3aVA3bk9pdVZiRVJfcUNxaUlsWjBsT2UwWHVqOU5LWHRHUzRZbnJuMDlYZFcyc0VVak0wc2p4TFZEUW12ZVowZS1yNHU?oc=5",
+      "titre": "Résolution numérique : changer de mot de passe",
+      "source": "Radio France",
+      "date": "2026-12-22",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "radiofrance.fr",
+      "publie": "2026-12-22"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeHBleHVwZVd4WTdvaWJIVjhVZFZ5Y183cDJLeFd6Zl9ORy1yNjcycGZtZWJaQTJRaXptNW9hMnR0Q3h4STM2UDZHV3M3LU1XOE1SYVFUbUR6MWc0MzJDZDV1dFk0d0dYWDVOQzhhbkZCYjF2aDlPZlFUX0QzX09PRnc0d252ekJSVkE2WTNPQmh3cjRBRlQ4V1NPcVhqOXI0aWxYUmZrY3loVzZPbzYzWndzRmZETXlTWW5KY1lBM1NQaVZEZW55X2xucmtCNnJ2T2E3bnRwYmhBUE5xQllrcG4wUUg1RkhEZ0lNSGNKMWo1cHVSNXd2TFlJd0JWazdFOWlv?oc=5",
+      "titre": "\"Les postes dépendants sont davantage exposés\" : comment identifier une situation de harcèlement discriminatoire ou sexuel au travail",
+      "source": "TF1 Info",
+      "date": "2026-12-22",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "les-situations-graves",
+      "section": "🚨 Les situations graves",
+      "sujet": "🩺 Santé au travail — Avancé",
+      "langue": "fr",
+      "site": "tf1info.fr",
+      "publie": "2026-12-22"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
       "titre": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
@@ -56,6 +84,20 @@
       "langue": "fr",
       "site": "numerama.com",
       "publie": "2026-12-20"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdk9CdXZOdWE4MTFuVVE4Q1N5ejZDSHBuVDY0d1l4QV9CbGxpb2ppNzBwTXg1ck1ZMHJGYUJpckFGRHQtZE9mTDFPdjVpN0tqVGkzMkpRN1JHYTg1QjYxT3lKd0ppWVJia0xoVERmcU9QYVBfdjVKNHF3Q2lES2lFdmRyOElQMk1ocXB6WUZhME0zX2FIeVVuYzlvblZ1cV9COVNmTXlBdzJ6V19pcDRhTjhZbDhqTVlYWldCLUMzc0JiYmNZeUNDSURLVTY3UFEtanJFQzBFbW1kUkJEOEdZeUJtTFVfM2ZRZl9seGVpMjB1alBXNHR6azBn?oc=5",
+      "titre": "L’enseigne E.Leclerc de nouveau piratée juste avant Noël : vos données personnelles sont-elles concernées par cette fuite",
+      "source": "Midi Libre",
+      "date": "2026-12-19",
+      "guide": "droit",
+      "page": "avance.html",
+      "ancre": "vos-donnees-personnelles",
+      "section": "🔐 Tes données personnelles",
+      "sujet": "⚖️ Droit & démarches — Avancé",
+      "langue": "fr",
+      "site": "midilibre.fr",
+      "publie": "2026-12-22"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSWJQTHB0SUk1a0lOa1JYVWw1Y0p4RE4wWFdTMFY5akFNank4VTJ5MG9NQ3g0RDdCa2JHUEd2S2MxNlN0b0lKRjdXYXZadnZXOTlHVFZ6emxNeFZtWkd4NWlfUjR3MHlCTjJHZm96TndxeUFBOWZwcENpV2ZrVk13eEozN2ZiU25uLVlJaXc0UVdDVkRUaW1DZld3M3J0akM4RjZLNHNWMzN4RUZjZVNqR0VSM014QXdQb0tHSzFjZHZFTzRJMzBTRFhDbmowd0RteWZxLXZSYXRSYmtDTllLTFpkWkZYRW14NzJsNkVkeWFfVHU4RFVvOXhQVmNpeHVDTVBDc2RTeWFIUXo0SzE4ekFMTmZsT21adTBwakl3V19OTll1VkNXMF9mTUQzZw?oc=5",
@@ -294,48 +336,6 @@
       "langue": "fr",
       "site": "ouest-france.fr",
       "publie": "2026-12-18"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmZrTDdCNko1TTA0bU9kaFZpVC0td2JPUG5rMHJRRWdBXzhueGJoSTRCVHF4TUdUN3B3MHJnZFBwYlhwNUg3bGRkOEFnN1ZRV2gxWlc1Z0IydHBaTjYteGFoNEF5OGtkaXBqdWpwVHlabmNhMll6NDkyUDVWbFgxdmpTajdHNGo4elR4ZGFXUFQ0T0dXel9CWVU4czlPRm1FTV9WN1hIUmI1a0tEQUl5UDRPMlhjTk0?oc=5",
-      "titre": "PC portables professionnels : quel modèle choisir selon le profil du salarié ?",
-      "source": "ZDNET",
-      "date": "2026-12-12",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "choisir-un-modele",
-      "section": "⚖️ Choisir un modèle",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "zdnet.fr",
-      "publie": "2026-12-12"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVozRnd0czV1WXRXa1FBWlRfelpVOXNTUlhuVy1JMU1vNGZVd3VreVFvN2xLUnpadmJXaFhXMjgydE9sMm1zLTBjRmIzTTFwX21qb1pXdkM2SHNvenk4SlJzWDRVUU9lZTBhRjhSS0dESmZvcW4tUVpVSnVZY0czRzlJd0g4NXg2MUNKVGNpZWlsT2NhOEl3?oc=5",
-      "titre": "Ce faux GTA 6 pour PC vole vos mots de passe et vos sessions Steam",
-      "source": "Clubic",
-      "date": "2026-12-12",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-14"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUzV4VFBGZ1Z5ZHczeWU5WGVnR3VUY2dsTEI1MnRDSXlNYnlkc1NYTlROOUhTdmJvUHEtNExia0VMeTM2SEFuekxSd2E2ZGpoV2lRLUp0UDBYelhndWx1SUJvU3Z5LU5Hdk1ZSHd2dTYtVl9hSGZBWi1uOGNUTzQxZDRBQVVpa2pOSEtRcmo5UjhsX1FiUk12cUFnRG83M3Y4bld6MVljNEJMVFhScF9WTW80RkVZb25vcldqbGxRX2FTSmluSzNpVDNIaVlhOS1ES2x0YTYwREh5NnVGOUlmWDNDZ25ia28xVUpveGJtV1V6VE00NUtBckxjNFhraTRXQ0FiUnA3UQ?oc=5",
-      "titre": "« Ses progrès et ses usages font porter un risque en matière nationale » : comment l’IA est devenue un agent de déstabilisation des États",
-      "source": "L'Humanité",
-      "date": "2026-12-11",
-      "guide": "ia",
-      "page": "intermediaire.html",
-      "ancre": "outils-et-fonctions",
-      "section": "🔧 Les outils, ou comment un agent agit",
-      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
-      "langue": "fr",
-      "site": "humanite.fr",
-      "publie": "2026-12-12"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUS1TamM1OE5sZnNvak1STDFhRTBNMXVBUF91SEtvT0wwblhYVHVTblhEX1YzMlFFX1hPdEJnM0pNaUpldVpENmFPNF9xeDJydXRCeWVtLXhNMHdlbzdzckxIU3gyR21hcTVTUTEzVkl1eHdZRXBucVVCOWJUNGlBVjQxY1ZFZw?oc=5",
