@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-23T22:02:52.725Z",
+  "maj": "2026-12-23T22:17:10.022Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORWNCN2lqVmMzVUJVREMzZ3JmWTRNbmNWUDVjUXQwS2NTRm5KcktWaUo0aWs1ekhYLUhwM05RRGtXVXlobGQ4WVM3emVKdFN4cnZXYld6SXdFVW5EamhKX3BWb2ZmeGpaandpbXBVT0JUNlRodUhhaWVTVnpSSzl6Vktpazg0cldBUHo1SS1Ra0Y2RDlQdmpNdkp4c0dmc2ROQk8xWkpldHNWN0oyMUUxS2k1dEJVTXVVNVpRWnA0M2dLOGNrTW9JTFVSVnlRclFxVEVtRjV6V09YdWtiVFhlSVBzOUJVNzJiOTE4NWdtNHdkcTJ3a1p3Z2xTRWFUZHdacnMwX1VsalFZSVNFOE1VYw?oc=5",
@@ -338,6 +338,20 @@
       "publie": "2026-12-15"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3FyYzhLU292Y29XWlJyZ09tRXB6dkwxdERBbVRJQjV0ZTgyVURaN1VjVkVoSlhOblJUWVNLZXVBU3ZMUlVyc0dYa3p2NEliWnM1RVZ3SnpucHU5YXhhSnRlTVZmMHRLVWtqVGw4NjhzWl9iX3N4S2c2M3cyVnFkVlFWZm93aUtqOUVUeFVncGp5T1JyQ3BmWmFoVTVpZ1Z4VVdXYUk1MmNhX1RnbElfNXc1Z2pVR1pKcjNCOTZsWl9IaGc?oc=5",
+      "titre": "Building design affects our mood and energy – what architecture can learn from brain science",
+      "source": "The Conversation",
+      "date": "2026-12-23",
+      "guide": "apprendre",
+      "page": "avance.html",
+      "ancre": "building-your-system",
+      "section": "📐 Building your system",
+      "sujet": "🎓 Learning how to learn — Advanced",
+      "langue": "en",
+      "site": "theconversation.com",
+      "publie": "2026-12-23"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRGdsdkJ6MkNTdGgzNkVZWlV0TnJhT0hiN1ZIdHBZOTVpdHJGTklCc01NN3VndXgzUnJuRFdfSE52eGV5enJGeWs2eUw3WE1lTjRwRWd1cGUzSVRpUWVkWDUzM19NTmRBRlN3VEFmbnh5NnRndWZNRTYzUQ?oc=5",
       "titre": "AI could blow ‘£110bn tax hole’ in public finances",
       "source": "City AM",
@@ -377,6 +391,20 @@
       "sujet": "💰 Finance — Advanced",
       "langue": "en",
       "site": "theguardian.com",
+      "publie": "2026-12-23"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdG95U3hvbERVQ1M1ZEtPZTk5Z1o5ZF9XeVpVcDNNbTNOMUQ2UFdpLTR2dnE4Zi1LcjZXRk0xcHpxenVfZm54ZXZWVEFVSG9FQ0lBWG5ySWI5Mmg4RjdGZVFLMVc3TGpnaDFBRmNQd0R2SEJHMVVJblpIaVVDb2lXYkFqQTVYVV9NZUpRQTVNLTg2bVRVeXhCLWtGd2ZQM0NTcEdXeDNQVTVFOWt1cjNHOA?oc=5",
+      "titre": "Trump’s AI task force details four dangers posed by rapidly advancing tools in new memo",
+      "source": "The Independent",
+      "date": "2026-12-22",
+      "guide": "productivite",
+      "page": "debutant.html",
+      "ancre": "task-management-tools",
+      "section": "🛠️ Task management tools",
+      "sujet": "⏱️ Productivity — Beginner",
+      "langue": "en",
+      "site": "independent.co.uk",
       "publie": "2026-12-23"
     },
     {
@@ -644,34 +672,6 @@
       "langue": "en",
       "site": "independent.co.uk",
       "publie": "2026-12-13"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0ZwekpGRlN2WWpTSnVRcmwwb1FaeFJsYUV2Y1BlcjdrSlY3eVJSQnozMWtjQkdmM0YwRzBWdm9WLXRXMWlDcGpMTFIzeUpHdnRYX1BUaWd0M0pIeVZaMDMweEdFT3YxUHAwWVl1bElZS3EtU3hGWlB1U0hBbEh2MDlxdUg?oc=5",
-      "titre": "Singapore overtakes Ireland for US corporate tax savings",
-      "source": "Financial Times",
-      "date": "2026-12-09",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "tax-on-savings",
-      "section": "🧾 Tax on savings",
-      "sujet": "💰 Finance — Beginner",
-      "langue": "en",
-      "site": "ft.com",
-      "publie": "2026-12-12"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0djS0xYQ3I0RURfV1BSR0hqRGxraXVzZllxdnBVUE10T2lPR2FRY1VWdkR5RnRPSFBWR3BnRmI2VVpxN19HdWZYb3Jyb2I0YmQ0WGRuZ3h6UWNVMHVqLUJrNXdqQU1DOTF5RFV5SGV0cW41bTRjaWMtVHByMlhhVDdYM1FJVDk1MUVjOE01N3Y5anJwb3FzRktNYkRxczJTTHA2bk13VTdGUHdJSVp3?oc=5",
-      "titre": "Why faceless litigation funders risk driving legal business away",
-      "source": "The Times",
-      "date": "2026-12-09",
-      "guide": "entrepreneuriat",
-      "page": "avance.html",
-      "ancre": "legal-risks",
-      "section": "⚖️ Legal risks",
-      "sujet": "🚀 Entrepreneurship — Advanced",
-      "langue": "en",
-      "site": "thetimes.com",
-      "publie": "2026-12-19"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYTdVd2xUSGk4N1lWLTVraTVRdFBSaUNVc01qNTUtdldReVJKWE94RFhrMjhVbjNiRWVITFpQQWU0R3B5U3pDMnNnNERVdUgxQzY0MW5XcUdIaEtTMXhCamdiUDBhLWlwaXhlV2E1SWdVY2t0alN3cFNvVDZSSHh2cFluX0ZUZTZ3X1BpZ3cxZWw4d1l6LTJEZWlpTFFBWWZkbDNqVWZ4MlNPU3JJTVFOd2tGUXNWMmRZT3FFMkZuOWl1NVN3YVUybmlZN0JFeDFjTnY4dVNDeHpnVlk?oc=5",
