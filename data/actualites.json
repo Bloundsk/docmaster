@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22T22:43:13.529Z",
+  "maj": "2026-12-23T15:01:02.942Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWNSbzJKYkg4OWpzc1NoaUJMdmlLa21uNmtIakdFLXFCQlVxdkIyVmlsOVoxcUp1WnRHNkRuOWZLQlAtQS1BVjMzeTNXSGM4LUVRY0Q0cTlGbHlaalE1elN0QVc5Wl92Rm44cUhCY245OTFoWHptZG9OY3F3aVA3bk9pdVZiRVJfcUNxaUlsWjBsT2UwWHVqOU5LWHRHUzRZbnJuMDlYZFcyc0VVak0wc2p4TFZEUW12ZVowZS1yNHU?oc=5",
@@ -28,6 +28,20 @@
       "langue": "fr",
       "site": "tf1info.fr",
       "publie": "2026-12-22"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPbThCTTVYZjdaZGExTTFvcHFJLWh2azZZTF9sY0hQVGo1em85d09RS3NuSkhkTHNudVdPV1B3X3RaXy1wYTMyQ3Y1RnNoN0lmUlNWdlZWRENtNkc5SThmZVh1SHhVcjAzZnVEbTlHR1dJZjN5ZXVPSUlTZTFLOWVRMk9EMHBRcWN4UDN3SlV6SGpVRjZSVEgwVHRfNTFBN2c4NTRHbXVLV243al9Lb3JEZXhleEF0V2lSQWtIUkdaTFVIZmFFX05CRFNaWHY4SWtxcVBmaVdYenhxRjJ2bWdmU1JCaG9taG9mdHdFUEdIdVcxTUdLbDVRZWsyb1ozZHRBZmNNQ3VIZk9RLWNSZ2dKNWJoY1ZqbmpDZEs1VTVrZDJSZUQ4ZWRQMVdvbnFGSFQzWHc?oc=5",
+      "titre": "Cyberattaques : adresse e-mail, mots de passe… Comment savoir si vous êtes concerné et quels réflexes adopter pour vous protéger ?",
+      "source": "Ouest-France",
+      "date": "2026-12-22",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "ouest-france.fr",
+      "publie": "2026-12-23"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
@@ -70,6 +84,20 @@
       "langue": "fr",
       "site": "bpifrance-creation.fr",
       "publie": "2026-12-21"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNYThaeTlNY3RUZ2JhX0JGVlhDZmdoN05kMmtIaUF5eWlNdDJDd1ZFZEcyVkNVa3gxR3BkX1FDTXptU3Q0S2kwUFBQZWZOMm9RNERvZXR4RXJlZ0xrMUJuWllQeUN1TFQzM1M0Sm5NSjZ6eTZKRll1eVRJRkdWYW84S1JLTmtuLUZ3X2hEcUNZcjJ4dDBjWjRHWWZMbXZTWlBIc0RuVzBkV0hTcURINi1GYVRNMkJ5eDlPQnl5eTJRdkNWUHI0d0JKSUllMGhfWXFTNV9JWEpxQm9tTmNsVnFWek02ZjN6WUYyaWRPVXNvQy1VSjRUdVU2RkhzZlNkQkQ5MzFwRnBLNXF2UTZmVU82X3NsUFVjNFBFd0VrTWFPM1UwSEkzWkpDN0hUcTJVOGxGbnZ3ek9QaktRd1RvUHJ4SkJkWVZjRW5kc3h1Qw?oc=5",
+      "titre": "\"Aucune donnée bancaire ni aucun de mot de passe n'est concerné\": après Leclerc, le groupe Fnac Darty est victime à son tour d'une fuite de données après une cyberattaque",
+      "source": "BFMTV",
+      "date": "2026-12-21",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "bfmtv.com",
+      "publie": "2026-12-23"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTHhKam9LWUdJRzl0MXp2dUhuVWNNV1FVT1pRdzFrV011cnlxSk1mMXE0QS03NHlDWUpndm1BOFVpTGEyVVN4Tks1UEMyYUh3VmNMSEhfQ1V1OTQ0OHQ3eFg4dTdOOFlZUElybXlOaDFkTXZzTDVDTDVWZ3Z2cWUxVkYxcHRhc29yZTAzWTJ0RkNKNnBtV1Z4ekNGZ21nWTM2TUU1VVpud3dGdmpEbXpFTmxZT3poWEJmNkx2RVBfZzZVTE5kc3QtVktVZ1Q5NzVMNlVIYXRteDd5Z2wxd0VBLXZLXzRVZ2tLMjVNMmtqWnJ1QU1DeWV5T1pKcTZZNEhOd3dxNTBOOXBIQUly?oc=5",
@@ -240,20 +268,6 @@
       "publie": "2026-12-16"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVVJrNTA4dHlxRjBmNmRVV3lRR25LTFY3eFN5Xzc0bUVUOURXRGNqa055MDh3emR3d3hLWE1BLUUwTHZHM2k1eDN5MEhTNWlvUDR5WEsxWUVFLXd3UExBMVRhZFZCaEdZOUM2NC05LXE0bHlYb3lsRFJFWm9ORG1ocjBKelEta19Sc2tIby1sUTFQVENob3FlUWx2N1R6dVpyWERpUThWZ2loT0JFcTFsMGFPRnlSdHVrcWZSS0ZuWlJpM1NNcThuR1VHNm5nbVJYY1ZIWm0wWUxRZTlTbVBGRFVkNHlGRUdoMEdpcHgxOVV0bU1DSUItT3JMdkVKT2l1QUZFbjBhSG0xcVdZUks1QThwWQ?oc=5",
-      "titre": "\"Une insécurité beaucoup plus concrète : les fuites de données exposent les militantes au harcèlement et aux menaces",
-      "source": "Radio France",
-      "date": "2026-12-16",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "radiofrance.fr",
-      "publie": "2026-12-16"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS2FUVjc1SDNMa2RiSFVzSVh0MnZJRThXTk40cll0QnRvS2hlRzEzclRZZDk1bVVqVnF2Q2wwLTA3TU5EQWlpc00yWGxNaTVJcTdDOGlNQlZrNWJFV3dlaDBPVkEzMXJKRzdrVXdaWjVQSFVvVTl6WF85M0dfLXN4dzZ2UXpraXhXTkNnajFMOTZlaklTSmhneXJOZk1ZX0pPZXo2TERFREFHWWpzTzdHeDlIOGtYWE9XVEVnMUtnb0doSGpKWm1tQXBEbTc2VnpySVRiSlNENXVLYzMxdU1ZT1ZEbzJBM01EdDZJeUQ2VVRGcDRKMmFia2tOUEJTZw?oc=5",
       "titre": "Activité, finances, risques climatiques… La gestion du Service départemental d’incendie et de secours de l’Orne épinglée",
       "source": "Actu.fr",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "lesechos.fr",
       "publie": "2026-12-15"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaV9oUkY4NEFLMUpUZ3FibW42bnpwYnpiekZLMmFHMjZ1ZWJ5RTFSV3pTN0pMdEN4cV8tUEFUVVFIcVpzTFY5UDFYUkxFa01xS1VzNWhCWjBmQ09OY2dhYVpfeGIzVFNHejAyOW84ZGh6YmJCOF9KSXNMMi1oeDEyeTd4Q1h2YmpHTTFwVUtvbWZEWDhxanZOeEo0bExWYjZFdUJib3o5V004TWI3eUJOcUwtR1ZpZWFQb2Yzc2lIUGFoSG91Y2p6UjNGZGctOWpZU21oek9meUtMTzM5OEJ4MEZpVzhseDd3aVB3bXRwOUxWVHZvajRHMGF4bEdKNTFPa1g0TXZKMGRyQQ?oc=5",
-      "titre": "Investissements, fiscalité… Comment se portent les finances de Thorigné-Fouillard ?",
-      "source": "Ouest-France",
-      "date": "2026-12-14",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "linvestissement",
-      "section": "📈 L'investissement",
-      "sujet": "💰 Finance — Débutant",
-      "langue": "fr",
-      "site": "ouest-france.fr",
-      "publie": "2026-12-18"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRGdsdkJ6MkNTdGgzNkVZWlV0TnJhT0hiN1ZIdHBZOTVpdHJGTklCc01NN3VndXgzUnJuRFdfSE52eGV5enJGeWs2eUw3WE1lTjRwRWd1cGUzSVRpUWVkWDUzM19NTmRBRlN3VEFmbnh5NnRndWZNRTYzUQ?oc=5",
