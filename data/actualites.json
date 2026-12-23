@@ -1,6 +1,20 @@
 {
-  "maj": "2026-12-23T15:14:26.170Z",
+  "maj": "2026-12-23T22:02:52.725Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORWNCN2lqVmMzVUJVREMzZ3JmWTRNbmNWUDVjUXQwS2NTRm5KcktWaUo0aWs1ekhYLUhwM05RRGtXVXlobGQ4WVM3emVKdFN4cnZXYld6SXdFVW5EamhKX3BWb2ZmeGpaandpbXBVT0JUNlRodUhhaWVTVnpSSzl6Vktpazg0cldBUHo1SS1Ra0Y2RDlQdmpNdkp4c0dmc2ROQk8xWkpldHNWN0oyMUUxS2k1dEJVTXVVNVpRWnA0M2dLOGNrTW9JTFVSVnlRclFxVEVtRjV6V09YdWtiVFhlSVBzOUJVNzJiOTE4NWdtNHdkcTJ3a1p3Z2xTRWFUZHdacnMwX1VsalFZSVNFOE1VYw?oc=5",
+      "titre": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "source": "Le Monde",
+      "date": "2026-12-23",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "lemonde.fr",
+      "publie": "2026-12-23"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWNSbzJKYkg4OWpzc1NoaUJMdmlLa21uNmtIakdFLXFCQlVxdkIyVmlsOVoxcUp1WnRHNkRuOWZLQlAtQS1BVjMzeTNXSGM4LUVRY0Q0cTlGbHlaalE1elN0QVc5Wl92Rm44cUhCY245OTFoWHptZG9OY3F3aVA3bk9pdVZiRVJfcUNxaUlsWjBsT2UwWHVqOU5LWHRHUzRZbnJuMDlYZFcyc0VVak0wc2p4TFZEUW12ZVowZS1yNHU?oc=5",
       "titre": "Résolution numérique : changer de mot de passe",
@@ -238,20 +252,6 @@
       "langue": "fr",
       "site": "ouest-france.fr",
       "publie": "2026-12-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd25PUDdRSkhKWG9UcnQ5TTI2QVBkdFVlZEhqRUVjNUs3a2V1bTNnZUxnQjZLLTNSQ2EtVmxQUnhCa0lVSnpOWUZYaEItR040VXBfek1OempPaDNYQVFfUHp2c196X1VBMWczcUZxVUp4SkpYalY4TU1KU3o5VTBiaGt3?oc=5",
-      "titre": "Fuite de données chez Floa avec des IBAN copiés par une personne en interne",
-      "source": "Clubic",
-      "date": "2026-12-16",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-16"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmxpVWJEVk9oOGo5TmM4WHZFM3BNc2N1SzJ4WEFFRHhFOEtBbXNQd3BxelpzeXBMMndhY3JMZ2l0RlY2VkwxbXFVTGpkM2tGRzZQS2ltNTlvUUFNZGNIeE16UTg3cThzV05oQUJIYVlBQ3pIM2U4Ymx6OVRueEVPdk9IWmEyWkVURWtQTDc0M1hCbHhuTDB1Q2dSRXh3R2ZrQWVrRw?oc=5",
