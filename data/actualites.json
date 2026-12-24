@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-24T12:46:34.730Z",
+  "maj": "2026-12-24T14:58:35.399Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORWNCN2lqVmMzVUJVREMzZ3JmWTRNbmNWUDVjUXQwS2NTRm5KcktWaUo0aWs1ekhYLUhwM05RRGtXVXlobGQ4WVM3emVKdFN4cnZXYld6SXdFVW5EamhKX3BWb2ZmeGpaandpbXBVT0JUNlRodUhhaWVTVnpSSzl6Vktpazg0cldBUHo1SS1Ra0Y2RDlQdmpNdkp4c0dmc2ROQk8xWkpldHNWN0oyMUUxS2k1dEJVTXVVNVpRWnA0M2dLOGNrTW9JTFVSVnlRclFxVEVtRjV6V09YdWtiVFhlSVBzOUJVNzJiOTE4NWdtNHdkcTJ3a1p3Z2xTRWFUZHdacnMwX1VsalFZSVNFOE1VYw?oc=5",
@@ -14,6 +14,20 @@
       "langue": "fr",
       "site": "lemonde.fr",
       "publie": "2026-12-23"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnExdlFnTVQ2ZmZjc2VTUHpfanJpRE1FYUhWdW5NWEVqd0ozSVFHbGdTNU5aLWcyVjFORENRclpxd1pKRmlWaFZPSjFOSW91OGpUb2QyOU9zYUZTX3M4RFBRYzVqeno3eGFtVW54NzZSOE1nWnZkUG1qYmJySllKM1J1Q3kyemhESm9Ia2NGUzZSQVNxS25Fekw3T29LcVZBb1lyaVVoaw?oc=5",
+      "titre": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
+      "source": "Next",
+      "date": "2026-12-23",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "le-chiffrement-des-données",
+      "section": "🔐 Le chiffrement des données",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "next.ink",
+      "publie": "2026-12-24"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWNSbzJKYkg4OWpzc1NoaUJMdmlLa21uNmtIakdFLXFCQlVxdkIyVmlsOVoxcUp1WnRHNkRuOWZLQlAtQS1BVjMzeTNXSGM4LUVRY0Q0cTlGbHlaalE1elN0QVc5Wl92Rm44cUhCY245OTFoWHptZG9OY3F3aVA3bk9pdVZiRVJfcUNxaUlsWjBsT2UwWHVqOU5LWHRHUzRZbnJuMDlYZFcyc0VVak0wc2p4TFZEUW12ZVowZS1yNHU?oc=5",
@@ -58,6 +72,20 @@
       "publie": "2026-12-23"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnZfRE1sTWdBQzdKU1I5ZUxUWERyVDNyNlpwYnhNUU81SzFEQTIwU2lyR1VZSk1pY3Fqb01oYkdMdE9JZWRUbk5PRjVCOE1pdm1Eb3JPMllTQzdhWjEwSHdnamNoSVFXeDVVX2tNUmRscFhDNlV5b042OFZ4Nk5TeUhuYmJPbl9CODJvenRlNXJBY2g5U3dBb1ZPZ3ptSGVYb01WMkVzQVFxa1B4Z2dWZ0ZtdXA3d283OXRj?oc=5",
+      "titre": "Fuite de données : vos identifiants sur le dark web en 2027 ?",
+      "source": "Le Télégramme",
+      "date": "2026-12-22",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "letelegramme.fr",
+      "publie": "2026-12-24"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
       "titre": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
       "source": "01net",
@@ -100,18 +128,18 @@
       "publie": "2026-12-21"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNYThaeTlNY3RUZ2JhX0JGVlhDZmdoN05kMmtIaUF5eWlNdDJDd1ZFZEcyVkNVa3gxR3BkX1FDTXptU3Q0S2kwUFBQZWZOMm9RNERvZXR4RXJlZ0xrMUJuWllQeUN1TFQzM1M0Sm5NSjZ6eTZKRll1eVRJRkdWYW84S1JLTmtuLUZ3X2hEcUNZcjJ4dDBjWjRHWWZMbXZTWlBIc0RuVzBkV0hTcURINi1GYVRNMkJ5eDlPQnl5eTJRdkNWUHI0d0JKSUllMGhfWXFTNV9JWEpxQm9tTmNsVnFWek02ZjN6WUYyaWRPVXNvQy1VSjRUdVU2RkhzZlNkQkQ5MzFwRnBLNXF2UTZmVU82X3NsUFVjNFBFd0VrTWFPM1UwSEkzWkpDN0hUcTJVOGxGbnZ3ek9QaktRd1RvUHJ4SkJkWVZjRW5kc3h1Qw?oc=5",
-      "titre": "\"Aucune donnée bancaire ni aucun de mot de passe n'est concerné\": après Leclerc, le groupe Fnac Darty est victime à son tour d'une fuite de données après une cyberattaque",
-      "source": "BFMTV",
+      "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOT0Y0V29IUENma0pwSldQTkRoRmxtR2o0cGxoNHdsM2dZd3VWN1BPWWtkajducmMtU2NUYnV0TVFVaF9MeFBsNFBkSnpza1JEZG9MVzlZSk9jMHRZY2o2eTd1c3BPbWVjQkY2VmNFWFo4LXdhMHYtaGp2bmVrcDBGNGVTRGIxTURfekJ4SWdfNHhoa2x5RVdYbnhOMkJGbEkxMG90ZXpNLV9WVk5TTnRRYkpGWlBsM3NsWEVEQXZhY3JubzRWRGdOc0UzZlZsekwzR0xxSmxHN2FkTmNSOHFjSzJvU0lGcFhUNUd0bXNEcHRnLXNqSDh5WEtCNnFhb1NWbnktSEdpVkFlUm5qRWIxZENQN0RqRnRnRkxnSjgtVDN6MmpTdXZPamxMV1JWWTRiYkN3?oc=5",
+      "titre": "Fnac Darty victime d’une cyberattaque : des données de clients compromises, mais « aucune donnée bancaire ni aucun mot de passe n’est concerné », rassure le groupe",
+      "source": "Sud Ouest",
       "date": "2026-12-21",
       "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
       "langue": "fr",
-      "site": "bfmtv.com",
-      "publie": "2026-12-23"
+      "site": "sudouest.fr",
+      "publie": "2026-12-24"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTHhKam9LWUdJRzl0MXp2dUhuVWNNV1FVT1pRdzFrV011cnlxSk1mMXE0QS03NHlDWUpndm1BOFVpTGEyVVN4Tks1UEMyYUh3VmNMSEhfQ1V1OTQ0OHQ3eFg4dTdOOFlZUElybXlOaDFkTXZzTDVDTDVWZ3Z2cWUxVkYxcHRhc29yZTAzWTJ0RkNKNnBtV1Z4ekNGZ21nWTM2TUU1VVpud3dGdmpEbXpFTmxZT3poWEJmNkx2RVBfZzZVTE5kc3QtVktVZ1Q5NzVMNlVIYXRteDd5Z2wxd0VBLXZLXzRVZ2tLMjVNMmtqWnJ1QU1DeWV5T1pKcTZZNEhOd3dxNTBOOXBIQUly?oc=5",
@@ -308,34 +336,6 @@
       "langue": "fr",
       "site": "clubic.com",
       "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM2Rua0dtTmZXdlZQeXFraWIzOGVSVVBTblVTdU9Jc1JIM0NrTlNtV2RXNmVYN3hwSGQzRmRkUnk5VEdQZ013SnEwc2FJWV9kVS1YWk1td3FmdFc4Yld6Sm5CNTVBM0dhdldDN2ZYRWF5emFlUl9LOFhtMmczWFdWWHB0di16d0FxSFN0ckFyeTg2UU5vSTVFLTFJcU93WVE0MGtOa3JrY2k3SWhxZndRZE5kSjNyU2JGOFY1NE5zbHMxMjFIanZieg?oc=5",
-      "titre": "Le PEA reste une valeur sûre pour investir en Bourse sur la durée",
-      "source": "Challenges",
-      "date": "2026-12-15",
-      "guide": "finance",
-      "page": "intermediaire.html",
-      "ancre": "investir-dans-la-duree",
-      "section": "🔁 Investir dans la durée",
-      "sujet": "💰 Finance — Intermédiaire",
-      "langue": "fr",
-      "site": "challenges.fr",
-      "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHFGUTNIbkhMUjR6cWlQbG9QRE9OS0Rwd3U4c1FzekRwdWduaXhjVHowTkh4MGJuUDRPaWJtZFFzV0R0RjA1TVVkMnVKTXAwVHAyc3MwWjdKVnVrQU85cWFFTEhmS2QydjdlRFNDTEktM25pZ3ExSzhGbHB1SG9qSERITS11TUZBbEhxWGFRRXZycGs4d25BREJicWhLX3lIUHBzUHM5TzZQTHo2ZEtXamF5bFBxVXM2TF9ESVNhUzRBdTFPWWVJaXJQOG5lZmZYSnl0OW5mSk1ZbDlP?oc=5",
-      "titre": "« Un hub stratégique » : à Marseille, la Chine est déjà le premier client du port",
-      "source": "Les Echos",
-      "date": "2026-12-14",
-      "guide": "entrepreneuriat",
-      "page": "intermediaire.html",
-      "ancre": "premiers-clients",
-      "section": "📈 Trouver ses premiers clients",
-      "sujet": "🚀 Entrepreneuriat — Intermédiaire",
-      "langue": "fr",
-      "site": "lesechos.fr",
-      "publie": "2026-12-15"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3FyYzhLU292Y29XWlJyZ09tRXB6dkwxdERBbVRJQjV0ZTgyVURaN1VjVkVoSlhOblJUWVNLZXVBU3ZMUlVyc0dYa3p2NEliWnM1RVZ3SnpucHU5YXhhSnRlTVZmMHRLVWtqVGw4NjhzWl9iX3N4S2c2M3cyVnFkVlFWZm93aUtqOUVUeFVncGp5T1JyQ3BmWmFoVTVpZ1Z4VVdXYUk1MmNhX1RnbElfNXc1Z2pVR1pKcjNCOTZsWl9IaGc?oc=5",
