@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-29T01:12:16.268Z",
+  "maj": "2026-12-29T01:19:16.836Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcndxT1pqX3lOc0trMExIdndJMVhpaXBiblNRbkR2dGRpWTVPeUE4Yk9CcDdjeFQ1QkRHMUlCUXFoTnQ5cFdfdnBuMVVzemxPbVhMS1Q1ODNzZjhNdkxQOHE1RFE5d2QwZkNUZkJlNFdhTF9CMWxDRWVRMExrV1BRWVlHc0N2Z3lWWFpGNFllUW1LbEMzdHZhMzFLYVpVaVhnTXZLZDdIQnhiZklfWTlRU3owMWJId0pobFNidTRVQXI5Q2xsdVI4NE94YVBsdXR1RjhCZXFYQkVnUjdmNGhxUA?oc=5",
@@ -436,6 +436,20 @@
       "publie": "2026-12-27"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREFIdTItRmg3S2FQS1BfYzl1aUlCY0k5YmFmSnhkaU5INmhfRUZJalZXS1pEaXRPR2VmSVNlSEE4X2xMREdsQXhuU3RHV0N1cC1Za2thN01ySXlaLXlDTWIzYVRDU1VweW11QW9TZEMybDI5YVJkRjFJYkVWV1d2d0N2cGl2cWJsdllXZFoydTRMLVRteVloX3ZtUDU?oc=5",
+      "titre": "Mansion tax will wipe £90,000 off pensioners’ savings",
+      "source": "The Times",
+      "date": "2026-12-23",
+      "guide": "finance",
+      "page": "debutant.html",
+      "ancre": "tax-on-savings",
+      "section": "🧾 Tax on savings",
+      "sujet": "💰 Finance — Beginner",
+      "langue": "en",
+      "site": "thetimes.com",
+      "publie": "2026-12-29"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRGdsdkJ6MkNTdGgzNkVZWlV0TnJhT0hiN1ZIdHBZOTVpdHJGTklCc01NN3VndXgzUnJuRFdfSE52eGV5enJGeWs2eUw3WE1lTjRwRWd1cGUzSVRpUWVkWDUzM19NTmRBRlN3VEFmbnh5NnRndWZNRTYzUQ?oc=5",
       "titre": "AI could blow ‘£110bn tax hole’ in public finances",
       "source": "City AM",
@@ -447,20 +461,6 @@
       "sujet": "💰 Finance — Beginner",
       "langue": "en",
       "site": "cityam.com",
-      "publie": "2026-12-22"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJlbHVzSVZZZS16bWZMSVZOMHExV2RIWHA1R0otelVGQ1YtRFZBczBMZnV5OU9QSXVWMjFWSkUxczJTTWtZVng5R2ZMaklyUG54Q0k2WUZXdGlxNFQ4Qi1Da2lzY2F1M0hEcWRuUi1LVllsX25VbUN1VUlIMXdBQ1Vpb25JNFU0RXVvSw?oc=5",
-      "titre": "Personal savings allowance calculator: find out if you owe tax on your savings",
-      "source": "MoneyWeek",
-      "date": "2026-12-22",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "tax-on-savings",
-      "section": "🧾 Tax on savings",
-      "sujet": "💰 Finance — Beginner",
-      "langue": "en",
-      "site": "moneyweek.com",
       "publie": "2026-12-22"
     },
     {
@@ -504,6 +504,20 @@
       "langue": "en",
       "site": "thesun.co.uk",
       "publie": "2026-12-20"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZTh5cW9KWi1uZTZKYWR4dXpNV1lwZHdoM1k0VjNaMEJpcHVNRGZCTy1aY21tTFNtdlBzLTEyc2dpSnFuR1gtMHVmdmRpVW9VcXBhbmgzYld3RHF5OE8zYU5jX0Y4TmhUMXhrY3hpQ3ExSlo4Sjg3dTM1TnpQUlBCWXdTYzdJUUMzWnhrVnhEMWM2TTRpTnEzVjcwTUtJOVZDa2VN?oc=5",
+      "titre": "Andy Burnham’s ten-year plan has completely overlooked 99% of UK businesses - here’s why",
+      "source": "The Independent",
+      "date": "2026-12-18",
+      "guide": "entrepreneuriat",
+      "page": "debutant.html",
+      "ancre": "the-business-plan",
+      "section": "📋 The business plan",
+      "sujet": "🚀 Entrepreneurship — Beginner",
+      "langue": "en",
+      "site": "independent.co.uk",
+      "publie": "2026-12-29"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3NyWDROMEoyUkJVcDlsdkNSSEx4d1JndlR1TVNkajNIOTRLUzhwSXdteXhiS0oySGFYcVpFbmI5MkVmdWhUZEZqR0E1dy1FUzNINHMtLUpXVWgwSVN3Q2o3cW5LN0t3LU9MdEd5bFgxR09XV2t6MzRrUm9pMm5NU25EZ0lLZVpmaURvd1Vn?oc=5",
@@ -658,20 +672,6 @@
       "langue": "en",
       "site": "timeshighereducation.com",
       "publie": "2026-12-15"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcUVObkY3Vi1NSTYxc01ORy1tSEQ0RXZQYy1MUFdhLU5fekF6bjVZdzNOWG4yT2pmQ2ZPNmRxNHRDaTlPXzhmSUdRdWtxV3FOZWxtQzN4QndVNFFpbWZEdlp1dC1fR1JmbHphOHFoWkJWSFJrSEp5M0JydDNYM09uRXBuWEtZdEpPMGk1V1ltSEpKRjliVzJMTUxtNmhISnlEZHAwLWwtYVVfUXF0MzhNaVRETHBMNXRvMW1velNEYTdIN1NoZk1WdE5IVHpXWXkzd1lSQ1pB?oc=5",
-      "titre": "Burnham must be bold on debt relief to rebuild Labour’s shattered credibility on development | Heather Stewart",
-      "source": "The Guardian",
-      "date": "2026-12-14",
-      "guide": "dev-web",
-      "page": "avance.html",
-      "ancre": "technical-debt",
-      "section": "🏗️ Technical debt",
-      "sujet": "💻 Web Development — Advanced",
-      "langue": "en",
-      "site": "theguardian.com",
-      "publie": "2026-12-22"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVzZrYXYwZWhWLTZ4cUYzUEhhS2g4RmxtbGdaUHZucGN3eFdQWmV2azFhdnR4NHQ1NnZ4R01CQjM2ZjhHRG1wUTJHa1poY253TWcydlp2bjlNcGdqYXVJQ2NfZldNRTVkRXJ6cXhmak1NQllIa216NDNmUEs3Q2h5TGQ0bmtOb3BRUlJJZHNDc045TFFNR2dTa29JcEZsQldXSnE0WkxEdVFQT3pfOTFMdDBGOVNTNXhGcV9fQlNJZ3BsZUZ3WGVLNXNEX2otYnBTTFI1cGxld1pIREk4N3lKMEVNZzl3VG8?oc=5",
