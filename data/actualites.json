@@ -1,6 +1,48 @@
 {
-  "maj": "2026-12-28T18:50:22.973Z",
+  "maj": "2026-12-29T01:12:16.268Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcndxT1pqX3lOc0trMExIdndJMVhpaXBiblNRbkR2dGRpWTVPeUE4Yk9CcDdjeFQ1QkRHMUlCUXFoTnQ5cFdfdnBuMVVzemxPbVhMS1Q1ODNzZjhNdkxQOHE1RFE5d2QwZkNUZkJlNFdhTF9CMWxDRWVRMExrV1BRWVlHc0N2Z3lWWFpGNFllUW1LbEMzdHZhMzFLYVpVaVhnTXZLZDdIQnhiZklfWTlRU3owMWJId0pobFNidTRVQXI5Q2xsdVI4NE94YVBsdXR1RjhCZXFYQkVnUjdmNGhxUA?oc=5",
+      "titre": "Des applications de rencontre victimes de fuites de données : plus de 2 millions de fichiers accessibles à tous",
+      "source": "01net",
+      "date": "2026-12-28",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "01net.com",
+      "publie": "2026-12-29"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEhhSWRDeDJ4STBXMHFhREFOTG4xT1duTXRwQl8zSjBKTWpSS2Jwa2JJc3pLLW5TM21TSWc2eDFNZFNpM040b2pTMVJwNDEyYURwVDE4UEVGdkk2OXQ5Z25aS2VFX05HTGEzMC1LNG1BQThCV1ItV1FJQXRMU2pvdG8yd2V2ek5vam9kT3RMdy1XX08zWGltamlHb2NMWHVoUzJsa1pCOFhxbEtmSGtpVWNVa21Ta3FVbUxRbS1Zb1dGOHhDTnJUeTBYbFJodHpuaG9zNXpzMFoyaW9YTmNmekRLQVluNWpqY2lHZExvbFh2bndMN0JVUEpweGhRa29iSlFlZzV4SUtzTjlEU3dxZGRoUDdtZi12ejJjVWpNa1lmZnVpSWlmN2lIdWoyUkp3N0ZQNVdEYkxYVmFlTDNKRnVySTZWVXE5ZnBfczRkVy1FTUk?oc=5",
+      "titre": "Intelligence artificielle : des « comportements graves »… Une nouvelle étude alarme sur les dérapages des agents IA, de plus en plus difficiles à détecter",
+      "source": "Sud Ouest",
+      "date": "2026-12-27",
+      "guide": "ia",
+      "page": "debutant.html",
+      "ancre": "les-agents-ia",
+      "section": "⚙️ Les agents IA",
+      "sujet": "🤖 Intelligence Artificielle — Débutant",
+      "langue": "fr",
+      "site": "sudouest.fr",
+      "publie": "2026-12-29"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNN0xWcEJGMlNQZFlSajg4X0lfNmZGcFY4ai1NZ1R2dmRVMDg1WThjcVRZQWVpQVJLWFJRdFlXUDZyMzRPOU1MQlltSllYb3FMY3ZwbnVieU0zcmFlOFg3dm9WTXRMVkxXLUUxUFFmT0dHVDFURzNneDNnelFTeEwtY3VLdWtiRWlLQlFmUTJadTgweDdRZ19sam1wejROWUpVYlVKT1RzZ0JMeHhlUjRRcjlReGNlWGZjYmRWVWtvZENMemJtd2Nnc1BTd0V3WTFOcF8yNTV1ZEhiMjRXZFFyTkxrQkhESDk4bG1DM3dmWnEzNVBB?oc=5",
+      "titre": "123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose",
+      "source": "Numerama",
+      "date": "2026-12-26",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "numerama.com",
+      "publie": "2026-12-29"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTmIwX1RseDB3emZENVZubk1ET3k3SzR5bnVBck4wOUt5aWt6NzRtUU0yRm5tUm9xZU11YzBvbnBjYmpCVlBlRFV1blBSZlY1c3M4U0VabE9aYVJUektxaWllbExSeUVZLVBCbUN3MHZOWGxHbjhUbGpuUXNVQ1p2eGRjX2QyUnRUX0pxam5zR1p0bHZaa0NGNlZvUFQ2eWh5TDdITkhLTHZITHA2NEFtMHBUeGhhX3FPc051TEUtNzFzcGY3V3FrRUIyY0Nudw?oc=5",
       "titre": "« Le parti entier est à nu » : le MR, principal parti libéral de Belgique, victime d’une importante fuite de données",
@@ -28,20 +70,6 @@
       "langue": "fr",
       "site": "tf1info.fr",
       "publie": "2026-12-25"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeVB4VkVaTC13UmU1MWIxVHZZWTZyZ0NpUC1aMEtJTU5yMmliUzF2XzVKLVZuTmxWYi1nRWd4eGNpMnFfZ2FmNDdNQUZ4dGh4Zl9LVHQ2Q0R6dE5panFqbkttYzllMzZ6TWNiaTBOUFRjWmstSzRENVBYNW5hVWY5WXJxSlBBdkdRelNYREpsWk1TeHViNUpYTEFMS3FCZGV6d0RaUmlVQ1RZeDZyRFVvelBobXk5MUg0SFhNYzBpX1lManRVbW9XYUp1WTFqQUp2R3VvX0ltZ2NDN0RsRjhWLW90UlY?oc=5",
-      "titre": "Cyberattaques : qui est derrière “FrenchBreaches”, le site spécialisé dans les fuites de données ?",
-      "source": "Le Nouvel Obs",
-      "date": "2026-12-24",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "nouvelobs.com",
-      "publie": "2026-12-26"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnExdlFnTVQ2ZmZjc2VTUHpfanJpRE1FYUhWdW5NWEVqd0ozSVFHbGdTNU5aLWcyVjFORENRclpxd1pKRmlWaFZPSjFOSW91OGpUb2QyOU9zYUZTX3M4RFBRYzVqeno3eGFtVW54NzZSOE1nWnZkUG1qYmJySllKM1J1Q3kyemhESm9Ia2NGUzZSQVNxS25Fekw3T29LcVZBb1lyaVVoaw?oc=5",
@@ -142,6 +170,34 @@
       "publie": "2026-12-25"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeGlONzcxS2hoN2MtbXhNWlpoQWtTY3U4YUREM2FFWnJsTmlzZy1WYjBocGZwOWRwUm1BcnFtNHc5ZjhuVEVqc2hkY0dEWjdzZGNmVno0b0dHVnc2YlhUUG5JQUZXNGUtRGtpOV9FazZkY19YLWo2VHBDM00xdFVkRnVWRnZtYnllQzFTWDJRb0NVOWdwN1V0dU8zanRJTlF3d2xnTm5seHJGSWJCVU9yMTlwTl9iQnlfM0YzTzNsMW1xR0xhcVIwd2xfYjI5UWdtajlqRkx4VnljdGs1M19RUEVSUlZneS1xQ0pZ?oc=5",
+      "titre": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
+      "source": "Le Figaro",
+      "date": "2026-12-22",
+      "guide": "ia",
+      "page": "intermediaire.html",
+      "ancre": "choisir-un-modele",
+      "section": "⚖️ Choisir un modèle",
+      "sujet": "🤖 Intelligence Artificielle — Intermédiaire",
+      "langue": "fr",
+      "site": "lefigaro.fr",
+      "publie": "2026-12-29"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOG9hODVob1NKUnAxNkpwY181X0RzSnBfcDJzeFZDcm5GWEZDTjRkWFhSM1hyallLM2dOcGVXbG05OHJjSDhpT2djNG9ZMHlxWVFoOE5jVm5uUXdSM2U0TlNPOEFVb3hwLVF2N2lFWUJnamY5NUhHZW9YNGRYVWJXRDk0YWo1S3BtZE83cW9Xc3NQU29JQmZQS1NGNUVkU2FaSGVtMQ?oc=5",
+      "titre": "Epuisement professionnel : un salarié finit la tête dans le coton ?",
+      "source": "20 Minutes",
+      "date": "2026-12-22",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "lepuisement-professionnel",
+      "section": "🔥 L'épuisement professionnel",
+      "sujet": "🩺 Santé au travail — Avancé",
+      "langue": "fr",
+      "site": "20minutes.fr",
+      "publie": "2026-12-29"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
       "titre": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
       "source": "01net",
@@ -198,6 +254,20 @@
       "publie": "2026-12-20"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44eUNlQ1ljX002R3J2UEZCZkE5VzhCTENJbHJtNENTOEctRzNvckFDU2s1MFVwVk1VMDA1UTZNLUtfRkZGOHl1WFZUaTIyNEc5cXc2ZVVaSkNpWWNhVWY5X210bnpWOER2TG5xMExURV9wc1hQcC1R?oc=5",
+      "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
+      "source": "Zataz",
+      "date": "2026-12-20",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "zataz.com",
+      "publie": "2026-12-29"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdk9CdXZOdWE4MTFuVVE4Q1N5ejZDSHBuVDY0d1l4QV9CbGxpb2ppNzBwTXg1ck1ZMHJGYUJpckFGRHQtZE9mTDFPdjVpN0tqVGkzMkpRN1JHYTg1QjYxT3lKd0ppWVJia0xoVERmcU9QYVBfdjVKNHF3Q2lES2lFdmRyOElQMk1ocXB6WUZhME0zX2FIeVVuYzlvblZ1cV9COVNmTXlBdzJ6V19pcDRhTjhZbDhqTVlYWldCLUMzc0JiYmNZeUNDSURLVTY3UFEtanJFQzBFbW1kUkJEOEdZeUJtTFVfM2ZRZl9seGVpMjB1alBXNHR6azBn?oc=5",
       "titre": "L’enseigne E.Leclerc de nouveau piratée juste avant Noël : vos données personnelles sont-elles concernées par cette fuite",
       "source": "Midi Libre",
@@ -210,6 +280,20 @@
       "langue": "fr",
       "site": "midilibre.fr",
       "publie": "2026-12-22"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHNmeHo1X0NRWkZuLUxNdFVoU2J4MkdZRW03Qy1iVlBudlAyWnNueU14VEt1TlRsb0xwYXJnY2hnT3d0MFp0dlJGOGhEM3p1d2Q4bVFEOFJWaTJobGVxM2VrcERyZ3YtTXdRNmVlR21lMnVaTWdxSS1uMHpGRW5jRlI2R3VxYW1naEk5MlcyandkaGx0akFETzZtYklULW9WZ1p3RU5hVGxsSXNNZFZBb0Z3SE0yb2pNMVA5dTRUVmh3UVNmMzJ3Mlo5NHVKUFpDOExBX1lHQ1hqbHAxaGVzdDhsSQ?oc=5",
+      "titre": "Logement squatté, location sans chauffage, charges impayées : les droits et les devoirs des propriétaires",
+      "source": "Le Point",
+      "date": "2026-12-19",
+      "guide": "droit",
+      "page": "intermediaire.html",
+      "ancre": "louer-un-logement",
+      "section": "🏠 Louer un logement",
+      "sujet": "⚖️ Droit & démarches — Intermédiaire",
+      "langue": "fr",
+      "site": "lepoint.fr",
+      "publie": "2026-12-29"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSWJQTHB0SUk1a0lOa1JYVWw1Y0p4RE4wWFdTMFY5akFNank4VTJ5MG9NQ3g0RDdCa2JHUEd2S2MxNlN0b0lKRjdXYXZadnZXOTlHVFZ6emxNeFZtWkd4NWlfUjR3MHlCTjJHZm96TndxeUFBOWZwcENpV2ZrVk13eEozN2ZiU25uLVlJaXc0UVdDVkRUaW1DZld3M3J0akM4RjZLNHNWMzN4RUZjZVNqR0VSM014QXdQb0tHSzFjZHZFTzRJMzBTRFhDbmowd0RteWZxLXZSYXRSYmtDTllLTFpkWkZYRW14NzJsNkVkeWFfVHU4RFVvOXhQVmNpeHVDTVBDc2RTeWFIUXo0SzE4ekFMTmZsT21adTBwakl3V19OTll1VkNXMF9mTUQzZw?oc=5",
@@ -252,90 +336,6 @@
       "langue": "fr",
       "site": "lefigaro.fr",
       "publie": "2026-12-21"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTBWLWRpT1NOVVFwa1cxQzdRSW5FWXduc0FnU3FrckJkQXlXU19KXzN3YTZlMDVwLWE0QmZFZmQwWnZpZ1VXSG9yQ2NNR1lKNlpEbWdzbEVTdTZVVy1Salo1WFlQb3R0cWd4Vk9MTXQ5QUY5dDlrcDdjd0w2V1h6MjB5MUNTX3hWaGh1Sk9FVVFmY2I4VDJkQWJXekE0X3BpWUtZMW80RW5lbTl3a2djMGZkaTExalk?oc=5",
-      "titre": "Marketing digital : quelles compétences acquérir en deux ans d’alternance, après un bac+3 ?",
-      "source": "Blog du Modérateur",
-      "date": "2026-12-17",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "email-marketing",
-      "section": "✉️ Email marketing",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "blogdumoderateur.com",
-      "publie": "2026-12-17"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjc5aUVtNHhQRjJfZnFXZU5ZdzVmWFpSMmRWZ1NyNFVCekZqVjVEbVpDSkN6bGFzQ2lvLUViZVVaYzM1R09ZZUZxaS00VmRCY2FlRkJRRUk2R3FXbDZsZ01XLXJjUjJTdTRkSzY0X1dLWXhqS3JKcVM3WUt1RkpPbFBlajZ3RklVcnIydS02XzJOU2pUb0hPSWlCenF1YkRGR0hSSjdNbFM?oc=5",
-      "titre": "Webinar : une rentrée décalée en mars pour se spécialiser en IA et en data dans le marketing digital",
-      "source": "Blog du Modérateur",
-      "date": "2026-12-17",
-      "guide": "marketing",
-      "page": "debutant.html",
-      "ancre": "email-marketing",
-      "section": "✉️ Email marketing",
-      "sujet": "📢 Marketing Digital — Débutant",
-      "langue": "fr",
-      "site": "blogdumoderateur.com",
-      "publie": "2026-12-17"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQZVNBY185Z1Q3TndnRzllN0lXUXRPbDBlWk45c3ZzMVRlOHdYZXFCR3NDX191ZVhDS0xuSF81b2dfa2tLb3FPZ0syZjJUcFZDQmprUlJ6NHRjcDJqSGJ5QnpUbUFDbDF3bm5hOWZiQVZrREh5cHZJc0R6NWhWSkY4dlAyLVhjMnlsaE5MSDY0U1EyYW9VY2ljLW1xRDZOR3owaUdwUDdhSm5BbE5kVFluNEFmNXNXVS1VZEw4X3BrWUNsRVNWMlg3ZTBVRkVVRUgxM2V6VmdkcE9RN1B0dTB0VWZqeC1FMWZfVjZ4SDQtXzZqTUxBQnlSVnlmb1drSkdibHAxcExJUTAtS3lOVDBDUHpYSGxsdER2ZWlTSGtxTWZtMnJVSjFEaUk1LW10VDA?oc=5",
-      "titre": "La BCE annonce qu’elle va relever ses taux d’intérêt directeurs : voici les conséquences concrètes de cette décision",
-      "source": "Ouest-France",
-      "date": "2026-12-17",
-      "guide": "finance",
-      "page": "avance.html",
-      "ancre": "obligations-et-taux",
-      "section": "📉 Obligations et taux d'intérêt",
-      "sujet": "💰 Finance — Avancé",
-      "langue": "fr",
-      "site": "ouest-france.fr",
-      "publie": "2026-12-20"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmxpVWJEVk9oOGo5TmM4WHZFM3BNc2N1SzJ4WEFFRHhFOEtBbXNQd3BxelpzeXBMMndhY3JMZ2l0RlY2VkwxbXFVTGpkM2tGRzZQS2ltNTlvUUFNZGNIeE16UTg3cThzV05oQUJIYVlBQ3pIM2U4Ymx6OVRueEVPdk9IWmEyWkVURWtQTDc0M1hCbHhuTDB1Q2dSRXh3R2ZrQWVrRw?oc=5",
-      "titre": "Des mots de passe saisis sur Cdiscount ont pu être captés lors d'une cyberattaque",
-      "source": "Clubic",
-      "date": "2026-12-16",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "clubic.com",
-      "publie": "2026-12-16"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS2FUVjc1SDNMa2RiSFVzSVh0MnZJRThXTk40cll0QnRvS2hlRzEzclRZZDk1bVVqVnF2Q2wwLTA3TU5EQWlpc00yWGxNaTVJcTdDOGlNQlZrNWJFV3dlaDBPVkEzMXJKRzdrVXdaWjVQSFVvVTl6WF85M0dfLXN4dzZ2UXpraXhXTkNnajFMOTZlaklTSmhneXJOZk1ZX0pPZXo2TERFREFHWWpzTzdHeDlIOGtYWE9XVEVnMUtnb0doSGpKWm1tQXBEbTc2VnpySVRiSlNENXVLYzMxdU1ZT1ZEbzJBM01EdDZJeUQ2VVRGcDRKMmFia2tOUEJTZw?oc=5",
-      "titre": "Activité, finances, risques climatiques… La gestion du Service départemental d’incendie et de secours de l’Orne épinglée",
-      "source": "Actu.fr",
-      "date": "2026-12-16",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "la-gestion-du-risque",
-      "section": "⚖️ La gestion du risque",
-      "sujet": "💰 Finance — Débutant",
-      "langue": "fr",
-      "site": "actu.fr",
-      "publie": "2026-12-17"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMER4QWdTMC1NcV9qeXM3YVVmazRYSlR1VEN3YS1TRjJSdEpPZ2xpQ0tqMXRPdEpJVHhncVgzSmtrb2I2MnhPMXU4RjQ2Yk9HUVBTZXg5SVl0dWdZRXc5N3ZFNUNESHRIV2hUdFdYMDFDS2cxei0wNGR0d3FEVktQcDBsVE45X0VYSEd4ckFNZHRiT3lUUTlhTDltVDlJUmh1eGZOSDNwZExqUjFBRWtkTnEtUm1UMUppa1JFelVIQkRIMHNDU2ItMGN2Z0Y?oc=5",
-      "titre": "Avec la hausse des taux d’intérêt, le crédit cher pèse sur l’investissement des entreprises",
-      "source": "Le Figaro",
-      "date": "2026-12-16",
-      "guide": "finance",
-      "page": "avance.html",
-      "ancre": "obligations-et-taux",
-      "section": "📉 Obligations et taux d'intérêt",
-      "sujet": "💰 Finance — Avancé",
-      "langue": "fr",
-      "site": "lefigaro.fr",
-      "publie": "2026-12-20"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclJqdmFhNmE3cno1N2NsTGJzbi1VZWo2T1lUTVVwZVBiY2FBQ3VSRmpfSzlzV19YdkxPZTk3MjlKTFBoRWFFbTJfYzZGS05NWVphQXprcHBsXzVGYUFIZWJGME5PNEhYcllGaEFQbjhSOEFPVElVd3Fhak1vcXZ5STM1V2pjdDZuRV9lb1EtNlo?oc=5",
