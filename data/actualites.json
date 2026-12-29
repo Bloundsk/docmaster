@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-29T01:19:16.836Z",
+  "maj": "2026-12-29T01:27:27.391Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcndxT1pqX3lOc0trMExIdndJMVhpaXBiblNRbkR2dGRpWTVPeUE4Yk9CcDdjeFQ1QkRHMUlCUXFoTnQ5cFdfdnBuMVVzemxPbVhMS1Q1ODNzZjhNdkxQOHE1RFE5d2QwZkNUZkJlNFdhTF9CMWxDRWVRMExrV1BRWVlHc0N2Z3lWWFpGNFllUW1LbEMzdHZhMzFLYVpVaVhnTXZLZDdIQnhiZklfWTlRU3owMWJId0pobFNidTRVQXI5Q2xsdVI4NE94YVBsdXR1RjhCZXFYQkVnUjdmNGhxUA?oc=5",
@@ -688,6 +688,20 @@
       "publie": "2026-12-28"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFbUhzeG9XdUhVYzlPS1d4U2E2d1dwSFVlNFo4RzFOM0ZQMHZwMFhhUVJRcUNUc0hRYTk1ck5EYlkzN082WWtKbnJOMTlOSy1IRjE0cldCSHF1cW15YldtWmU0TE1BTkFMdWc1SQ?oc=5",
+      "titre": "MOK: Megkerülhetetlen, hogy a magyar társadalom fejlett egészségügyi rendszert akar, de csak negyedannyit költ egy állampolgár ellátására, mint Ausztria",
+      "source": "Telex",
+      "date": "2026-12-28",
+      "guide": "sante",
+      "page": "avance.html",
+      "ancre": "la-medecine-du-travail",
+      "section": "🏥 A foglalkozás-egészségügy",
+      "sujet": "🩺 Munkahelyi egészség — Haladó",
+      "langue": "hu",
+      "site": "telex.hu",
+      "publie": "2026-12-29"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYTdVd2xUSGk4N1lWLTVraTVRdFBSaUNVc01qNTUtdldReVJKWE94RFhrMjhVbjNiRWVITFpQQWU0R3B5U3pDMnNnNERVdUgxQzY0MW5XcUdIaEtTMXhCamdiUDBhLWlwaXhlV2E1SWdVY2t0alN3cFNvVDZSSHh2cFluX0ZUZTZ3X1BpZ3cxZWw4d1l6LTJEZWlpTFFBWWZkbDNqVWZ4MlNPU3JJTVFOd2tGUXNWMmRZT3FFMkZuOWl1NVN3YVUybmlZN0JFeDFjTnY4dVNDeHpnVlk?oc=5",
       "titre": "Országos online és anonim HR felmérést indít a Mozgásklinika a munkavállalók mozgásszervi egészségéről",
       "source": "HR Portál",
@@ -756,20 +770,6 @@
       "langue": "hu",
       "site": "hvg.hu",
       "publie": "2026-12-22"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjBjWTB6b25rNWh3Zks1SE80cDlnLXR5R2ZKeVpxQzNzcF9xNGktQXlMeHZ0V0x6QkU2X1otS0d1VzFydHFqeWhfd2pETHpNdVU1cHNESjVmNHhZRDl0cDdXUWw4MWFFSlI3N3BmdVd3NGtwWlZmdmhhbnQ2Q2NBSElzaUJxa1RjWjlFQnpzTVVzTHRfSHNnQ3A1TUZwdTAyZDgxTG9KZFEtTWpFRjR0QjlhYWM0dw?oc=5",
-      "titre": "Létrejön a budai centrumkórház, indul a gyógyszer-házhozszállítás – Magyar Péter bejelentései az egészségügy átalakításáról",
-      "source": "Infostart",
-      "date": "2026-12-11",
-      "guide": "sante",
-      "page": "avance.html",
-      "ancre": "la-medecine-du-travail",
-      "section": "🏥 A foglalkozás-egészségügy",
-      "sujet": "🩺 Munkahelyi egészség — Haladó",
-      "langue": "hu",
-      "site": "infostart.hu",
-      "publie": "2026-12-12"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOakgzcTZoeVlmaU54ZnFSNlN2a1RkM3c3ZHBibnNIZWxvTHVpZlRYdk9XWXU1OThVdzJPMnk3NmE2TTFXMkZIWVdiTFZyWTJEV3NXakVTQzJ3RnlMQTdyMC01MXhjUkMzcDlJR3F5U3lOeXFuSTNLcFQyQ3h2Q2NwWUFoaW1lSGJtdC1OMzRVTV9faEE?oc=5",
