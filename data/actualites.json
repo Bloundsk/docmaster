@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-31T15:47:24.308Z",
+  "maj": "2026-12-31T22:45:56.206Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMS05d2FlN254eVNRQ2htMmpTaEYzVWZISWRxRXNoMUptRUR5VDJkY0xpMlQxcXp4ZWdLRkpkcVI0VU9waEE0bFlHemxWeTJSckc0NGl0ZTBXMmFaSzhSYjFjY3dNdkxOTjdGa3E3cjNNYk5YXzE5bnpUVXNlRG80b3ByMFp3NVJOTzJsb29CeHRnb0dINWV1LTlMR0ZKLVhiYnZGSGFJNU5aVjd5LWZxVDFYaGxZNVJTSkVONTVOcXhjbGU2N3h0bmhkVXlDbjg5U2liWXdHd2YwVkZ1c2hHOURUNUJMczkwS0NZMlVzLVJwT3RERnNpcjhIQ0R6VlpFVTZkMXgxSkFSYWVXU3VlLURkeUdFaDdoU2JkazZuTHpRWnYtN0M5QTd4cjlfTXV4c2JXSmkwS1FvRG1MMF9taTJ4M0wxaDA5MkxZ?oc=5",
@@ -13,6 +13,20 @@
       "sujet": "🔒 Cybersécurité — Avancé",
       "langue": "fr",
       "site": "bfmtv.com",
+      "publie": "2026-12-31"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE15R0Iyd2ItS09nR2tTeXd6cmY1bGM1cFc0N0VUNnlLdGhUOEFMa0NoZk4zb055eUFCX21ocC1jLTZpSzZJZzBweEkxS2ZIUzdqNDlLNjFCSWszVXNXWmVoZUpLLVJaeGwyQ2RnVXdNcGhxZ21DTHYyVmpRTks0dS16czY4RXIxbWtHYkhnMTRfdnVpcEFtcFZZWDNjbHBNdFZCRTFPV2J6RnE3Sk9sRktQcmFzYVlQX3ZXTENvMUVsVVY3QU9XOWFGMERVYWxuV0xjaDhR?oc=5",
+      "titre": "Des millions de données personnelles volées après la cyberattaque de France Titres",
+      "source": "Le HuffPost",
+      "date": "2026-12-31",
+      "guide": "droit",
+      "page": "avance.html",
+      "ancre": "vos-donnees-personnelles",
+      "section": "🔐 Tes données personnelles",
+      "sujet": "⚖️ Droit & démarches — Avancé",
+      "langue": "fr",
+      "site": "huffingtonpost.fr",
       "publie": "2026-12-31"
     },
     {
@@ -72,18 +86,18 @@
       "publie": "2026-12-31"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcndxT1pqX3lOc0trMExIdndJMVhpaXBiblNRbkR2dGRpWTVPeUE4Yk9CcDdjeFQ1QkRHMUlCUXFoTnQ5cFdfdnBuMVVzemxPbVhMS1Q1ODNzZjhNdkxQOHE1RFE5d2QwZkNUZkJlNFdhTF9CMWxDRWVRMExrV1BRWVlHc0N2Z3lWWFpGNFllUW1LbEMzdHZhMzFLYVpVaVhnTXZLZDdIQnhiZklfWTlRU3owMWJId0pobFNidTRVQXI5Q2xsdVI4NE94YVBsdXR1RjhCZXFYQkVnUjdmNGhxUA?oc=5",
-      "titre": "Des applications de rencontre victimes de fuites de données : plus de 2 millions de fichiers accessibles à tous",
-      "source": "01net",
-      "date": "2026-12-28",
+      "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMDFQckltUFFTbEFlcjJwY05oUE9pb0VHRXU0Z3N4QjB3a0JXakpTaHpkUFpXd0lZV1p2ZG5UY21GNW43T1U3ZEdXa2tlZloxbnZhVm5tX0I2VDA0Zy1pUGg2N0gtbURwYmlyazZObm9aU1I0UWcwN1hxU2pFZkdPRk9JRFNZcFk4SmdvQWlxRUtGTU5ZVlZSNmhqbXFzTGg4b0dlU1lCOGtxWWRKRC01N2ZmenpRS0hQcU5xWlB2TUw4ZWp2UWVMdTZuN1g0TmFDUmhlckZQek54eDdrVFZpRDJZVmlYSGJrZ08xaU5Ud2JDZTZqVHhra2NrbWZLRVhJZ2FQdzluaHQ?oc=5",
+      "titre": "Nom, adresse postale, numéro de téléphone... Canal+ victime d'une fuite de données après la cyberattaque d'un prestataire",
+      "source": "BFMTV",
+      "date": "2026-12-29",
       "guide": "cybersecurite",
       "page": "avance.html",
       "ancre": "fuites-de-donnees",
       "section": "🧬 Les fuites de données",
       "sujet": "🔒 Cybersécurité — Avancé",
       "langue": "fr",
-      "site": "01net.com",
-      "publie": "2026-12-29"
+      "site": "bfmtv.com",
+      "publie": "2026-12-31"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOVjVaZmRkM1FaV0FkcHJqUllhT1dmSnNvZzU1bzM2RGdjelZ0NmlwMzJvNlBJay1OVFBtVmdHNFR5dHdlSDFQNF82UnBQMW45eWdJVEZoQngxTG9ITWJvV1VQd0lPYkZKd2M1VHVJX3hMWV92ZmZxZm9rT0JHazIxM0hORDliOWpma3hEbGlVRFhBZVJSTzFwUlZBSENCS0FZck1TaWo4ZGx1MTRwWkxyRmRhUGJPNW1FX0doZFhlYmxWUTF5T29RZDEzbnZDZUt1dm9BQmpYbFRvY09qYmlPcTR0MmZMZXlVY05tLWZUNTZKcjJGWDJCV2NRcGlLdEpJWGhUd2JOdWZIV3JnR2ZYR2o3OThsRFZMUXd3aTh5WWItRkFKc1ZIRDl3VktTNzVYVURpVTJIQ05nM0dN?oc=5",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "bpifrance-creation.fr",
       "publie": "2026-12-21"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOT0Y0V29IUENma0pwSldQTkRoRmxtR2o0cGxoNHdsM2dZd3VWN1BPWWtkajducmMtU2NUYnV0TVFVaF9MeFBsNFBkSnpza1JEZG9MVzlZSk9jMHRZY2o2eTd1c3BPbWVjQkY2VmNFWFo4LXdhMHYtaGp2bmVrcDBGNGVTRGIxTURfekJ4SWdfNHhoa2x5RVdYbnhOMkJGbEkxMG90ZXpNLV9WVk5TTnRRYkpGWlBsM3NsWEVEQXZhY3JubzRWRGdOc0UzZlZsekwzR0xxSmxHN2FkTmNSOHFjSzJvU0lGcFhUNUd0bXNEcHRnLXNqSDh5WEtCNnFhb1NWbnktSEdpVkFlUm5qRWIxZENQN0RqRnRnRkxnSjgtVDN6MmpTdXZPamxMV1JWWTRiYkN3?oc=5",
-      "titre": "Fnac Darty victime d’une cyberattaque : des données de clients compromises, mais « aucune donnée bancaire ni aucun mot de passe n’est concerné », rassure le groupe",
-      "source": "Sud Ouest",
-      "date": "2026-12-21",
-      "guide": "cybersecurite",
-      "page": "intermediaire.html",
-      "ancre": "gestionnaire-de-mots-de-passe",
-      "section": "🔐 Le gestionnaire de mots de passe",
-      "sujet": "🔒 Cybersécurité — Intermédiaire",
-      "langue": "fr",
-      "site": "sudouest.fr",
-      "publie": "2026-12-24"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmR4RXNsMzcxYXhPYk5oeXN0dkxGTHJaLVVlUXlMc2xIeW8wU2RTTkFzTTRncXIxdEdSV0Vtb3I1am05ZkMyOF9LUDNtNEVnVFpmcG1UWU5zVmZTSmRGdlhSWHVkZ1hoR2Y5VlFIdG1teXVNOG9CMVphWHQ2VVBYeHVydy16YWRMcnRhOFkzNTVGMExSSGNxaVpNMFhDR0huT1U0ZjFR?oc=5",
