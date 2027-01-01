@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T13:56:35.213Z",
+  "maj": "2027-01-01T15:56:33.464Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMS05d2FlN254eVNRQ2htMmpTaEYzVWZISWRxRXNoMUptRUR5VDJkY0xpMlQxcXp4ZWdLRkpkcVI0VU9waEE0bFlHemxWeTJSckc0NGl0ZTBXMmFaSzhSYjFjY3dNdkxOTjdGa3E3cjNNYk5YXzE5bnpUVXNlRG80b3ByMFp3NVJOTzJsb29CeHRnb0dINWV1LTlMR0ZKLVhiYnZGSGFJNU5aVjd5LWZxVDFYaGxZNVJTSkVONTVOcXhjbGU2N3h0bmhkVXlDbjg5U2liWXdHd2YwVkZ1c2hHOURUNUJMczkwS0NZMlVzLVJwT3RERnNpcjhIQ0R6VlpFVTZkMXgxSkFSYWVXU3VlLURkeUdFaDdoU2JkazZuTHpRWnYtN0M5QTd4cjlfTXV4c2JXSmkwS1FvRG1MMF9taTJ4M0wxaDA5MkxZ?oc=5",
@@ -28,6 +28,20 @@
       "langue": "fr",
       "site": "huffingtonpost.fr",
       "publie": "2026-12-31"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQXzNJYk9rNUNnZ2xpamlEbkp1d1dJazFCbmlUTzNFY2VoQXhkTmNjSnNkQ25EX2NaVHVlTk01X05ieDNRMGIxNEMxRFNfcUVoZWlmMnIzQ0tqblJGR2xxOXZTTnBadXhTU0tRWUwzd1pfMXZBVHQ1U2Y5Rm42NlJJeWJQVzl3ZUFPOGU5elRjd3hqZUo3WHJCazhJSFRJWmxBcEpsczVpX0wtVGJKQUwtMTlRbDRmUzRLWElQOVN3S1NHRnQzYTVWMlNBaWdZSW5j?oc=5",
+      "titre": "Face à la multiplication des cyberattaques, faut-il changer ses mots de passe ?",
+      "source": "Le Nouvel Obs",
+      "date": "2026-12-31",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "nouvelobs.com",
+      "publie": "2027-01-01"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVTZfRUdSVC14aFd0MV9YRENBcTVmTUxrNTRkNnlyRmJTYnBranVtMENtYUh1aDFYWHB3R1FnZms0Rko1MG5USVFEbG5lRHhNdnBDQzNEYkFfREdkTTNSV29NOGRfLWszOTlpY0Rkb1o4dE81dXpyNmpmNTFNVl9YdHlYOTY0MGdZaWxNR0xocnNMSml2ZjRuQUhPOEtTRlF6aDlfQzBLN3VYeGtfakRwLVE3WVZnd2k4NmpTaHBkMmQyN2dwajJKZlZJNXlJSGc?oc=5",
@@ -321,20 +335,6 @@
       "sujet": "🤖 Intelligence Artificielle — Débutant",
       "langue": "fr",
       "site": "01net.com",
-      "publie": "2026-12-21"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdXTUcwdktJMnZSb1hEMUJaVUU2VjJOc0tFd29VRXlEdGNlTlR4RlV4b0swbzk0WVByaFFsQloyb1Frd3Y1NGdaUkp4ZWhuSG9XZnVidWxZMDNxZmQxR3ltQnRSMFhyWWYyNktSSmhkUnlKNUYyZVl4bU1ZX3pEWkxISl83Y3hia0JvazlPaW93SG5PT1N5a0VQMXU4RGpOdWNsNnNMMTgwRWtqTjlIQXN6bTRHU1VlZ3c?oc=5",
-      "titre": "Comment définir son client idéal ? La méthode du persona pour trouver sa cible",
-      "source": "Bpifrance Création",
-      "date": "2026-12-21",
-      "guide": "entrepreneuriat",
-      "page": "intermediaire.html",
-      "ancre": "premiers-clients",
-      "section": "📈 Trouver ses premiers clients",
-      "sujet": "🚀 Entrepreneuriat — Intermédiaire",
-      "langue": "fr",
-      "site": "bpifrance-creation.fr",
       "publie": "2026-12-21"
     },
     {
