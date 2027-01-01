@@ -1,6 +1,34 @@
 {
-  "maj": "2027-01-01T15:56:33.464Z",
+  "maj": "2027-01-01T22:51:11.906Z",
   "articles": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbUVsMWo1V2R4TDNWN2VlSXZNX2hLejk1VENfN0t4MHZtekg3OFBPRmFnSWtwRTJPbTY4WmEtZGFhbkcxTTE4bGxKX3ZIUm5KWTRVeW0xWW9JeWNkeGxzVVA1UGlCMzJDaF9RZDFDUUpCNDhMMUJmY2xHYWF6TndlSXVLSVdIVlhZMGJfc0FHcmplTkZVdlRCYzBRZUkzM3lIeFZoU2NBOE96cnBSQkpDb1N2SC1pQzYtWThFVUxnV0hHOG00cGxXVmgxRHVfSDBHd1BKZUlsdjVXMXo5R2xIVUdTOG5TWEVKLURjRXZ3?oc=5",
+      "titre": "Mots de passe différents et renforcés, vigilances sur les liens... Quels sont les gestes à adopter après un vol de données ?",
+      "source": "Europe 1",
+      "date": "2027-01-01",
+      "guide": "cybersecurite",
+      "page": "debutant.html",
+      "ancre": "mots-de-passe-authentification",
+      "section": "🔑 Mots de passe & authentification",
+      "sujet": "🔒 Cybersécurité — Débutant",
+      "langue": "fr",
+      "site": "europe1.fr",
+      "publie": "2027-01-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmhZUVU0ZThYcXB3cE1wb0ZOYndYUU1RRGx2dHRpQTBPUUNFanJBM1VRaUppSHJWcFl5MXQzdEpqakM0Y3lIVm5HMTVqdmFnb3NlLVFhVnkwMzVNcW9PZHhzdkdFcjRCZ3NCMlppSWUzMzJ4bWw5WnIzdW5ES1VZR2ZkeE9qM1BlRzhwUngtSWV6NVJ3QmtjVkFTSFIyQVBqNzdETjRpZjFRX25HUS0zOVB0Y2I?oc=5",
+      "titre": "“123456” redevient le champion français du mot de passe",
+      "source": "Le Dauphiné libéré",
+      "date": "2027-01-01",
+      "guide": "cybersecurite",
+      "page": "intermediaire.html",
+      "ancre": "gestionnaire-de-mots-de-passe",
+      "section": "🔐 Le gestionnaire de mots de passe",
+      "sujet": "🔒 Cybersécurité — Intermédiaire",
+      "langue": "fr",
+      "site": "ledauphine.com",
+      "publie": "2027-01-01"
+    },
     {
       "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMS05d2FlN254eVNRQ2htMmpTaEYzVWZISWRxRXNoMUptRUR5VDJkY0xpMlQxcXp4ZWdLRkpkcVI0VU9waEE0bFlHemxWeTJSckc0NGl0ZTBXMmFaSzhSYjFjY3dNdkxOTjdGa3E3cjNNYk5YXzE5bnpUVXNlRG80b3ByMFp3NVJOTzJsb29CeHRnb0dINWV1LTlMR0ZKLVhiYnZGSGFJNU5aVjd5LWZxVDFYaGxZNVJTSkVONTVOcXhjbGU2N3h0bmhkVXlDbjg5U2liWXdHd2YwVkZ1c2hHOURUNUJMczkwS0NZMlVzLVJwT3RERnNpcjhIQ0R6VlpFVTZkMXgxSkFSYWVXU3VlLURkeUdFaDdoU2JkazZuTHpRWnYtN0M5QTd4cjlfTXV4c2JXSmkwS1FvRG1MMF9taTJ4M0wxaDA5MkxZ?oc=5",
       "titre": "\"Nous avons beaucoup numérisé sans faire évoluer la sécurité au même rythme\": pourquoi les cyberattaques accompagnées de fuites de données se sont multipliées en France",
@@ -58,6 +86,20 @@
       "publie": "2026-12-31"
     },
     {
+      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTVpDZHZuc0FiMVg1RUs2bHQ4WlNCODhicG0tYjFPVE5CWUxMLXFoRHlpNGpRWndLWWRDVl82TnZDTUJIVzI2WW14T3FXdDNlRUx3b0t5alFYc0tGb3BIRWdITHVPbi1oOTkyUGM2dGhxQWVwVll0Y3BQOXh2QWRwdnljMHBWeFVPMVJuOFNGU3R6NXdsTHZMV1l0Wndza0FQN1ZjUzM3NTIxYTJBZmY0TmhzOU5DeGdiNUplTzNTOXp3QmZNZEJRYWZOMmpBbWVfZUhKOFRIZzBuNmgyLXBPZkdOai1JNFBKRG9zRzU0YzQ2eF8tSWlrb2FJdFFXZWl1cVpr?oc=5",
+      "titre": "Cyberattaques : \"être concerné par une fuite ne veut pas dire qu’on a été piraté\"… Que faire quand nos données sont dans la nature",
+      "source": "Midi Libre",
+      "date": "2026-12-30",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "midilibre.fr",
+      "publie": "2027-01-01"
+    },
+    {
       "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlVMWFVnZWNZeTJ1TWZsc3p0SFBVSW9jUlBpOWZFQ2RfTVVKUy12ckhYZVpZR0RZLVRkYmo1eklSRDFZbUtJOHZnQnZKcG1DVzNac3ZmakhYb2dnSkN1SDlDSXFfWTBzczM3dzl1LUxLbHdadF84MnRfUzlBcnlDbkx2LVd0WTM0X0pTWFN3Ml9UckpwR2JTcV9TRUZZdkdZNExOVUwtaUJEaHlJa3hTTzhkX091MHp4bjhOazRZd2pZRHE1bTFuWkJDRUxwc0R2QkowMVRObXRfd3NSTjRkTVp2cmpQMDhY?oc=5",
       "titre": "Spotify : réservée aux artistes, la double authentification par SMS et application s'ouvre à d'autres auditeurs",
       "source": "Clubic",
@@ -97,20 +139,6 @@
       "sujet": "⚖️ Droit & démarches — Avancé",
       "langue": "fr",
       "site": "tf1info.fr",
-      "publie": "2026-12-31"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMDFQckltUFFTbEFlcjJwY05oUE9pb0VHRXU0Z3N4QjB3a0JXakpTaHpkUFpXd0lZV1p2ZG5UY21GNW43T1U3ZEdXa2tlZloxbnZhVm5tX0I2VDA0Zy1pUGg2N0gtbURwYmlyazZObm9aU1I0UWcwN1hxU2pFZkdPRk9JRFNZcFk4SmdvQWlxRUtGTU5ZVlZSNmhqbXFzTGg4b0dlU1lCOGtxWWRKRC01N2ZmenpRS0hQcU5xWlB2TUw4ZWp2UWVMdTZuN1g0TmFDUmhlckZQek54eDdrVFZpRDJZVmlYSGJrZ08xaU5Ud2JDZTZqVHhra2NrbWZLRVhJZ2FQdzluaHQ?oc=5",
-      "titre": "Nom, adresse postale, numéro de téléphone... Canal+ victime d'une fuite de données après la cyberattaque d'un prestataire",
-      "source": "BFMTV",
-      "date": "2026-12-29",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "bfmtv.com",
       "publie": "2026-12-31"
     },
     {
@@ -226,20 +254,6 @@
       "publie": "2026-12-25"
     },
     {
-      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWNSbzJKYkg4OWpzc1NoaUJMdmlLa21uNmtIakdFLXFCQlVxdkIyVmlsOVoxcUp1WnRHNkRuOWZLQlAtQS1BVjMzeTNXSGM4LUVRY0Q0cTlGbHlaalE1elN0QVc5Wl92Rm44cUhCY245OTFoWHptZG9OY3F3aVA3bk9pdVZiRVJfcUNxaUlsWjBsT2UwWHVqOU5LWHRHUzRZbnJuMDlYZFcyc0VVak0wc2p4TFZEUW12ZVowZS1yNHU?oc=5",
-      "titre": "Résolution numérique : changer de mot de passe",
-      "source": "Radio France",
-      "date": "2026-12-22",
-      "guide": "cybersecurite",
-      "page": "debutant.html",
-      "ancre": "mots-de-passe-authentification",
-      "section": "🔑 Mots de passe & authentification",
-      "sujet": "🔒 Cybersécurité — Débutant",
-      "langue": "fr",
-      "site": "radiofrance.fr",
-      "publie": "2026-12-22"
-    },
-    {
       "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeHBleHVwZVd4WTdvaWJIVjhVZFZ5Y183cDJLeFd6Zl9ORy1yNjcycGZtZWJaQTJRaXptNW9hMnR0Q3h4STM2UDZHV3M3LU1XOE1SYVFUbUR6MWc0MzJDZDV1dFk0d0dYWDVOQzhhbkZCYjF2aDlPZlFUX0QzX09PRnc0d252ekJSVkE2WTNPQmh3cjRBRlQ4V1NPcVhqOXI0aWxYUmZrY3loVzZPbzYzWndzRmZETXlTWW5KY1lBM1NQaVZEZW55X2xucmtCNnJ2T2E3bnRwYmhBUE5xQllrcG4wUUg1RkhEZ0lNSGNKMWo1cHVSNXd2TFlJd0JWazdFOWlv?oc=5",
       "titre": "\"Les postes dépendants sont davantage exposés\" : comment identifier une situation de harcèlement discriminatoire ou sexuel au travail",
       "source": "TF1 Info",
@@ -322,20 +336,6 @@
       "langue": "fr",
       "site": "20minutes.fr",
       "publie": "2026-12-29"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1ZNcWJtREp6WDZkZFdqS093QVIwRWExVjhmNkhIb01LVWhQelZlaDVhV1ZmUFpCOGx2ZVQteWhLTlpqQnVKaW1fbTNsVklINHBqXzZlV1Z0TF96UXpGTmFDN3ZlZ09LVERaU3JXSE1lVWhRaDg3ekR5Q1FiVGxUNXE1cWNKOV9aODg1dHBlNlVoV29acmF6cUNKcmdpMDJrMFN3SGptRTNuTXFNYUVsSVVJN05JSHMxenppQmxB?oc=5",
-      "titre": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
-      "source": "01net",
-      "date": "2026-12-21",
-      "guide": "ia",
-      "page": "debutant.html",
-      "ancre": "les-agents-ia",
-      "section": "⚙️ Les agents IA",
-      "sujet": "🤖 Intelligence Artificielle — Débutant",
-      "langue": "fr",
-      "site": "01net.com",
-      "publie": "2026-12-21"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmR4RXNsMzcxYXhPYk5oeXN0dkxGTHJaLVVlUXlMc2xIeW8wU2RTTkFzTTRncXIxdEdSV0Vtb3I1am05ZkMyOF9LUDNtNEVnVFpmcG1UWU5zVmZTSmRGdlhSWHVkZ1hoR2Y5VlFIdG1teXVNOG9CMVphWHQ2VVBYeHVydy16YWRMcnRhOFkzNTVGMExSSGNxaVpNMFhDR0huT1U0ZjFR?oc=5",
