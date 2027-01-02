@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T22:51:11.906Z",
+  "maj": "2027-01-02T12:37:47.853Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbUVsMWo1V2R4TDNWN2VlSXZNX2hLejk1VENfN0t4MHZtekg3OFBPRmFnSWtwRTJPbTY4WmEtZGFhbkcxTTE4bGxKX3ZIUm5KWTRVeW0xWW9JeWNkeGxzVVA1UGlCMzJDaF9RZDFDUUpCNDhMMUJmY2xHYWF6TndlSXVLSVdIVlhZMGJfc0FHcmplTkZVdlRCYzBRZUkzM3lIeFZoU2NBOE96cnBSQkpDb1N2SC1pQzYtWThFVUxnV0hHOG00cGxXVmgxRHVfSDBHd1BKZUlsdjVXMXo5R2xIVUdTOG5TWEVKLURjRXZ3?oc=5",
@@ -840,34 +840,6 @@
       "langue": "hu",
       "site": "hrportal.hu",
       "publie": "2026-12-05"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOazZqcmhJSHNFdTRJSjItRW9SSGswWEF0ckM3WDBRZTBpc0plRlA2UzBWXzZsUnZ3SGEweUd5WXRVb05mdVM0S093OTdZYnVZbktVdEdmTTVVRnIyenN6VFktSEw5MDJtVjZBWWI5X3pMbjdMMGZlQS1YU05oMFNFTml4VmROTnU2S2RfaUNuZmtMZjVaWGZsbmhfaHkyVWtGcnNqX1ZVWmhadVlsUmY5UlY4QXFUZmpuTXg1d2FpTVlsZFVSaFhoUVlWRXQzQWpLVHRmY3pKWE5RZw?oc=5",
-      "titre": "Mennyi pénz kell a nyugdíjhoz? Mutatjuk, hogyan oszd be a több milliós megtakarításodat",
-      "source": "Pénzcentrum",
-      "date": "2026-12-03",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "lépargne",
-      "section": "📊 A megtakarítás",
-      "sujet": "💰 Pénzügyek — Kezdő",
-      "langue": "hu",
-      "site": "penzcentrum.hu",
-      "publie": "2026-12-04"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1lSZVMxeE1SSzNZWDgwV3JGX1lSeXQ2UF9lYklBTDdMNFVMaDBudGpwcHdvTWkwYVJRdGhmaUtaS1poRHB5TzdZUklsRHpMSjN4V1YyTUNpRHg4dWVMREliWFNfSlFNRmRLVW5zQm51VVpubXpiaVp1Nkltanh1T3JWTGtBRzRlZGFuS1NULUZLTDEzdzlMdE5TY25sekZPaUJaaVJaNDFnRjlmMVBLZGVRc2xDWHh1VTV3Qk1iWE4tWFVYakJOb2ZEMEhnRE52bU15b0cyTjdxbzQ2Rmh1NGF2SQ?oc=5",
-      "titre": "A magyarok már az AI-tól is pénzügyi tanácsot kérnek: így változhatnak a befektetési szokások",
-      "source": "Pénzcentrum",
-      "date": "2026-12-03",
-      "guide": "finance",
-      "page": "debutant.html",
-      "ancre": "linvestissement",
-      "section": "📈 A befektetés",
-      "sujet": "💰 Pénzügyek — Kezdő",
-      "langue": "hu",
-      "site": "penzcentrum.hu",
-      "publie": "2026-12-08"
     }
   ]
 }
