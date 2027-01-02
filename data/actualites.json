@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-02T12:37:47.853Z",
+  "maj": "2027-01-02T14:42:10.321Z",
   "articles": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbUVsMWo1V2R4TDNWN2VlSXZNX2hLejk1VENfN0t4MHZtekg3OFBPRmFnSWtwRTJPbTY4WmEtZGFhbkcxTTE4bGxKX3ZIUm5KWTRVeW0xWW9JeWNkeGxzVVA1UGlCMzJDaF9RZDFDUUpCNDhMMUJmY2xHYWF6TndlSXVLSVdIVlhZMGJfc0FHcmplTkZVdlRCYzBRZUkzM3lIeFZoU2NBOE96cnBSQkpDb1N2SC1pQzYtWThFVUxnV0hHOG00cGxXVmgxRHVfSDBHd1BKZUlsdjVXMXo5R2xIVUdTOG5TWEVKLURjRXZ3?oc=5",
@@ -28,6 +28,20 @@
       "langue": "fr",
       "site": "ledauphine.com",
       "publie": "2027-01-01"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSE1hRUIzcUNmRklFY3FhTUVGMnQ3b0JfbUwzQzd4R2l2QkRWbDNzX1VEdlBVUlZaV2JGLU45Z1o2azI3cnJHSmliTmgzQWVEZy1JRml2NVJsd2Z2NXE5bU9YUjlKXzctVEJJcVpWTUtOcjNzMWhCZVRjWFltYndYOEhlNG9GS1dCVElIbWNwaVJ1WjFmNjlNZDZOUElhcmtydU1xel9OekF2bmZQNVdHYThPTmVTSXZDUGF2YWEydERFSzhRX1ltX2tienQ3WVFHTC1Sc0ZOZTE4SXRwb3ZmR0thenBVWjhPbnFhWWZUMklhSjZ4WUhCMg?oc=5",
+      "titre": "« Je suis ingénieur en cybersécurité, et voici les réflexes à adopter absolument pour protéger vos données personnelles »",
+      "source": "Le Point",
+      "date": "2027-01-01",
+      "guide": "cybersecurite",
+      "page": "avance.html",
+      "ancre": "fuites-de-donnees",
+      "section": "🧬 Les fuites de données",
+      "sujet": "🔒 Cybersécurité — Avancé",
+      "langue": "fr",
+      "site": "lepoint.fr",
+      "publie": "2027-01-02"
     },
     {
       "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMS05d2FlN254eVNRQ2htMmpTaEYzVWZISWRxRXNoMUptRUR5VDJkY0xpMlQxcXp4ZWdLRkpkcVI0VU9waEE0bFlHemxWeTJSckc0NGl0ZTBXMmFaSzhSYjFjY3dNdkxOTjdGa3E3cjNNYk5YXzE5bnpUVXNlRG80b3ByMFp3NVJOTzJsb29CeHRnb0dINWV1LTlMR0ZKLVhiYnZGSGFJNU5aVjd5LWZxVDFYaGxZNVJTSkVONTVOcXhjbGU2N3h0bmhkVXlDbjg5U2liWXdHd2YwVkZ1c2hHOURUNUJMczkwS0NZMlVzLVJwT3RERnNpcjhIQ0R6VlpFVTZkMXgxSkFSYWVXU3VlLURkeUdFaDdoU2JkazZuTHpRWnYtN0M5QTd4cjlfTXV4c2JXSmkwS1FvRG1MMF9taTJ4M0wxaDA5MkxZ?oc=5",
@@ -111,20 +125,6 @@
       "sujet": "🔒 Cybersécurité — Intermédiaire",
       "langue": "fr",
       "site": "clubic.com",
-      "publie": "2026-12-29"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONkdBZ29FY21oWWV1dTFsczJIQ2hNU1k0ZlBQXzNQb2xNbUlBcGw5Zm1DZkNUemRWc1ppWXYtTmE4YjFnNHJyNnVJTG81cGtMNHVNSXFTX3dobUFfbkR6ZlJHMVlIc0wzU2R5V2ZmSHhoZTdveHMtcGxCU29tNkpTVnNxNHd2Zm85MWMtcUpZT0NkbXgzVXpta09pdkdERUNLamptZS1zRFI4dVl5cmRLSGpGbzNUTVI2VXpFMHd6bGxwT0tlY2N0ZTg3NTdoTVpRUkdhcXhTRV9nSmp0OVo2T0lLdGUzNXQ4UU9JNkxEWm1aUHBUcXhJdWljUHhoUHhKeUZCemFfYVQ?oc=5",
-      "titre": "Cyberattaques en séries : Canal + informe à son tour ses clients d’une possible fuite de données",
-      "source": "Libération",
-      "date": "2026-12-29",
-      "guide": "cybersecurite",
-      "page": "avance.html",
-      "ancre": "fuites-de-donnees",
-      "section": "🧬 Les fuites de données",
-      "sujet": "🔒 Cybersécurité — Avancé",
-      "langue": "fr",
-      "site": "liberation.fr",
       "publie": "2026-12-29"
     },
     {
